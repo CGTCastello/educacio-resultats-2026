@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+# límits originals de l'ICV (pesen ~33 MB): generar_web.py els torna a descarregar si no hi són
+fonts_geo/municipis.csv
+fonts_geo/comarques.csv
+# descàrregues completes de la Conselleria
+DATOS_GVA_*/

@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eleccions sindicals docents 2026</title>
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Open+Sans:wght@400;700;800&display=swap" rel="stylesheet">
+<style>/*__LEAFLET_CSS__*/</style>
+<style>
+/* Sistema de disseny CGT Castelló, versió web: Anton en majúscules per als titulars, Open Sans per a la resta,
+   roig/negre/groc/blanc, verd #009A44 d'educació com a accent, sense cantons arrodonits ni ombres. Només tema clar. */
+:root{color-scheme:light;--fons:#fff;--fons-2:#edebe7;--text:#1b1a18;--text-2:#5f5e59;--linia:#e4e2dd;--verd:#009a44;--roig:#e42127;--negre:#111;--groc:#e9e84c;--d:Anton,Impact,"Arial Narrow",sans-serif}
+*{box-sizing:border-box;min-width:0;border-radius:0!important}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--fons);color:var(--text);font:17px/1.6 "Open Sans",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+nav.index{position:sticky;top:0;z-index:1000;background:var(--fons);border-bottom:4px solid var(--negre);padding:8px 16px;font-size:13px;font-weight:700;display:flex;flex-wrap:wrap;gap:4px 14px;line-height:1.5}
+nav.index a{color:var(--text-2);text-decoration:none;white-space:nowrap}nav.index a:hover{color:var(--verd)}
+main{max-width:820px;margin:0 auto;padding:24px 20px 40px}
+.ample{max-width:1100px;margin-left:50%;transform:translateX(-50%);width:calc(100vw - 40px)}
+.capcal{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:18px 0 10px}
+.capcal img{height:64px;width:auto}
+.etiqueta{display:inline-block;background:var(--groc);color:var(--negre);font:28px/1 var(--d);text-transform:uppercase;letter-spacing:.03em;padding:8px 14px 7px}
+.signa{font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--text-2);margin:14px 0 4px}
+h1{font:clamp(40px,7vw,72px)/1.0 var(--d);text-transform:uppercase;margin:6px 0 18px;letter-spacing:.005em;text-wrap:balance}
+h1 em{font-style:normal;color:var(--verd)}
+h2{font:clamp(28px,4vw,38px)/1.05 var(--d);text-transform:uppercase;margin:0 0 8px;letter-spacing:.005em}h2 .num{color:var(--verd);margin-right:8px}
+.kicker{font-size:13px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--text-2);margin:0 0 4px}
+section{padding-top:36px;margin-top:40px;border-top:4px solid var(--negre)}
+.entradeta{color:var(--text-2);margin:0 0 14px}p{margin:0 0 12px}
+ul.claus{padding-left:20px}ul.claus li{margin-bottom:8px}ul.claus b{color:var(--negre)}
+a{color:var(--verd);font-weight:700}
+.titol-graf{font:20px/1.1 var(--d);text-transform:uppercase;margin:24px 0 8px;letter-spacing:.01em}
+.nota{font-size:13px;color:var(--text-2);margin:6px 0 14px}
+.nota-metode{font-size:14px;color:var(--text-2);background:var(--fons-2);border-left:6px solid var(--verd);padding:12px 16px;margin:16px 0}.nota-metode b{color:var(--text)}
+.llegenda{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--text-2);margin:6px 0}
+.llegenda i{display:inline-block;width:14px;height:14px;margin-right:6px;vertical-align:-2px;border:1px solid rgba(0,0,0,.15)}
+.botons{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0;align-items:center}
+.botons .etq{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--text-2);margin-right:4px}
+.botons button{font:700 13px "Open Sans",sans-serif;padding:5px 12px;cursor:pointer;border:2px solid var(--negre);background:var(--fons);color:var(--negre);min-height:36px}
+.botons button[aria-pressed=true]{background:var(--verd);color:#fff;border-color:var(--verd)}
+.botons button i{display:inline-block;width:10px;height:10px;margin-right:6px}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--groc);outline-offset:2px}
+input[type=search]{font:16px "Open Sans",sans-serif;padding:6px 12px;border:2px solid var(--negre);background:var(--fons);min-height:40px;width:min(340px,100%)}
+.xifres{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:14px 0}
+.xifra{background:var(--negre);color:#fff;padding:14px 16px}.xifra b{display:block;font:40px/1 var(--d);font-weight:400}.xifra span{font-size:13px;color:#bdbdbd;font-weight:700}
+.xifra.v b{color:var(--groc)}
+table.dades{width:100%;border-collapse:collapse;font-size:14px;margin:10px 0}
+table.dades th,table.dades td{text-align:right;padding:6px 8px;border-bottom:1px solid var(--linia);font-variant-numeric:tabular-nums;white-space:nowrap}
+table.dades th:first-child,table.dades td:first-child{text-align:left;white-space:normal}
+table.dades th{font-weight:800;color:var(--text-2);font-size:12px;letter-spacing:.06em;text-transform:uppercase;border-bottom:2px solid var(--negre)}
+table.dades tr.cgt td{background:#fdeaea;font-weight:700}
+.scroll{overflow-x:auto}
+.files{display:grid;gap:6px;margin:8px 0}
+.fila{display:grid;grid-template-columns:100px minmax(0,1fr) 118px;gap:10px;align-items:center;font-size:14px;font-weight:700}
+.fila .n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:400}
+.pista{position:relative;height:20px;background:var(--fons-2)}
+.pista b{position:absolute;inset:0 auto 0 0}
+.pista u{position:absolute;top:-4px;bottom:-4px;border-left:2px dashed var(--negre)}
+.apilada{display:flex;height:34px;margin:4px 0 2px}
+.apilada span{display:flex;align-items:center;justify-content:center;color:#fff;font:15px var(--d);letter-spacing:.02em;white-space:nowrap;overflow:hidden}
+.parell{display:grid;grid-template-columns:100px minmax(0,1fr) 150px;gap:10px;align-items:center;font-size:14px;font-weight:700;padding:3px 0}
+.parell .linia{position:relative;height:22px}
+.parell .linia:before{content:"";position:absolute;left:0;right:0;top:10px;border-top:1px solid var(--linia)}
+.parell .linia b,.parell .linia s{position:absolute;top:4px;width:14px;height:14px;margin-left:-7px;border-radius:50%!important}
+.parell .linia s{border-radius:0!important;transform:rotate(45deg) scale(.85)}
+.parell .linia em{position:absolute;top:10px;height:3px}
+.parell .n{font-size:13px;color:var(--text-2);text-align:right;white-space:nowrap;font-weight:400}
+#mapa{height:min(78vh,720px);border:2px solid var(--negre);background:#fff;margin-top:8px}
+.leaflet-container{font-family:"Open Sans",sans-serif}
+.leaflet-popup-content{font:13px/1.45 "Open Sans",sans-serif;margin:12px 14px;width:min(330px,72vw)!important}
+.leaflet-popup-content-wrapper{border:2px solid var(--negre);box-shadow:none}
+.leaflet-tooltip{border:2px solid var(--negre);box-shadow:none;font:700 12px "Open Sans",sans-serif;padding:4px 8px}
+.pop h4{margin:0;font:22px/1.05 var(--d);text-transform:uppercase}.pop .m{color:var(--text-2);margin:2px 0 8px;font-weight:700}
+.pop table{border-collapse:collapse;width:100%}.pop td{padding:1px 4px;font-variant-numeric:tabular-nums}.pop td+td{text-align:right}
+.pop i{display:inline-block;width:9px;height:9px;margin-right:5px}
+.pop .llista{max-height:230px;overflow-y:auto;border-top:2px solid var(--negre);margin-top:8px;padding-top:6px}
+.pop .el{padding:5px 0;border-bottom:1px solid var(--linia)}.pop .el b{display:block;font-size:12.5px}
+.pop .el span{color:var(--text-2);font-size:12px}
+.pop .sub{font:15px var(--d);text-transform:uppercase;margin:10px 0 0;letter-spacing:.02em}
+.avis{color:#b3141a;font-weight:700}
+footer{max-width:1100px;margin:40px auto 0;padding:18px 20px 48px;border-top:4px solid var(--negre);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+footer .web{font:34px/1 var(--d);color:var(--negre);text-decoration:none;letter-spacing:.02em}
+footer img{height:92px;width:auto}
+footer p{flex-basis:100%;font-size:13px;color:var(--text-2);margin:0}
+@media(max-width:680px){body{font-size:16px}.fila,.parell{grid-template-columns:78px minmax(0,1fr) 96px}.parell .n{font-size:12px}.capcal img{height:48px}.etiqueta{font-size:22px}footer img{height:64px}footer .web{font-size:26px}}
+</style>
+</head>
+<body>
+<nav class="index" aria-label="Seccions">
+<a href="#resultats">1. Resultats</a><a href="#juntes">2. Juntes</a><a href="#canvi">3. Canvi</a><a href="#mapa-s">4. Mapa</a><a href="#tipus">5. Col·legis i instituts</a><a href="#mida">6. Mida del centre</a><a href="#implantacio">7. Implantació</a><a href="#llindar">8. Llindar del 5 %</a><a href="#territori">9. Comarques i municipis</a><a href="#metode">Metodologia</a>
+</nav>
+<main>
+<div class="capcal"><img src="assets/cgt-castello-verd.svg" alt="CGT Castelló"><span class="etiqueta">Resultats provisionals</span></div>
+<div class="signa" id="data"></div>
+<h1>Eleccions sindicals <em>docents</em> 2026</h1>
+<p class="entradeta">Resultats provisionals de les juntes de personal docent no universitari d'Alacant, Castelló i València, amb el vot de cadascuna de les <span id="nmeses"></span> meses electorals situat al seu municipi i comarca. Les claus:</p>
+<ul class="claus" id="claus"></ul>
+<div class="nota-metode"><b>Com llegir les dades.</b> Els percentatges es calculen sobre els <b>vots vàlids</b> (candidatures i blancs; els nuls no compten). Un sindicat necessita el <b>5 %</b> dels vots vàlids de la seua província per entrar en el repartiment de representants, que es fa per quocient i restes majors. Són dades provisionals: canvien mentre arriben actes. <a href="#metode">Metodologia completa</a>.</div>
+
+<section id="resultats">
+<p class="kicker">Participació i vots</p>
+<h2><span class="num">1.</span>Resultats</h2>
+<div class="botons" id="bp1"></div>
+<div class="xifres" id="xifres"></div>
+<div class="titol-graf">Percentatge de vots vàlids</div>
+<div class="files" id="barres"></div>
+<p class="nota">La línia discontínua marca el 5 %, el mínim per tindre representants.</p>
+<div class="scroll"><table class="dades" id="tres"></table></div>
+</section>
+
+<section id="juntes">
+<p class="kicker">Representants</p>
+<h2><span class="num">2.</span>Com queden les juntes de personal</h2>
+<div id="apilades"></div>
+<div class="llegenda" id="ley2"></div>
+</section>
+
+<section id="canvi">
+<p class="kicker">2026 davant de les anteriors</p>
+<h2><span class="num">3.</span>Canvi respecte a les eleccions anteriors</h2>
+<div class="botons" id="bp3"></div>
+<div class="scroll"><table class="dades" id="tcan"></table></div>
+<p class="nota">ANPE es va presentar abans com a ANPE-FSES, i CCOOPV com a FE CCOO PV. Un guió indica que no s'hi va presentar.</p>
+</section>
+
+<section id="mapa-s">
+<p class="kicker">Mapa per comarca i municipi</p>
+<h2><span class="num">4.</span>El vot al territori</h2>
+<p class="entradeta">Cada comarca o municipi es pinta segons el percentatge del sindicat triat, o del més votat. Passa el ratolí per a vore'n el nom; prem per a vore'n el resultat complet i la llista de municipis o de centres i meses.</p>
+<div class="ample">
+<div class="botons" id="ba4"></div>
+<div class="botons" id="bp4"></div>
+<div class="botons" id="bt4"></div>
+<div class="botons" id="bu4"></div>
+<div class="botons"><input type="search" id="cerca" placeholder="Cerca un municipi, una comarca o un centre" aria-label="Cerca un municipi, una comarca o un centre"><span class="etq" id="ncerca"></span></div>
+<div class="llegenda" id="ley4"></div>
+<div id="mapa"></div>
+<p class="nota" id="resum4"></p>
+</div>
+</section>
+
+<section id="tipus">
+<p class="kicker">Tipus de centre</p>
+<h2><span class="num">5.</span>Col·legis i instituts</h2>
+<p class="entradeta" id="ent5"></p>
+<div class="botons" id="bp5"></div>
+<div class="xifres" id="xif5"></div>
+<div class="titol-graf">Percentatge en col·legis i en instituts</div>
+<div class="llegenda"><span><i style="background:var(--negre);border-radius:50%!important"></i>Col·legis</span><span><i style="background:var(--verd);transform:rotate(45deg) scale(.8)"></i>Instituts</span></div>
+<div id="parells"></div>
+<div class="botons" id="bm5"></div>
+<div class="scroll"><table class="dades" id="t5"></table></div>
+<p class="nota">Col·legis: infantil i primària (CEIP, CEP, escoles infantils). Instituts: IES i seccions de secundària. FP: centres integrats de FP. Altres: persones adultes, educació especial, escoles d'idiomes, conservatoris, escoles d'art, direccions territorials i CEFIRE. Dades en <a href="dades/vots_per_tipus_centre.csv">CSV</a>.</p>
+</section>
+
+<section id="mida">
+<p class="kicker">Meses grans i menudes</p>
+<h2><span class="num">6.</span>Mida del centre</h2>
+<p class="entradeta">Com vota el professorat segons els vots vàlids de la seua mesa: de l'escola de poble a l'institut gran.</p>
+<div class="botons" id="bp6"></div>
+<div class="scroll"><table class="dades" id="t6"></table></div>
+<p class="nota" id="n6"></p>
+</section>
+
+<section id="implantacio">
+<p class="kicker">On és cada sindicat</p>
+<h2><span class="num">7.</span>Implantació</h2>
+<p class="entradeta">En quantes meses té vots cada sindicat, quantes en guanya i quants vots li costa cada representant.</p>
+<div class="botons" id="bp7"></div>
+<div class="scroll"><table class="dades" id="t7"></table></div>
+<p class="nota">Una mesa és «guanyada» si el sindicat hi és el més votat. «Vots per representant» divideix els vots oficials entre els representants obtinguts.</p>
+</section>
+
+<section id="llindar">
+<p class="kicker">Qui es queda fora</p>
+<h2><span class="num">8.</span>Llindar del 5 %</h2>
+<p class="entradeta">Per als sindicats que no arriben al 5 % en una província: quants vots els falten i quants representants traurien si hi arribaren.</p>
+<div class="scroll"><table class="dades" id="t8"></table></div>
+<p class="nota">«Vots nous»: tots els vots afegits serien per al sindicat. «Presos al primer»: cada vot passa de la candidatura més votada a aquest sindicat, i compta doble. El repartiment es recalcula amb el mateix mètode oficial, que <span id="n8"></span></p>
+</section>
+
+<section id="territori">
+<p class="kicker">Rànquing</p>
+<h2><span class="num">9.</span>Comarques i municipis</h2>
+<p class="entradeta">On trau més vots cada sindicat, sumant totes les meses de cada comarca o municipi. S'apliquen els filtres de província i tipus de centre del mapa.</p>
+<div class="botons" id="ba9"></div>
+<div class="botons" id="bu9"></div>
+<div class="botons" id="bo9"></div>
+<div class="scroll"><table class="dades" id="t9"></table></div>
+<p class="nota" id="n9"></p>
+</section>
+
+<section id="metode">
+<p class="kicker">Fonts i càlculs</p>
+<h2>Metodologia</h2>
+<p><b>Font.</b> Resultats provisionals publicats per la Conselleria d'Educació a <a href="https://ceice.gva.es/es/web/educacion/elecciones-sindicales/resultats-provisionals">ceice.gva.es</a>, descarregats del seu servei de consulta <span id="data2"></span>. Els totals per província i els representants són els oficials; el vot per mesa es va descarregar mesa a mesa uns minuts després, i pot incloure alguna acta més que els totals.</p>
+<p><b>Repartiment.</b> S'exclouen les llistes amb menys del 5 % dels vots vàlids (candidatures i blancs). El quocient és la suma de vots de les llistes que queden dividida pels llocs de la junta (75 a Alacant i València, 41 a Castelló); cada llista rep la part entera i els llocs sobrants van a les restes majors.</p>
+<p><b>Mapa.</b> Cada mesa s'assigna al municipi del seu centre segons el catàleg de centres docents de la Generalitat; els límits de municipis i comarques són els de l'Institut Cartogràfic Valencià, simplificats. Els municipis en gris no tenen cap mesa: el seu professorat vota en un altre municipi. Sense mapa de fons: només els límits oficials.</p>
+<p><b>Tipus de centre.</b> Es dedueix de la denominació genèrica del centre on és la mesa.</p>
+<p><b>Dades.</b> En CSV: <a href="dades/vots_per_mesa.csv">per mesa</a>, <a href="dades/vots_per_municipi.csv">per municipi</a>, <a href="dades/vots_per_comarca.csv">per comarca</a> i <a href="dades/vots_per_tipus_centre.csv">per tipus de centre</a>.</p>
+</section>
+</main>
+<footer><a class="web" href="https://cgtcastello.org">cgtcastello.org</a><img src="assets/cgt-castello-verd.svg" alt="CGT Castelló"><p>Dades provisionals: poden canviar fins a la proclamació definitiva.</p></footer>
+
+<script>/*__LEAFLET_JS__*/</script>
+<script>
+{
+const D=/*__DATOS__*/null;
+const G=/*__LIMITS__*/null;
+const COL={"STEPV-Iv":"#2a78d6","ANPE":"#7b55c7","UGT":"#eb6834","CSIF":"#2aa3b8","CCOOPV":"#8c6d1f","CGT":"#e42127","CSO-COS":"#5f5e59","CSO":"#a8a59c","USOCV":"#d4589c","BLANCS":"#d9d7d0","NULS":"#9a988f"};
+const EXTRA=["#1b1a18","#6b8e23","#946b54"];
+const S=D.sind,iN=S.indexOf("NULS"),SIND=S.filter(s=>s!=="BLANCS"&&s!=="NULS"&&D.prov.some(x=>x.votos[s]>0));
+const col=s=>COL[s]||EXTRA[S.indexOf(s)%EXTRA.length];
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt=n=>Math.round(n).toLocaleString("ca-ES");
+const pc=(x,d=1)=>isFinite(x)?x.toFixed(d).replace(".",",")+" %":"–";
+const nom=s=>s==="BLANCS"?"Blancs":s==="NULS"?"Nuls":s;
+const PN=["Alacant","Castelló","València"],TN=D.tipos,tl=i=>TN[i]==="FP"?"FP":TN[i].toLowerCase();
+const st={p:-1,u:SIND.includes("CGT")?"CGT":SIND[0],vista:"u",t:-1,q:"",ordre:"v",m5:"p",ag:"c"};
+const fd=D.fecha.match(/(\d{4})-(\d\d)-(\d\d)_(\d\d)(\d\d)/);
+const MES=["de gener","de febrer","de març","d'abril","de maig","de juny","de juliol","d'agost","de setembre","d'octubre","de novembre","de desembre"];
+const ftxt=fd?`${+fd[3]} ${MES[+fd[2]-1]} de ${fd[1]}, a les ${fd[4]}:${fd[5]} h`:D.fecha;
+$("data").textContent="Dades provisionals del "+ftxt;$("data2").textContent="el "+ftxt;
+$("nmeses").textContent=fmt(D.mesas.length);
+const MUN=new Map(G.mun.map(m=>[m.c,m]));
+const munDe=m=>MUN.get(m[9]),comDe=m=>{const x=MUN.get(m[9]);return x?x.co:null};
+const CURT=[["COLEGIO DE EDUCACIÓN INFANTIL Y PRIMARIA","CEIP"],["COLEGIO PÚBLICO DE EDUCACIÓN INFANTIL, PRIMARIA Y ESO","CEIPSO"],["COLEGIO DE EDUCACIÓN PRIMARIA","CEP"],["COLEGIO PÚBLICO DE PÁRVULOS Y PRIMARIA","CP"],["INSTITUTO DE EDUCACIÓN SECUNDARIA","IES"],["SECCIÓN DE EDUCACIÓN SECUNDARIA","SES"],["CENTRO INTEGRADO PÚBLICO DE FORMACIÓN PROFESIONAL","CIPFP"],["CENTRO PÚBLICO DE EDUCACIÓN DE PERSONAS ADULTAS","FPA"],["CENTRO DE EDUCACIÓN ESPECIAL","CEE"],["ESCUELA OFICIAL DE IDIOMAS","EOI"],["CONSERVATORIO PROFESIONAL DE MÚSICA","CPM"],["CONSERVATORIO SUPERIOR DE MÚSICA","CSM"],["CONSERVATORIO PROFESIONAL DE DANZA","CPD"],["CONSERVATORIO SUPERIOR DE DANZA","CSD"],["ESCUELA INFANTIL","EI"],["ESCUELA DE ARTE Y SUPERIOR DE DISEÑO","EASD"],["ESCUELA DE ARTE Y SUPERIOR DE CERÁMICA","EASC"],["CENTRO FORMACION Y RECURSOS EDUCATIVOS","CEFIRE"],["CENTRO PÚBLICO DE EDUCACIÓN A DISTANCIA","FPA a distància"]];
+const curt=n=>{for(const[a,b]of CURT)if(n.startsWith(a))return b+" "+n.slice(a.length).replace(/^[\s(0-9)-]+/,"").trim();return n};
+
+function rep(v,bl,seats){const ks=Object.keys(v),vv=ks.reduce((a,k)=>a+v[k],0)+bl,th=.05*vv,el=ks.filter(k=>v[k]>0&&v[k]>=th),sum=el.reduce((a,k)=>a+v[k],0),r={};ks.forEach(k=>r[k]=0);
+ if(!sum)return r;const q=sum/seats;let u=0;const re=[];for(const k of el){r[k]=Math.floor(v[k]/q);u+=r[k];re.push([k,v[k]/q-r[k]])}re.sort((a,b)=>b[1]-a[1]||v[b[0]]-v[a[0]]);for(let i=0;i<seats-u;i++)r[re[i%re.length][0]]++;return r}
+function agg(p){const P=p<0?D.prov:[D.prov[p]];const v={},r={},a={};let part={mesas:0,asignados:0,blancos:0,nulos:0,totales:0},cen=0;
+ for(const x of P){for(const k in x.votos)v[k]=(v[k]||0)+x.votos[k];for(const k in x.rep)r[k]=(r[k]||0)+x.rep[k];
+  for(const k in x.ant){a[k]=a[k]||[0,0,false,false];a[k][0]+=x.ant[k][0];a[k][1]+=x.ant[k][1];a[k][2]=a[k][2]||x.ant[k][2]==="S";a[k][3]=a[k][3]||x.ant[k][3]==="S"}
+  for(const k in part)part[k]+=x.part[k];cen+=x.part.totales/(x.part.participacion/100)}
+ const vv=Object.keys(v).filter(k=>k!=="NULS").reduce((s,k)=>s+v[k],0);
+ return{v,r,a,part,val:vv,cens:cen,junta:P.reduce((s,x)=>s+x.junta,0)}}
+const bProv=id=>{$(id).innerHTML=`<span class="etq">Província</span>`+["Comunitat",...PN].map((n,i)=>`<button type="button" data-p="${i-1}" aria-pressed="${st.p===i-1}">${n}</button>`).join("")};
+const bUnio=(id,extra)=>{$(id).innerHTML=`<span class="etq">Sindicat</span>`+(extra||"")+SIND.map(s=>`<button type="button" data-u="${esc(s)}" aria-pressed="${st.vista==="u"&&st.u===s}"><i style="background:${col(s)}"></i>${esc(s)}</button>`).join("")};
+const bAg=id=>{$(id).innerHTML=`<span class="etq">Agrupa per</span><button type="button" data-ag="c" aria-pressed="${st.ag==="c"}">Comarques</button><button type="button" data-ag="m" aria-pressed="${st.ag==="m"}">Municipis</button>`};
+const val=m=>m[7].reduce((a,b)=>a+b,0)-m[7][iN];
+const guanyaV=v=>{let b=0,w=null;for(const s of SIND){const x=v[S.indexOf(s)];if(x>b){b=x;w=s}}return w};
+const trCgt=s=>s==="CGT"?' class="cgt"':"";
+
+function claus(){const t=agg(-1),o=[];
+ const w=SIND.slice().sort((a,b)=>(t.v[b]||0)-(t.v[a]||0))[0];
+ o.push(`<b>${esc(w)} guanya a la Comunitat</b> amb el ${pc(t.v[w]/t.val*100)} dels vots vàlids i ${t.r[w]} dels ${t.junta} representants.`);
+ o.push(`<b>Participació:</b> ${D.prov.map((x,i)=>`${pc(x.part.participacion)} a ${PN[i]}`).join(", ")}.`);
+ const dif=SIND.filter(s=>t.a[s]&&t.a[s][2]).map(s=>[s,(t.r[s]||0)-t.a[s][1]]).sort((a,b)=>b[1]-a[1]),up=dif.filter(d=>d[1]>0),dn=dif.filter(d=>d[1]<0);
+ if(dif.length)o.push(`<b>Respecte a les anteriors</b>${up.length?", guanyen representants "+up.map(d=>`${esc(d[0])} (+${d[1]})`).join(", "):""}${dn.length?(up.length?"; en perden ":", en perden ")+dn.map(d=>`${esc(d[0])} (${d[1]})`).join(", "):""}.`);
+ const iu=S.indexOf("CGT");
+ if(iu>=0){const g=k=>{const X=D.mesas.filter(m=>m[8]===k);return X.reduce((a,m)=>a+m[7][iu],0)/X.reduce((a,m)=>a+val(m),0)*100};o.push(`<b>CGT és molt més forta als instituts</b>: hi trau el ${pc(g(1))}, davant del ${pc(g(0))} als col·legis.`)}
+ const fora=SIND.filter(s=>(t.v[s]||0)>0&&!(t.r[s]>0));
+ if(fora.length)o.push(`<b>Es queden sense representants</b> ${fora.map(esc).join(", ")}: no arriben al 5 % en cap província on es presenten.`);
+ $("claus").innerHTML=o.map(x=>`<li>${x}</li>`).join("")}
+
+function resultats(){bProv("bp1");const t=agg(st.p);
+ $("xifres").innerHTML=[[pc(t.part.totales/t.cens*100),"participació",1],[fmt(t.part.totales),"vots emesos"],[fmt(t.part.mesas),"meses"],[fmt(t.junta),"representants en joc"]].map(c=>`<div class="xifra${c[2]?" v":""}"><b>${c[0]}</b><span>${c[1]}</span></div>`).join("");
+ const L=[...SIND.filter(s=>t.v[s]!=null).sort((a,b)=>t.v[b]-t.v[a]),"BLANCS"],mx=Math.max(...L.map(s=>t.v[s]/t.val*100));
+ $("barres").innerHTML=L.map(s=>{const p=t.v[s]/t.val*100;return `<div class="fila"><span>${esc(nom(s))}</span><div class="pista"><b style="width:${p/mx*100}%;background:${col(s)}"></b><u style="left:${5/mx*100}%"></u></div><span class="n">${pc(p)} · ${fmt(t.v[s])}</span></div>`}).join("");
+ $("tres").innerHTML=`<thead><tr><th>Candidatura</th><th>Vots</th><th>% vàlids</th><th>Representants</th></tr></thead><tbody>`+[...L,"NULS"].map(s=>`<tr${trCgt(s)}><td>${esc(nom(s))}</td><td>${fmt(t.v[s]||0)}</td><td>${s==="NULS"?"":pc((t.v[s]||0)/t.val*100)}</td><td>${s==="BLANCS"||s==="NULS"?"":t.r[s]||0}</td></tr>`).join("")+`</tbody>`}
+
+function juntes(){const all=new Set();
+ $("apilades").innerHTML=D.prov.map((x,i)=>{const L=SIND.filter(s=>x.rep[s]>0).sort((a,b)=>x.rep[b]-x.rep[a]);L.forEach(s=>all.add(s));
+  return `<div class="titol-graf">${PN[i]} · ${x.junta} representants</div><div class="apilada">${L.map(s=>`<span style="flex:${x.rep[s]};background:${col(s)}" title="${esc(s)}: ${x.rep[s]}">${x.rep[s]/x.junta>=.1?esc(s)+" "+x.rep[s]:x.rep[s]}</span>`).join("")}</div>`}).join("");
+ $("ley2").innerHTML=[...all].map(s=>`<span><i style="background:${col(s)}"></i>${esc(s)}</span>`).join("")}
+
+function canvi(){bProv("bp3");const t=agg(st.p);
+ const L=Object.keys(t.a).filter(s=>s!=="NULS").sort((a,b)=>(t.v[b]||0)-(t.v[a]||0)||t.a[b][0]-t.a[a][0]);
+ $("tcan").innerHTML=`<thead><tr><th>Candidatura</th><th>Vots abans</th><th>Vots 2026</th><th>Canvi</th><th>Repr. abans</th><th>Repr. 2026</th></tr></thead><tbody>`+L.map(s=>{const a=t.a[s],v=t.v[s]||0,r=t.r[s]||0,d=a[2]&&a[0]?(v-a[0])/a[0]*100:null,dr=r-a[1];
+  return `<tr${trCgt(s)}><td>${esc(nom(s))}</td><td>${a[2]?fmt(a[0]):"–"}</td><td>${a[3]?fmt(v):"–"}</td><td>${d==null?"":(d>0?"+":"")+pc(d,0)}</td><td>${s==="BLANCS"||!a[2]?"–":a[1]}</td><td>${s==="BLANCS"?"–":r}${s!=="BLANCS"&&a[2]&&dr?` <span class="${dr<0?"avis":""}">(${dr>0?"+":""}${dr})</span>`:""}</td></tr>`}).join("")+`</tbody>`}
+
+/* ---------- agregació territorial ---------- */
+const filtrades=()=>D.mesas.filter(m=>(st.p<0||m[0]===st.p)&&(st.t<0||m[8]===st.t));
+function agrupa(M,ag){const g=new Map();for(const m of M){const k=ag==="c"?comDe(m):m[9];if(!k)continue;let o=g.get(k);if(!o){o={k,ms:[],v:S.map(()=>0)};g.set(k,o)}o.ms.push(m);m[7].forEach((x,i)=>o.v[i]+=x)}
+ for(const o of g.values())o.val=o.v.reduce((a,b)=>a+b,0)-o.v[iN];return g}
+const nomAg=(k,ag)=>ag==="c"?k:(MUN.get(k)||{}).n||k;
+
+/* ---------- 4. mapa coroplètic ---------- */
+const barreja=(c,t)=>{const h=x=>parseInt(c.slice(x,x+2),16),m=(a,b)=>Math.round(b+(a-b)*t);return `rgb(${m(h(1),246)},${m(h(3),245)},${m(h(5),241)})`};
+const ll=g=>g.map(p=>p.map(r=>r.map(([x,y])=>[y,x])));
+let map=null,capaMun=null,capaCom=null,vores=null,clauVista=null;
+function capes(){
+ capaMun=G.mun.map(f=>({f,l:L.polygon(ll(f.g),{weight:.5,color:"#fff",fillOpacity:.9}).bindTooltip("",{sticky:true}).bindPopup("",{maxWidth:380})}));
+ capaCom=G.com.map(f=>({f,l:L.polygon(ll(f.g),{weight:1,color:"#fff",fillOpacity:.9}).bindTooltip("",{sticky:true}).bindPopup("",{maxWidth:380})}));
+ vores=L.layerGroup(G.com.map(f=>L.polygon(ll(f.g),{weight:1.6,color:"#111",fill:false,interactive:false})))}
+function mapa(){bAg("ba4");bProv("bp4");
+ $("bt4").innerHTML=`<span class="etq">Tipus de centre</span>`+["Tots",...TN].map((n,i)=>`<button type="button" data-t="${i-1}" aria-pressed="${st.t===i-1}">${n}</button>`).join("");
+ bUnio("bu4",`<button type="button" data-v="g" aria-pressed="${st.vista==="g"}">El més votat</button>`);
+ const M=filtrades(),A=agrupa(M,st.ag),iu=S.indexOf(st.u),q=st.q.trim().toLowerCase();
+ const tot=M.reduce((a,m)=>a+val(m),0),tu=M.reduce((a,m)=>a+m[7][iu],0),avg=tot?tu/tot:0,talls=[0,.5,1,1.5,2].map(k=>k*avg);
+ const color=(o,p)=>{if(st.vista==="u"&&D.prov[p]&&D.prov[p].votos[st.u]==null)return "#a9a79f";if(!o||!o.val)return null;if(st.vista==="g"){const g=guanyaV(o.v);return g?col(g):null}if(!o.v[iu])return "#fff";const sh=o.v[iu]/o.val;let k=0;while(k<4&&sh>=talls[k+1])k++;return barreja(col(st.u),(k+1)/5)};
+ if(st.vista==="g"){const W=new Set([...A.values()].map(o=>guanyaV(o.v)).filter(Boolean));$("ley4").innerHTML=`<span>Color: sindicat més votat</span>`+SIND.filter(s=>W.has(s)).map(s=>`<span><i style="background:${col(s)}"></i>${esc(s)}</span>`).join("")+`<span><i style="background:#dddbd4"></i>sense meses</span>`}
+ else $("ley4").innerHTML=`<span>% de ${esc(st.u)}:</span>`+talls.map((c,i)=>`<span><i style="background:${barreja(col(st.u),(i+1)/5)}"></i>${i===0?"menys de "+pc(talls[1]*100):i<4?"de "+pc(c*100)+" a "+pc(talls[i+1]*100):"més de "+pc(c*100)}</span>`).join("")+`<span><i style="background:#fff"></i>cap vot</span><span><i style="background:#dddbd4"></i>sense meses</span>${D.prov.some(x=>x.votos[st.u]==null)?`<span><i style="background:#a9a79f"></i>no s'hi presenta (${D.prov.map((x,i)=>x.votos[st.u]==null?PN[i]:null).filter(Boolean).join(", ")})</span>`:""}`;
+ if(!window.L){$("mapa").innerHTML='<p class="nota" style="padding:20px">No s\'ha pogut carregar el mapa.</p>';return}
+ if(!map){map=L.map("mapa",{preferCanvas:true,scrollWheelZoom:false,zoomSnap:.25}).setView([39.35,-0.45],8);
+  map.attributionControl.addAttribution("Límits: Institut Cartogràfic Valencià");
+  map.on("click",()=>map.scrollWheelZoom.enable());capes()}
+ for(const c of[...capaMun,...capaCom])c.l.remove();vores.remove();
+ const llista=st.ag==="c"?capaCom:capaMun,vis=[];let nCerca=0;
+ for(const c of llista){const f=c.f;if(st.p>=0&&f.p!==st.p)continue;const key=st.ag==="c"?f.n:f.c,o=A.get(key),fill=color(o,f.p);
+  const hit=q&&(f.n.toLowerCase().includes(q)||(st.ag==="m"&&f.co.toLowerCase().includes(q))||(o&&o.ms.some(m=>m[2].toLowerCase().includes(q)||(st.ag==="c"&&nomAg(m[9],"m").toLowerCase().includes(q)))));
+  if(hit)nCerca++;
+  c.l.setStyle({fillColor:fill||"#dddbd4",fillOpacity:fill?.92:1,weight:hit?3:(st.ag==="c"?1:.5),color:hit?"#111":"#fff"});
+  c.l.setTooltipContent(`${esc(f.n)}${st.vista==="u"&&D.prov[f.p]&&D.prov[f.p].votos[st.u]==null?` · ${esc(st.u)} no s'hi presenta`:o&&o.val?" · "+(st.vista==="g"?esc(guanyaV(o.v)||""):`${esc(st.u)} ${pc(o.v[iu]/o.val*100)}`):" · sense meses"}`);
+  c.l.setPopupContent(()=>popup(f,o));c.l.addTo(map);vis.push(hit?c.l:null)}
+ if(st.ag==="m")vores.addTo(map);
+ $("ncerca").textContent=q?`${fmt(nCerca)} ${st.ag==="c"?"comarques":"municipis"}`:"";
+ const nAmb=[...A.values()].filter(o=>o.val>0).length;
+ $("resum4").textContent=`${fmt(nAmb)} ${st.ag==="c"?"comarques":"municipis"} amb meses, ${fmt(M.length)} meses i ${fmt(tot)} vots vàlids. ${st.u}: ${fmt(tu)} vots, el ${pc(avg*100)}.`;
+ const clau=st.p+"|"+q+"|"+st.ag;
+ if(clau!==clauVista){clauVista=clau;const hits=vis.filter(Boolean);
+  if(hits.length)map.fitBounds(L.featureGroup(hits).getBounds().pad(.15),{maxZoom:12});
+  else if(st.p>=0)map.fitBounds(L.featureGroup(llista.filter(c=>c.f.p===st.p).map(c=>c.l)).getBounds(),{padding:[10,10]});
+  else map.fitBounds(L.featureGroup(capaCom.map(c=>c.l)).getBounds(),{padding:[10,10]})}}
+function popup(f,o){const iu=S.indexOf(st.u);
+ if(!o||!o.val)return `<div class="pop"><h4>${esc(f.n)}</h4><div class="m">${st.ag==="m"?esc(f.co)+" · ":""}${PN[f.p]||""}</div><p>Sense meses${st.t>=0?" d'aquest tipus de centre":""}: el professorat d'ací vota en un altre municipi.</p></div>`;
+ const rows=S.map((s,i)=>[s,o.v[i]]).filter(x=>x[1]>0).sort((a,b)=>(a[0]==="BLANCS"||a[0]==="NULS")-(b[0]==="BLANCS"||b[0]==="NULS")||b[1]-a[1]);
+ let llista;
+ if(st.ag==="c"){const mun=agrupa(o.ms,"m");llista=`<div class="sub">Municipis</div><div class="llista">${[...mun.values()].sort((a,b)=>b.val-a.val).map(x=>{const g=guanyaV(x.v);return `<div class="el"><b>${esc(nomAg(x.k,"m"))}</b><span>${x.ms.length} ${x.ms.length===1?"mesa":"meses"} · ${fmt(x.val)} vots · ${esc(st.u)}: ${fmt(x.v[iu])}${x.val?" ("+pc(x.v[iu]/x.val*100,0)+")":""}${g?" · guanya "+esc(g):""}</span></div>`}).join("")}</div>`}
+ else llista=`<div class="sub">Centres i meses</div><div class="llista">${o.ms.slice().sort((a,b)=>val(b)-val(a)).map(m=>{const vv=val(m),g=guanyaV(m[7]);return `<div class="el"><b>${esc(curt(m[2]))}</b><span>Mesa ${esc(m[1])} · ${TN[m[8]]} · ${fmt(vv)} vots · ${esc(st.u)}: ${fmt(m[7][iu])}${vv?" ("+pc(m[7][iu]/vv*100,0)+")":""}${g?" · guanya "+esc(g):""}</span></div>`}).join("")}</div>`;
+ return `<div class="pop"><h4>${esc(f.n)}</h4><div class="m">${st.ag==="m"?esc(f.co)+" · ":""}${PN[f.p]||""} · ${o.ms.length} ${o.ms.length===1?"mesa":"meses"} · ${fmt(o.val)} vots vàlids</div>
+ <table>${rows.map(([s,v])=>`<tr><td><i style="background:${col(s)}"></i>${esc(nom(s))}</td><td>${fmt(v)}</td><td>${s==="NULS"?"":pc(v/o.val*100,0)}</td></tr>`).join("")}</table>${llista}</div>`}
+
+/* ---------- 5. tipus de centre ---------- */
+function tipus(){bProv("bp5");
+ $("bm5").innerHTML=`<span class="etq">Taula en</span><button type="button" data-m5="p" aria-pressed="${st.m5==="p"}">Percentatge</button><button type="button" data-m5="v" aria-pressed="${st.m5==="v"}">Vots</button>`;
+ const M=D.mesas.filter(m=>st.p<0||m[0]===st.p),Gr=[0,1,2,3].map(t=>{const X=M.filter(m=>m[8]===t);return{n:X.length,v:S.map((_,i)=>X.reduce((a,m)=>a+m[7][i],0)),tv:X.reduce((a,m)=>a+val(m),0)}}),TT=Gr.reduce((a,g)=>a+g.tv,0);
+ $("ent5").textContent=`Com vota el professorat segons el tipus de centre on és la seua mesa${st.p<0?"":" a "+PN[st.p]}. Els col·legis sumen el ${pc(Gr[0].tv/TT*100,0)} dels vots vàlids i els instituts el ${pc(Gr[1].tv/TT*100,0)}.`;
+ $("xif5").innerHTML=Gr.map((g,i)=>`<div class="xifra"><b>${fmt(g.tv)}</b><span>vots vàlids en ${tl(i)} (${fmt(g.n)} meses)</span></div>`).join("");
+ const ix=s=>S.indexOf(s),Ls=SIND.filter(s=>Gr.some(g=>g.v[ix(s)]>0)).sort((a,b)=>(Gr[0].v[ix(b)]+Gr[1].v[ix(b)])-(Gr[0].v[ix(a)]+Gr[1].v[ix(a)]));
+ const sh=(g,s)=>g.tv?g.v[ix(s)]/g.tv*100:0,mx=Math.max(...Ls.flatMap(s=>[sh(Gr[0],s),sh(Gr[1],s)]))*1.05||1;
+ $("parells").innerHTML=Ls.map(s=>{const a=sh(Gr[0],s),b=sh(Gr[1],s),lo=Math.min(a,b),hi=Math.max(a,b);
+  return `<div class="parell"><span>${esc(s)}</span><div class="linia"><em style="left:${lo/mx*100}%;width:${(hi-lo)/mx*100}%;background:${col(s)}"></em><b style="left:${a/mx*100}%;background:var(--negre)" title="Col·legis ${pc(a)}"></b><s style="left:${b/mx*100}%;background:var(--verd)" title="Instituts ${pc(b)}"></s></div><span class="n">${pc(a)} · ${pc(b)}</span></div>`}).join("");
+ const cel=(g,s)=>st.m5==="p"?pc(sh(g,s)):fmt(g.v[ix(s)]);
+ $("t5").innerHTML=`<thead><tr><th>Candidatura</th>${TN.map(n=>`<th>${n}</th>`).join("")}<th>Total</th></tr></thead><tbody>`+[...Ls,"BLANCS"].map(s=>{const tv=Gr.reduce((a,g)=>a+g.v[ix(s)],0);return `<tr${trCgt(s)}><td>${esc(nom(s))}</td>${Gr.map(g=>`<td>${cel(g,s)}</td>`).join("")}<td>${st.m5==="p"?pc(tv/TT*100):fmt(tv)}</td></tr>`}).join("")+
+  (st.m5==="v"?`<tr><td>Nuls</td>${Gr.map(g=>`<td>${fmt(g.v[iN])}</td>`).join("")}<td>${fmt(Gr.reduce((a,g)=>a+g.v[iN],0))}</td></tr>`:"")+`<tr><td><b>Vots vàlids</b></td>${Gr.map(g=>`<td><b>${fmt(g.tv)}</b></td>`).join("")}<td><b>${fmt(TT)}</b></td></tr><tr><td>Meses</td>${Gr.map(g=>`<td>${fmt(g.n)}</td>`).join("")}<td>${fmt(Gr.reduce((a,g)=>a+g.n,0))}</td></tr></tbody>`}
+
+/* ---------- 6. mida ---------- */
+const TRAMS=[[1,10,"Fins a 10 vots"],[11,25,"De 11 a 25"],[26,50,"De 26 a 50"],[51,1e9,"Més de 50"]];
+function mida(){bProv("bp6");const M=D.mesas.filter(m=>(st.p<0||m[0]===st.p)&&val(m)>0);
+ const Gr=TRAMS.map(([a,b])=>{const X=M.filter(m=>val(m)>=a&&val(m)<=b);return{n:X.length,v:S.map((_,i)=>X.reduce((s,m)=>s+m[7][i],0)),tv:X.reduce((s,m)=>s+val(m),0)}});
+ const Ls=SIND.filter(s=>Gr.some(g=>g.v[S.indexOf(s)]>0)).sort((a,b)=>Gr.reduce((x,g)=>x+g.v[S.indexOf(b)],0)-Gr.reduce((x,g)=>x+g.v[S.indexOf(a)],0));
+ $("t6").innerHTML=`<thead><tr><th>Candidatura</th>${TRAMS.map(t=>`<th>${t[2]}</th>`).join("")}</tr></thead><tbody>`+Ls.map(s=>`<tr${trCgt(s)}><td>${esc(s)}</td>${Gr.map(g=>`<td>${pc(g.tv?g.v[S.indexOf(s)]/g.tv*100:0)}</td>`).join("")}</tr>`).join("")+`<tr><td>Meses</td>${Gr.map(g=>`<td>${fmt(g.n)}</td>`).join("")}</tr><tr><td><b>Vots vàlids</b></td>${Gr.map(g=>`<td><b>${fmt(g.tv)}</b></td>`).join("")}</tr></tbody>`;
+ const iu=S.indexOf("CGT");$("n6").textContent=iu>=0?`CGT passa del ${pc(Gr[0].tv?Gr[0].v[iu]/Gr[0].tv*100:0)} a les meses més menudes al ${pc(Gr[3].tv?Gr[3].v[iu]/Gr[3].tv*100:0)} a les més grans.`:""}
+
+/* ---------- 7. implantació ---------- */
+function implantacio(){bProv("bp7");const t=agg(st.p),M=D.mesas.filter(m=>(st.p<0||m[0]===st.p)&&val(m)>0);
+ const Ls=SIND.filter(s=>(t.v[s]||0)>0).sort((a,b)=>t.v[b]-t.v[a]);
+ $("t7").innerHTML=`<thead><tr><th>Sindicat</th><th>Meses on es presenta</th><th>Meses amb vots</th><th>% de meses</th><th>Meses guanyades</th><th>Vots per representant</th></tr></thead><tbody>`+Ls.map(s=>{const i=S.indexOf(s),pres=M.filter(m=>D.prov[m[0]].votos[s]!=null),amb=pres.filter(m=>m[7][i]>0).length,g=M.filter(m=>guanyaV(m[7])===s).length,r=t.r[s]||0;
+  return `<tr${trCgt(s)}><td>${esc(s)}</td><td>${fmt(pres.length)}</td><td>${fmt(amb)}</td><td>${pc(pres.length?amb/pres.length*100:0,0)}</td><td>${fmt(g)}</td><td>${r?fmt(t.v[s]/r):"sense representants"}</td></tr>`}).join("")+`</tbody>`}
+
+/* ---------- 8. llindar ---------- */
+function llindar(){const R=[];let ok=0;
+ D.prov.forEach((x,pi)=>{const v={};for(const s of SIND)if(x.votos[s]!=null)v[s]=x.votos[s];const bl=x.votos.BLANCS||0,ofi=rep(v,bl,x.junta);
+  if(Object.keys(v).every(s=>ofi[s]===(x.rep[s]||0)))ok++;
+  const v0=Object.values(v).reduce((a,b)=>a+b,0)+bl,big=Object.keys(v).sort((a,b)=>v[b]-v[a])[0];
+  for(const s of Object.keys(v)){if(v[s]>=.05*v0)continue;
+   let nou=null,seats=0;for(let k=1;k<=5000;k++){const w={...v};w[s]+=k;const r=rep(w,bl,x.junta);if(r[s]>0){nou=k;seats=r[s];break}}
+   let pres=null;for(let k=1;k<=v[big];k++){const w={...v};w[s]+=k;w[big]-=k;if(rep(w,bl,x.junta)[s]>0){pres=k;break}}
+   R.push({p:pi,s,v:v[s],pc:v[s]/v0*100,nou,seats,pres,big})}});
+ R.sort((a,b)=>a.p-b.p||b.v-a.v);
+ $("t8").innerHTML=`<thead><tr><th>Sindicat</th><th>Província</th><th>Vots</th><th>%</th><th>Falten (vots nous)</th><th>Falten (presos al primer)</th><th>Representants que trauria</th></tr></thead><tbody>`+R.map(r=>`<tr${trCgt(r.s)}><td>${esc(r.s)}</td><td>${PN[r.p]}</td><td>${fmt(r.v)}</td><td>${pc(r.pc,2)}</td><td>${r.nou?fmt(r.nou):"–"}</td><td>${r.pres?fmt(r.pres):"–"}</td><td>${r.seats||"–"}</td></tr>`).join("")+`</tbody>`;
+ $("n8").textContent=ok===3?"amb les dades actuals reprodueix exactament els representants oficials de les tres juntes.":`només reprodueix els representants oficials en ${ok} de les tres juntes: revisa les dades.`}
+
+/* ---------- 9. comarques i municipis ---------- */
+function territori(){bAg("ba9");bUnio("bu9");
+ $("bo9").innerHTML=`<span class="etq">Ordena per</span><button type="button" data-o="v" aria-pressed="${st.ordre==="v"}">Vots</button><button type="button" data-o="p" aria-pressed="${st.ordre==="p"}">Percentatge</button>`;
+ const iu=S.indexOf(st.u),M=filtrades(),MIN=50;let R=[...agrupa(M,st.ag).values()].filter(o=>o.val>0);
+ if(st.ordre==="p")R=R.filter(o=>o.val>=MIN);
+ R.sort(st.ordre==="v"?(a,b)=>b.v[iu]-a.v[iu]||b.val-a.val:(a,b)=>b.v[iu]/b.val-a.v[iu]/a.val||b.v[iu]-a.v[iu]);
+ const tot=M.reduce((a,m)=>a+val(m),0),tu=M.reduce((a,m)=>a+m[7][iu],0),c=st.ag==="c";
+ $("t9").innerHTML=`<thead><tr><th>${c?"Comarca":"Municipi"}</th>${c?"":"<th>Comarca</th>"}<th>Meses</th><th>Vots vàlids</th><th>Vots ${esc(st.u)}</th><th>% ${esc(st.u)}</th><th>El més votat</th></tr></thead><tbody>`+R.slice(0,c?40:30).map(o=>`<tr><td>${esc(nomAg(o.k,st.ag))}</td>${c?"":`<td>${esc((MUN.get(o.k)||{}).co||"")}</td>`}<td>${o.ms.length}</td><td>${fmt(o.val)}</td><td>${fmt(o.v[iu])}</td><td>${pc(o.v[iu]/o.val*100)}</td><td>${esc(guanyaV(o.v)||"")}</td></tr>`).join("")+`</tbody>`;
+ $("n9").textContent=`${c?"Totes les comarques amb meses":"Els 30 primers municipis"}${st.ordre==="p"?` amb almenys ${MIN} vots vàlids`:""}. En total, ${st.u} suma ${fmt(tu)} vots, el ${pc(tot?tu/tot*100:0)}, amb els filtres actuals (${st.p<0?"Comunitat":PN[st.p]}, ${st.t<0?"tots els centres":tl(st.t)}).`}
+
+function tot(){resultats();canvi();mapa();tipus();mida();implantacio();territori()}
+document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const d=b.dataset;
+ if(d.p!=null){st.p=+d.p;tot()}else if(d.t!=null){st.t=+d.t;mapa();territori()}else if(d.u!=null){st.u=d.u;st.vista="u";mapa();territori()}
+ else if(d.v){st.vista="g";mapa()}else if(d.o){st.ordre=d.o;territori()}else if(d.m5){st.m5=d.m5;tipus()}else if(d.ag){st.ag=d.ag;mapa();territori()}});
+let tq;$("cerca").addEventListener("input",e=>{clearTimeout(tq);tq=setTimeout(()=>{st.q=e.target.value;mapa()},250)});
+claus();juntes();llindar();tot();
+}
+</script>
+</body>
+</html>
