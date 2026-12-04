@@ -168,6 +168,9 @@ footer p{flex-basis:100%;font-size:13px;color:var(--text-2);margin:0}
 <h3 class="titol-graf">Madrid: de 7 a 53 delegats</h3>
 <p class="nota">Vots i delegats de CGT per DAT. Madrid és l'única comunitat on podem comparar CGT amb dades oficials dels dos anys.</p>
 <div class="scroll" id="taula-madrid"></div>
+<h3 class="titol-graf">Aragó: de 19 a 27 delegats, primera força</h3>
+<p class="nota">Delegats de CGT per província el 2026. El 2022 CGT va traure 19 delegats a tot l'Aragó i va quedar segona, darrere de CSIF (24). No tenim el detall de 2022 per província.</p>
+<div class="scroll" id="taula-arago"></div>
 <h3 class="titol-graf">Comunitat Valenciana: a prop</h3>
 <p>CGT es va presentar a Castelló i València i no va entrar a cap de les dues. A Castelló va traure 217 vots i en calien uns 400: en van faltar <b>185</b>. A València en va traure 918 i en van faltar <b>366</b>.</p>
 </section>
@@ -1962,14 +1965,21 @@ $("#taula-mod").innerHTML=`<table class="dades"><tr><th>Comunitat</th><th>Any</t
 
 /* ---------- 5. CGT ---------- */
 const A=x=>D.cgt.filter(r=>r.com==x);
-$("#xifres-cgt").innerHTML=[[fi(cgtTot),"delegats de CGT el 2026"],["53","a Madrid (de 7)"],["27","a l'Aragó, primera força"],["0","al País Valencià"]].map(([b,s],i)=>`<div class="xifra${i<3?" v":""}"><b>${b}</b><span>${s}</span></div>`).join("");
+$("#xifres-cgt").innerHTML=[[fi(cgtTot),"delegats de CGT el 2026"],["53","a Madrid (de 7)"],["27","a l'Aragó (de 19), primera força"],["0","al País Valencià"]].map(([b,s],i)=>`<div class="xifra${i<3?" v":""}"><b>${b}</b><span>${s}</span></div>`).join("");
 const files=[["Madrid","Madrid","primera força"],["Aragón","Aragó","primera força"],["Castilla y León","Castella i Lleó","7a força"],["Andalucía","Andalusia","només a Huelva"],["Comunitat Valenciana","Comunitat Valenciana","no entra"]];
-$("#taula-cgt").innerHTML=`<table class="dades"><tr><th>Comunitat</th><th>Delegats 2026</th><th>% de la junta</th><th>Delegats 2022</th><th>Posició</th><th>On entra</th></tr>${files.map(([k,n,pos])=>{const c=C[k],d=c.j26.fam.CGT||0,d22=k=="Madrid"?7:(k=="Comunitat Valenciana"?0:null);
+$("#taula-cgt").innerHTML=`<table class="dades"><tr><th>Comunitat</th><th>Delegats 2026</th><th>% de la junta</th><th>Delegats 2022</th><th>Posició</th><th>On entra</th></tr>${files.map(([k,n,pos])=>{const c=C[k],d=c.j26.fam.CGT||0,d22=c.j22.fam.CGT!=null?c.j22.fam.CGT:(k=="Comunitat Valenciana"?0:null);
  const on=A(k).filter(r=>r.any=="2026"&&r.amb!=k&&r.d>0).map(r=>(NP[r.amb]||r.amb)+" "+r.d).join(", ");return`<tr class="${d?"cgt":""}"><td>${n}</td><td>${d}</td><td>${f1(pc(d,c.j26.total))}</td><td>${d22==null?"–":d22}</td><td>${pos}</td><td class="e">${on||(k=="Castilla y León"?"sense detall per província":"–")}</td></tr>`}).join("")}</table>
-<p class="nota">A la resta de comunitats que han votat, CGT no es presenta o no en tenim dades. La CGT de 2022 fora de Madrid i la Comunitat Valenciana no surt al recull de STEs-i.</p>`;
+<p class="nota">A la resta de comunitats que han votat, CGT no es presenta o no en tenim dades. De 2022 només tenim CGT a Madrid, l'Aragó i la Comunitat Valenciana.</p>`;
 const dats=["DAT Capital","DAT Norte","DAT Sur","DAT Este","DAT Oeste"],mr=y=>Object.fromEntries(A("Madrid").filter(r=>r.any==y).map(r=>[r.amb,r]));const m22=mr("2022"),m26=mr("2026");
 const sum=(o,k)=>dats.reduce((a,d)=>a+(o[d]?o[d][k]||0:0),0);
 $("#taula-madrid").innerHTML=`<table class="dades"><tr><th>DAT</th><th>Vots 2022</th><th>% vàlids</th><th>Delegats</th><th>Vots 2026</th><th>% vàlids</th><th>Delegats</th></tr>${dats.map(d=>`<tr><td>${d.replace("DAT ","")}</td><td>${fi(m22[d].v)}</td><td>${f1(pc(m22[d].v,m22[d].val))}</td><td>${m22[d].d}</td><td>${fi(m26[d].v)}</td><td>${f1(pc(m26[d].v,m26[d].val))}</td><td>${m26[d].d}</td></tr>`).join("")}<tr class="cgt"><td>Total</td><td>${fi(sum(m22,"v"))}</td><td>${f1(pc(sum(m22,"v"),sum(m22,"val")))}</td><td>${sum(m22,"d")}</td><td>${fi(sum(m26,"v"))}</td><td>${f1(pc(sum(m26,"v"),sum(m26,"val")))}</td><td>${sum(m26,"d")}</td></tr></table>`;
+
+/* ---------- Aragó ---------- */
+{const prv=[["Zaragoza","Saragossa"],["Huesca","Osca"],["Teruel","Terol"]],hu=D.cgt.find(r=>r.amb=="Huesca"&&r.any=="2026");let tc=0,tt=0;
+ const ord=n=>["primera","segona","tercera","quarta"][n]||(n+1)+"a";
+ $("#taula-arago").innerHTML=`<table class="dades"><tr><th>Província</th><th>Delegats CGT</th><th>Total junta</th><th>% de la junta</th><th>Posició</th><th>Per davant</th></tr>${prv.map(([k,n])=>{const s=D.prov[k].sind,t=Object.values(s).reduce((a,b)=>a+b,0),c=s.CGT||0,dav=Object.entries(s).filter(([x,v])=>v>c);tc+=c;tt+=t;
+  return`<tr><td>${n}</td><td>${c}</td><td>${t}</td><td>${f1(pc(c,t))}</td><td>${ord(dav.length)}${(e=>e.length?" (empat amb "+e.join(", ")+")":"")(Object.entries(s).filter(([x,v])=>x!="CGT"&&v==c).map(([x])=>x))}</td><td class="e">${dav.map(([x,v])=>x+" "+v).join(", ")||"–"}</td></tr>`}).join("")}<tr class="cgt"><td>Aragó</td><td>${tc}</td><td>${tt}</td><td>${f1(pc(tc,tt))}</td><td>primera</td><td class="e">–</td></tr></table>
+ <p class="nota">A Osca CGT va traure ${fi(hu.v)} vots de ${fi(hu.val)} vàlids (${f1(pc(hu.v,hu.val))} %). Font 2026: escrutini oficial recollit per Arainfo. Font 2022: CSIF Aragó (provisional).</p>`}
 
 /* ---------- 6. participació ---------- */
 let PMAX=80;
