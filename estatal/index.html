@@ -105,7 +105,7 @@ footer p{flex-basis:100%;font-size:13px;color:var(--text-2);margin:0}
 </head>
 <body>
 <nav class="index" aria-label="Seccions">
-<a href="#mapa-s">1. Mapa</a><a href="#comunitats">2. Sindicats</a><a href="#vaga">3. Vaga i vot</a><a href="#models">4. Model sindical</a><a href="#cgt">5. CGT</a><a href="#participacio">6. Participació</a><a href="#fonts">Fonts</a>
+<a href="#mapa-s">1. Mapa</a><a href="#comunitats">2. Sindicats</a><a href="#models">3. Model sindical</a><a href="#cgt">4. CGT</a><a href="#participacio">5. Participació</a><a href="#fonts">Fonts</a>
 </nav>
 <main>
 <div class="capcal"><span class="etiqueta">Anàlisi estatal</span><img src="assets/cgt-castello-verd.svg" alt="CGT Castelló, Federació d'Ensenyament"></div>
@@ -140,18 +140,8 @@ footer p{flex-basis:100%;font-size:13px;color:var(--text-2);margin:0}
 <details class="taula"><summary>Veure les dades en taula</summary><div class="scroll" id="taula-com"></div></details>
 </section>
 
-<section id="vaga">
-<h2><span class="num">3</span>Hi ha relació entre vaga i vot?</h2>
-<p class="entradeta">Cada punt és una comunitat. En horitzontal, quantes setmanes de vaga indefinida en educació hi ha hagut entre 2022 i 2026. En vertical, quants punts ha guanyat o perdut el sindicat triat (percentatge de delegats de 2026 menys el de 2022).</p>
-<div class="botons" role="group" aria-label="Què es compara" id="botons-vaga"></div>
-<div id="dispersio"></div>
-<div class="nota-metode" id="conclusio-vaga"></div>
-<p class="nota" id="nota-vaga"></p>
-<details class="taula"><summary>Veure les dades en taula</summary><div class="scroll" id="taula-vaga"></div></details>
-</section>
-
 <section id="models">
-<h2><span class="num">4</span>Ha canviat el model sindical?</h2>
+<h2><span class="num">3</span>Ha canviat el model sindical?</h2>
 <p class="entradeta">Repartim els delegats en tres models de sindicalisme. És una classificació nostra i orientativa.</p>
 <ul class="claus">
 <li><b>De classe i assembleari:</b> STEs-i, CGT, CIG, CSO-COS i UOB.</li>
@@ -171,7 +161,7 @@ footer p{flex-basis:100%;font-size:13px;color:var(--text-2);margin:0}
 </section>
 
 <section id="cgt">
-<h2><span class="num">5</span>CGT a l'Estat</h2>
+<h2><span class="num">4</span>CGT a l'Estat</h2>
 <p class="entradeta">On entra, on no i quant ens ha faltat.</p>
 <div class="xifres" id="xifres-cgt"></div>
 <div class="scroll" id="taula-cgt"></div>
@@ -183,7 +173,7 @@ footer p{flex-basis:100%;font-size:13px;color:var(--text-2);margin:0}
 </section>
 
 <section id="participacio">
-<h2><span class="num">6</span>Participació</h2>
+<h2><span class="num">5</span>Participació</h2>
 <p class="entradeta">Percentatge del cens que vota, el 2022 (punt buit) i el 2026 (punt ple).</p>
 <div class="eix" id="eix-part"></div>
 <div id="parells-part"></div>
@@ -1873,7 +1863,6 @@ $("#xifres").innerHTML=[["13","comunitats han votat"],[fi(D.com.reduce((a,c)=>a+
 const mad=C["Madrid"],cv=C["Comunitat Valenciana"],ast=C["Asturias"];
 $("#claus").innerHTML=[
 `<b>CGT guanya a Madrid i a l'Aragó.</b> A Madrid passa de 7 a 53 delegats i supera CCOO (48). A l'Aragó trau 27 de 101 i guanya a Saragossa i Osca.`,
-`<b>On hi ha hagut vaga indefinida, el sindicalisme de classe creix.</b> A Madrid, Astúries i la Comunitat Valenciana pugen els STEs-i (i CGT a Madrid) i ANPE perd pes a les tres.`,
 `<b>Fora d'aquestes comunitats manen els professionals.</b> CSIF guanya a Andalusia, Castella i Lleó i Extremadura; ANPE a Castella-la Manxa i Canàries.`,
 `<b>La participació puja a tot arreu on la podem comparar</b>, sobretot a Madrid: d'un 58 % a un 69 % de vots vàlids sobre el cens.`].map(x=>`<li>${x}</li>`).join("");
 
@@ -1946,42 +1935,6 @@ $("#barres-com").innerHTML=ordCom.map(c=>{const j=c.j26,ent=Object.entries(j.fam
 function tipsBarres(sel){document.querySelectorAll(sel+" .apilada span").forEach(el=>hoverable(el,()=>{const[a,b,d,p]=el.dataset.t.split("|");return`<h4>${a}</h4><div class="m">${b}</div>${d} delegats · ${p} %`}))}
 tipsBarres("#barres-com");
 $("#taula-com").innerHTML=`<table class="dades"><tr><th>Comunitat</th><th>Total</th>${FAM.map(f=>`<th>${f}</th>`).join("")}<th>Vaga</th></tr>${ordCom.map(c=>`<tr><td>${NOM[c.nom]}</td><td>${c.j26.total}</td>${FAM.map(f=>`<td>${c.j26.fam[f]||"–"}</td>`).join("")}<td>${c.vaga}</td></tr>`).join("")}<tr class="cgt"><td>Total</td><td>${fi(T26)}</td>${FAM.map(f=>`<td>${fi(tot26[f])}</td>`).join("")}<td></td></tr></table>`;
-
-/* ---------- 3. dispersió vaga–vot ---------- */
-// Setmanes de vaga indefinida en educació (dic 2022 – dic 2026), aproximades a partir de les dates de les fonts.
-const VAGA={"Madrid":[7,"des del 14/10/2026; continua"],"Comunitat Valenciana":[4.5,"de l'11/5/2026 a mitjan juny"],"Asturias":[1.5,"del 27/5 (CSIF) i el 2/6/2025 (la resta) al 9/6/2025"],"Cantabria":[0,"vaga parcial d'activitats extraescolars des de l'1/9/2026"]};
-const setm=c=>VAGA[c.nom]?VAGA[c.nom][0]:0;
-const OPC=[["STEs-i","STEs-i","f"],["CCOO","CCOO","f"],["UGT","UGT","f"],["ANPE","ANPE","f"],["CSIF","CSIF","f"],["classe","Sindicalisme de classe","m"],["prof","Professionals","m"]];
-let opVaga="classe";
-$("#botons-vaga").innerHTML=`<span class="etq">Compara</span>`+OPC.map(([k,n,t])=>`<button type="button" data-o="${k}" aria-pressed="${k==opVaga}"><i style="background:${t=="m"?MCOL[k]:COL[k]}"></i>${n}</button>`).join("");
-document.querySelectorAll("#botons-vaga button").forEach(b=>b.onclick=()=>{opVaga=b.dataset.o;document.querySelectorAll("#botons-vaga button").forEach(x=>x.setAttribute("aria-pressed",x==b));dibuixaVaga()});
-function quota(c,y,k,t){if(t=="m"){const m=y=="2026"?c.m26:c.m22,j=y=="2026"?c.j26:c.j22;if(!j.total)return null;return pc(m[k]||0,j.total)}return share(y=="2026"?c.j26:c.j22,k)}
-function pearson(p){const n=p.length,mx=p.reduce((a,q)=>a+q.x,0)/n,my=p.reduce((a,q)=>a+q.y,0)/n;let sxy=0,sxx=0,syy=0;p.forEach(q=>{sxy+=(q.x-mx)*(q.y-my);sxx+=(q.x-mx)**2;syy+=(q.y-my)**2});return{r:sxy/Math.sqrt(sxx*syy),b:sxy/sxx,a:my-sxy/sxx*mx}}
-function dibuixaVaga(){const[k,nom,t]=OPC.find(o=>o[0]==opVaga),col=t=="m"?MCOL[k]:COL[k];
- const pts=[],fora=[];D.com.forEach(c=>{const a=quota(c,"2022",k,t),b=quota(c,"2026",k,t);if(a==null||b==null){fora.push(NOM[c.nom]);return}pts.push({c,x:setm(c),y:b-a,a,b})});
- const W=820,H=460,ml=56,mr=150,mt=20,mb=50,X0=0,X1=8;let ymin=Math.min(-5,...pts.map(p=>p.y)),ymax=Math.max(5,...pts.map(p=>p.y));ymin=Math.floor(ymin/5)*5;ymax=Math.ceil(ymax/5)*5;
- const sx=x=>ml+(x-X0)/(X1-X0)*(W-ml-mr),sy=y=>mt+(ymax-y)/(ymax-ymin)*(H-mt-mb);
- let h=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Dispersió: setmanes de vaga i canvi de ${nom}">`;
- for(let y=ymin;y<=ymax;y+=5)h+=`<line x1="${ml}" x2="${W-mr}" y1="${sy(y)}" y2="${sy(y)}" stroke="${y==0?"#111":"#e4e2dd"}" stroke-width="${y==0?1.5:1}"/><text x="${ml-8}" y="${sy(y)+4}" class="ax" text-anchor="end">${y>0?"+":""}${y}</text>`;
- for(let x=0;x<=8;x+=2)h+=`<text x="${sx(x)}" y="${H-mb+20}" class="ax" text-anchor="middle">${x}</text>`;
- h+=`<text x="${(ml+W-mr)/2}" y="${H-8}" class="ax" text-anchor="middle">setmanes de vaga indefinida →</text><text x="14" y="${(mt+H-mb)/2}" class="ax" text-anchor="middle" transform="rotate(-90 14 ${(mt+H-mb)/2})">punts guanyats o perduts</text>`;
- const R=pearson(pts);
- h+=`<line x1="${sx(0)}" x2="${sx(7.5)}" y1="${sy(R.a)}" y2="${sy(R.a+R.b*7.5)}" stroke="${col}" stroke-width="2" stroke-dasharray="6 4" opacity=".8"/>`;
- // etiquetes sense solapar (agrupades per x)
- const lab=pts.map(p=>({p,ly:sy(p.y)})).sort((a,b)=>a.p.x-b.p.x||a.ly-b.ly);const grups={};lab.forEach(l=>(grups[l.p.x]=grups[l.p.x]||[]).push(l));
- Object.values(grups).forEach(g=>{for(let i=1;i<g.length;i++)if(g[i].ly-g[i-1].ly<16)g[i].ly=g[i-1].ly+16;
-  const off=g.reduce((a,l)=>a+(l.ly-sy(l.p.y)),0)/g.length;g.forEach(l=>l.ly-=off);g.forEach(l=>l.dx=g.length>2?38:11)});
- lab.forEach(({p,ly,dx})=>{const cx=sx(p.x),cy=sy(p.y),parc=p.c.vaga=="Parcial";
-  h+=`<g class="pt" tabindex="0" data-n="${p.c.nom}"><circle cx="${cx}" cy="${cy}" r="12" fill="transparent"/><circle cx="${cx}" cy="${cy}" r="6.5" fill="${parc?"#fff":col}" stroke="${parc?col:"#fff"}" stroke-width="${parc?2.5:2}"/></g>${dx>11?`<line x1="${cx+7}" y1="${cy}" x2="${cx+dx-3}" y2="${ly}" stroke="#8a8883" stroke-width="1"/>`:""}<text x="${cx+dx}" y="${ly+4}" class="lb">${NOM[p.c.nom]}</text>`});
- h+="</svg>";$("#dispersio").innerHTML=h;
- document.querySelectorAll("#dispersio .pt").forEach(el=>hoverable(el,()=>{const p=pts.find(q=>q.c.nom==el.dataset.n);return`<h4>${NOM[p.c.nom]}</h4><div class="m">${nom}</div>2022: ${f1(p.a)} % · 2026: <b>${f1(p.b)} %</b><br>Canvi: <b>${p.y>=0?"+":""}${f1(p.y)} punts</b><br>Vaga: ${p.x?String(p.x).replace(".",",")+" setmanes":"cap indefinida"}${VAGA[p.c.nom]?` (${VAGA[p.c.nom][1]})`:""}`}));
- const amb=pts.filter(p=>p.x>0),sense=pts.filter(p=>p.x==0),m=a=>a.length?a.reduce((s,p)=>s+p.y,0)/a.length:null,s=x=>x==null?"–":(x>=0?"+":"")+f1(x);
- const sM=pts.filter(p=>p.c.nom!="Madrid"),rM=sM.length>2?pearson(sM).r:null;
- const r=R.r,força=Math.abs(r)>=.7?"forta":Math.abs(r)>=.4?"moderada":"feble o nul·la";
- $("#conclusio-vaga").innerHTML=`<b>${nom}: correlació ${força} (r = ${f1(r).replace(",",",")}, ${pts.length} comunitats).</b> ${r>0?"Com més setmanes de vaga, més puja.":"Com més setmanes de vaga, més baixa."} De mitjana, ${s(m(amb))} punts on hi ha hagut vaga indefinida i ${s(m(sense))} on no. Madrid pesa molt${rM!=null?`: sense Madrid, r = ${f1(rM)}`:""}. Són poques comunitats i només tres amb vaga, així que és un indici, no una prova.`;
- $("#nota-vaga").innerHTML=`Línia discontínua: tendència (regressió lineal). Punt buit: Cantàbria, amb vaga parcial d'extraescolars. Setmanes aproximades a partir de les dates de les fonts. ${fora.length?`No es poden comparar per falta de dades de 2022: ${fora.join(", ")}.`:""}`;
- $("#taula-vaga").innerHTML=`<table class="dades"><tr><th>Comunitat</th><th>Setmanes de vaga</th><th>2022</th><th>2026</th><th>Canvi</th></tr>${[...pts].sort((a,b)=>b.x-a.x||b.y-a.y).map(p=>`<tr><td>${NOM[p.c.nom]}</td><td>${String(p.x).replace(".",",")}</td><td>${f1(p.a)}</td><td>${f1(p.b)}</td><td>${s(p.y)}</td></tr>`).join("")}</table>`}
-dibuixaVaga();
 
 /* ---------- 4. model sindical ---------- */
 const MODNC=[...MOD,"nc"];MCOL.nc="#d9d7d2";MNOM.nc="No consta";
