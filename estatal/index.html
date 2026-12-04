@@ -863,17 +863,31 @@ const D={
    },
    "j22": {
     "fam": {
-     "STEs-i": 44,
      "ANPE": 54,
      "CCOO": 28,
      "CSIF": 59,
-     "UGT": 30
+     "UGT": 30,
+     "STEs-i": 44,
+     "Altres": 16,
+     "CGT": 7
     },
-    "total": null,
-    "suma": 215,
-    "complet": false,
-    "models": null,
-    "sind": {}
+    "total": 238,
+    "suma": 238,
+    "complet": true,
+    "models": {
+     "prof": 129,
+     "confed": 58,
+     "classe": 51
+    },
+    "sind": {
+     "ANPE": 54,
+     "CCOO": 28,
+     "CSIF": 59,
+     "UGT": 30,
+     "STECyL-i": 44,
+     "ASPES": 16,
+     "CGT": 7
+    }
    },
    "m26": {
     "classe": 46,
@@ -883,10 +897,11 @@ const D={
     "nc": 0
    },
    "m22": {
-    "classe": 44,
+    "classe": 51,
     "confed": 58,
-    "prof": 113,
-    "altres": 0
+    "prof": 129,
+    "altres": 0,
+    "nc": 0
    },
    "p26": 54.35,
    "p22": 50.91,
@@ -935,20 +950,30 @@ const D={
    },
    "j22": {
     "fam": {
+     "ANPE": 38,
      "STEs-i": 31,
      "Altres": 13,
-     "ANPE": 38,
      "CCOO": 9,
      "UGT": 0,
      "CSIF": 7
     },
-    "total": null,
+    "total": 98,
     "suma": 98,
-    "complet": false,
-    "models": null,
+    "complet": true,
+    "models": {
+     "prof": 58,
+     "classe": 31,
+     "confed": 9
+    },
     "sind": {
+     "ANPE": 38,
      "STEC-IC": 31,
-     "INSUCAN": 13
+     "INSUCAN": 13,
+     "CCOO": 9,
+     "UGT": 0,
+     "CSIF": 7,
+     "USPS-SEPCA": 0,
+     "SEPCA": 0
     }
    },
    "m26": {
@@ -962,7 +987,8 @@ const D={
     "classe": 31,
     "confed": 9,
     "prof": 58,
-    "altres": 0
+    "altres": 0,
+    "nc": 0
    },
    "p26": null,
    "p22": null,
@@ -1087,17 +1113,29 @@ const D={
    },
    "j22": {
     "fam": {
-     "STEs-i": 56,
      "ANPE": 78,
      "CCOO": 45,
      "CSIF": 116,
-     "UGT": 26
+     "UGT": 26,
+     "STEs-i": 56,
+     "Altres": 43,
+     "CGT": 15
     },
-    "total": null,
-    "suma": 321,
+    "total": 382,
+    "suma": 379,
     "complet": false,
     "models": null,
-    "sind": {}
+    "sind": {
+     "ANPE": 78,
+     "CCOO": 45,
+     "CSIF": 116,
+     "UGT": 26,
+     "USTEA": 56,
+     "ASADIAN": 28,
+     "CGT": 15,
+     "APIA": 8,
+     "DxP": 7
+    }
    },
    "m26": {
     "classe": 69,
@@ -1107,10 +1145,11 @@ const D={
     "nc": 0
    },
    "m22": {
-    "classe": 56,
+    "classe": 71,
     "confed": 71,
-    "prof": 194,
-    "altres": 0
+    "prof": 237,
+    "altres": 0,
+    "nc": 3
    },
    "p26": null,
    "p22": null,
@@ -1841,6 +1880,26 @@ const D={
    "p": null,
    "val": null,
    "dt": 95.0
+  },
+  {
+   "com": "Castilla y León",
+   "amb": "Castilla y León",
+   "any": "2022",
+   "v": null,
+   "d": 7,
+   "p": 2.94,
+   "val": null,
+   "dt": 238.0
+  },
+  {
+   "com": "Andalucía",
+   "amb": "Andalucía",
+   "any": "2022",
+   "v": null,
+   "d": 15,
+   "p": 3.93,
+   "val": null,
+   "dt": 382.0
   }
  ],
  "estatal": {
@@ -1939,14 +1998,14 @@ $("#taula-mapa").innerHTML=`<table class="dades"><tr><th>Província</th><th>Comu
 const tot26={},tot22={},inc22=new Set();
 D.com.forEach(c=>{FAM.forEach(f=>{tot26[f]=(tot26[f]||0)+(c.j26.fam[f]||0);tot22[f]=(tot22[f]||0)+(c.j22.fam[f]||0)})});
 // 2022: CGT i Altres no consten a totes les comunitats (Castella i Lleó, Canàries i Andalusia només tenen les 5 grans)
-["CGT","Altres"].forEach(f=>inc22.add(f));
+
 const T26=Object.values(tot26).reduce((a,b)=>a+b,0);
 const ordEstat=FAM.filter(f=>tot26[f]).sort((a,b)=>tot26[b]-tot26[a]);
 const maxE=Math.max(...ordEstat.map(f=>Math.max(tot26[f],tot22[f]||0)));
 $("#estat-fam").innerHTML=ordEstat.map(f=>{const a=tot22[f],b=tot26[f],d=b-a,inc=inc22.has(f);
  return`<div class="estat" tabindex="0" data-f="${f}"><span>${f=="Altres"?"Altres":f}</span><div class="pista"><b style="width:${b/maxE*100}%;background:${COL[f]}"></b>${a?`<u style="left:${a/maxE*100}%"></u>`:""}</div><span class="n"><b>${fi(b)}</b> <small>${f1(pc(b,T26))} %</small><br><small>${inc?`2022: almenys ${fi(a)}`:`2022: ${fi(a)} · <span class="${d>=0?"puja":"baixa"}">${d>=0?"+":""}${d}</span>`}</small></span></div>`}).join("");
 document.querySelectorAll("#estat-fam .estat").forEach(el=>hoverable(el,()=>{const f=el.dataset.f;return`<h4>${f}</h4><div class="m">Delegats a les 13 comunitats</div>2026: <b>${fi(tot26[f])}</b> (${f1(pc(tot26[f],T26))} %)<br>2022: ${inc22.has(f)?"almenys ":""}${fi(tot22[f])}`}));
-$("#nota-estat").innerHTML=`Total 2026: ${fi(T26)} delegats. STEs-i agrupa els sindicats de la Confederació (STEPV, STEM, STEI…). El 2022 de CGT i Altres és incomplet: a Castella i Lleó, Canàries i Andalusia només tenim les dades de STEs-i, ANPE, CCOO, CSIF i UGT. El comunicat estatal de STEs-i del 4/12 dona xifres més altes (STEs-i 675, ANPE 457, CSIF 356, CCOO 347, UGT 160) que no hem pogut quadrar amb les juntes; ací només sumem els delegats de les juntes docents de les 13 comunitats.`;
+$("#nota-estat").innerHTML=`Total 2026: ${fi(T26)} delegats. STEs-i agrupa els sindicats de la Confederació (STEPV, STEM, STEI…). A més, el 2022 hi ha 7 delegats que no consten al detall (4 a Galícia i 3 a Andalusia). El comunicat estatal de STEs-i del 4/12 dona xifres més altes (STEs-i 675, ANPE 457, CSIF 356, CCOO 347, UGT 160) que no hem pogut quadrar amb les juntes; ací només sumem els delegats de les juntes docents de les 13 comunitats.`;
 $("#llegenda-fam").innerHTML=FAM.map(f=>`<span><i style="background:${COL[f]}"></i>${f}</span>`).join("");
 const ordCom=[...D.com].sort((a,b)=>(b.j26.total||0)-(a.j26.total||0));
 function barra(fams,total,cols,noms,etq){return`<div class="apilada">${Object.entries(fams).filter(x=>x[1]>0).map(([f,d])=>{const p=pc(d,total);return`<span tabindex="0" data-t="${etq}|${noms(f)}|${d}|${f1(p)}" style="width:${p}%;background:${cols[f]};color:${ink(cols[f])}">${p>=9?Math.round(p)+"%":""}</span>`}).join("")}</div>`}
@@ -1963,10 +2022,10 @@ const COMP=D.com.filter(c=>c.j22.total&&c.j26.total),noComp=D.com.filter(c=>!c.j
 const sumM=(cs,y)=>{const o={};cs.forEach(c=>{const m=y=="2026"?c.m26:c.m22;MODNC.forEach(k=>o[k]=(o[k]||0)+(m[k]||0))});o.total=Object.values(o).reduce((a,b)=>a+b,0);return o};
 const E22=sumM(COMP,"2022"),E26=sumM(COMP,"2026"),E26t=sumM(D.com,"2026");
 const filaE=(et,o,sub)=>`<div class="com"><span>${et}</span>${barra(ordena(o,MODNC),o.total,MCOL,m=>MNOM[m],et)}<span class="n">${fi(o.total)}${sub?"<br>"+sub:""}</span></div>`;
-$("#estat-mod").innerHTML=filaE(`2022`,E22,`${COMP.length} comunitats`)+filaE(`2026`,E26,`les mateixes`)+`<div style="height:8px"></div>`+filaE(`2026, totes`,E26t,`13 comunitats`);
+$("#estat-mod").innerHTML=filaE(`2022`,E22,`${COMP.length} comunitats`)+filaE(`2026`,E26,COMP.length==D.com.length?"":`les mateixes`)+(COMP.length<D.com.length?`<div style="height:8px"></div>`+filaE(`2026, totes`,E26t,`13 comunitats`):"");
 tipsBarres("#estat-mod");
 const dE=k=>pc(E26[k],E26.total)-pc(E22[k],E22.total);
-$("#nota-mod").innerHTML=`Comparem les ${COMP.length} comunitats amb dades dels dos anys. Queden fora ${noComp.join(", ")}, perquè de 2022 no en tenim el total. A les ${COMP.length} comparables, el sindicalisme de classe passa del ${f1(pc(E22.classe,E22.total))} % al ${f1(pc(E26.classe,E26.total))} % (${dE("classe")>=0?"+":""}${f1(dE("classe"))} punts), la concertació del ${f1(pc(E22.confed,E22.total))} % al ${f1(pc(E26.confed,E26.total))} % i els professionals del ${f1(pc(E22.prof,E22.total))} % al ${f1(pc(E26.prof,E26.total))} %.`;
+$("#nota-mod").innerHTML=`Comparem les ${COMP.length} comunitats que han votat. ${noComp.length?`Queden fora ${noComp.join(", ")}, perquè de 2022 no en tenim el total. `:""}Entre 2022 i 2026, el sindicalisme de classe passa del ${f1(pc(E22.classe,E22.total))} % al ${f1(pc(E26.classe,E26.total))} % (${dE("classe")>=0?"+":""}${f1(dE("classe"))} punts), la concertació del ${f1(pc(E22.confed,E22.total))} % al ${f1(pc(E26.confed,E26.total))} % i els professionals del ${f1(pc(E22.prof,E22.total))} % al ${f1(pc(E26.prof,E26.total))} %.`;
 let opMod="classe";
 $("#botons-mod").innerHTML=`<span class="etq">Model</span>`+MOD.slice(0,3).map(m=>`<button type="button" data-m="${m}" aria-pressed="${m==opMod}"><i style="background:${MCOL[m]}"></i>${MNOM[m]}</button>`).join("");
 document.querySelectorAll("#botons-mod button").forEach(b=>b.onclick=()=>{opMod=b.dataset.m;document.querySelectorAll("#botons-mod button").forEach(x=>x.setAttribute("aria-pressed",x==b));dibuixaMod()});
@@ -1983,10 +2042,10 @@ $("#taula-mod").innerHTML=`<table class="dades"><tr><th>Comunitat</th><th>Any</t
 /* ---------- 5. CGT ---------- */
 const A=x=>D.cgt.filter(r=>r.com==x);
 $("#xifres-cgt").innerHTML=[[fi(cgtTot),"delegats de CGT el 2026"],["53","a Madrid (de 7)"],["27","a l'Aragó (de 19), primera força"],["0","al País Valencià"]].map(([b,s],i)=>`<div class="xifra${i<3?" v":""}"><b>${b}</b><span>${s}</span></div>`).join("");
-const files=[["Madrid","Madrid","primera força"],["Aragón","Aragó","primera força"],["Castilla y León","Castella i Lleó","7a força"],["Andalucía","Andalusia","només a Huelva"],["Comunitat Valenciana","Comunitat Valenciana","no entra"]];
+const files=[["Madrid","Madrid","primera força"],["Aragón","Aragó","primera força"],["Castilla y León","Castella i Lleó","7a força"],["Andalucía","Andalusia","només a Huelva (de 15)"],["Comunitat Valenciana","Comunitat Valenciana","no entra"]];
 $("#taula-cgt").innerHTML=`<table class="dades"><tr><th>Comunitat</th><th>Delegats 2026</th><th>% de la junta</th><th>Delegats 2022</th><th>Posició</th><th>On entra</th></tr>${files.map(([k,n,pos])=>{const c=C[k],d=c.j26.fam.CGT||0,d22=c.j22.fam.CGT!=null?c.j22.fam.CGT:(k=="Comunitat Valenciana"?0:null);
  const on=A(k).filter(r=>r.any=="2026"&&r.amb!=k&&r.d>0).map(r=>(NP[r.amb]||r.amb)+" "+r.d).join(", ");return`<tr class="${d?"cgt":""}"><td>${n}</td><td>${d}</td><td>${f1(pc(d,c.j26.total))}</td><td>${d22==null?"–":d22}</td><td>${pos}</td><td class="e">${on||(k=="Castilla y León"?"sense detall per província":"–")}</td></tr>`}).join("")}</table>
-<p class="nota">A la resta de comunitats que han votat, CGT no es presenta o no en tenim dades. De 2022 només tenim CGT a Madrid, l'Aragó i la Comunitat Valenciana.</p>`;
+<p class="nota">A la resta de comunitats que han votat, CGT no es presenta o no en tenim dades. Dades de 2022: oficials a Madrid i la Comunitat Valenciana; CSIF a l'Aragó; recull de STEs-i a Castella i Lleó i Andalusia. A Andalusia CGT passa de 15 delegats a 2.</p>`;
 const dats=["DAT Capital","DAT Norte","DAT Sur","DAT Este","DAT Oeste"],mr=y=>Object.fromEntries(A("Madrid").filter(r=>r.any==y).map(r=>[r.amb,r]));const m22=mr("2022"),m26=mr("2026");
 const sum=(o,k)=>dats.reduce((a,d)=>a+(o[d]?o[d][k]||0:0),0);
 $("#taula-madrid").innerHTML=`<table class="dades"><tr><th>DAT</th><th>Vots 2022</th><th>% vàlids</th><th>Delegats</th><th>Vots 2026</th><th>% vàlids</th><th>Delegats</th></tr>${dats.map(d=>`<tr><td>${d.replace("DAT ","")}</td><td>${fi(m22[d].v)}</td><td>${f1(pc(m22[d].v,m22[d].val))}</td><td>${m22[d].d}</td><td>${fi(m26[d].v)}</td><td>${f1(pc(m26[d].v,m26[d].val))}</td><td>${m26[d].d}</td></tr>`).join("")}<tr class="cgt"><td>Total</td><td>${fi(sum(m22,"v"))}</td><td>${f1(pc(sum(m22,"v"),sum(m22,"val")))}</td><td>${sum(m22,"d")}</td><td>${fi(sum(m26,"v"))}</td><td>${f1(pc(sum(m26,"v"),sum(m26,"val")))}</td><td>${sum(m26,"d")}</td></tr></table>`;
