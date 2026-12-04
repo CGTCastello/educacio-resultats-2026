@@ -1,0 +1,634 @@
+comunidad;ambito;anyo;candidatura;votos;delegados;pct_validos;fuente;estado
+Madrid;DAT Capital;2026;ANPE;1967;9;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Capital;2026;CCOO;2581;11;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Capital;2026;CGT;4297;19;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Capital;2026;CSIF;1487;6;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Capital;2026;STEM;3261;14;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Capital;2026;UGT;849;4;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Capital;2026;BLANCO;230;;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Capital;2026;_validos;14672;;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Capital;2026;_delegados_total;63;;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Capital;2026;_censo;21573;;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Norte;2026;ANPE;584;5;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Norte;2026;CCOO;904;7;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Norte;2026;CGT;875;7;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Norte;2026;CSIF;390;3;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Norte;2026;STEM;727;6;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Norte;2026;UGT;322;3;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Norte;2026;BLANCO;90;;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Norte;2026;_validos;3892;;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Norte;2026;_delegados_total;31;;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Norte;2026;_censo;5453;;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Sur;2026;ANPE;2123;10;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Sur;2026;CCOO;3409;15;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Sur;2026;CGT;2874;13;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Sur;2026;CSIF;1303;6;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Sur;2026;DM;214;0;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Sur;2026;STEM;2107;10;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Sur;2026;UGT;1197;5;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Sur;2026;BLANCO;206;;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Sur;2026;_validos;13433;;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Sur;2026;_delegados_total;59;;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Sur;2026;_censo;19088;;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Este;2026;ANPE;920;5;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Este;2026;CCOO;1541;9;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Este;2026;CGT;1174;7;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Este;2026;CSIF;1281;7;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Este;2026;DM;131;0;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Este;2026;STEM;1694;10;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Este;2026;UGT;512;3;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Este;2026;BLANCO;131;;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Este;2026;_validos;7384;;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Este;2026;_delegados_total;41;;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Este;2026;_censo;10597;;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Oeste;2026;ANPE;953;8;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Oeste;2026;CCOO;666;6;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Oeste;2026;CGT;840;7;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Oeste;2026;CSIF;665;6;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Oeste;2026;DM;82;0;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Oeste;2026;STEM;688;6;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Oeste;2026;UGT;194;0;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Oeste;2026;BLANCO;76;;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Oeste;2026;_validos;4164;;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Oeste;2026;_delegados_total;33;;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Oeste;2026;_censo;6160;;;comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026);definitivo
+Madrid;DAT Capital;2022;ANPE;2671;17;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Capital;2022;CCOO;3316;20;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Capital;2022;CGT;685;4;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Capital;2022;CSIF;1653;10;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Capital;2022;CSIT;137;0;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Capital;2022;STEM;452;0;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Capital;2022;UGT;1024;6;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Capital;2022;ASI;75;0;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Capital;2022;BLANCO;445;;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Capital;2022;_validos;10458;;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Capital;2022;_delegados_total;57;;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Capital;2022;_censo;18541;;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Norte;2022;ANPE;698;8;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Norte;2022;CCOO;820;9;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Norte;2022;CGT;222;3;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Norte;2022;CSIF;486;6;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Norte;2022;CSIT;72;0;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Norte;2022;UGT;255;3;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Norte;2022;BLANCO;149;;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Norte;2022;_validos;2702;;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Norte;2022;_delegados_total;29;;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Norte;2022;_censo;4724;;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Sur;2022;ANPE;3408;21;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Sur;2022;CCOO;2864;18;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Sur;2022;CGT;474;0;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Sur;2022;CSIF;1418;9;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Sur;2022;CSIT;418;0;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Sur;2022;STEM;311;0;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Sur;2022;UGT;795;5;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Sur;2022;ASI;67;0;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Sur;2022;BLANCO;366;;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Sur;2022;_validos;10121;;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Sur;2022;_delegados_total;53;;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Sur;2022;_censo;16832;;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Este;2022;ANPE;1256;11;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Este;2022;CCOO;1505;13;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Este;2022;CGT;218;0;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Este;2022;CSIF;1250;11;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Este;2022;CSIT;184;0;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Este;2022;STEM;207;0;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Este;2022;UGT;482;4;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Este;2022;USO;76;0;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Este;2022;BLANCO;235;;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Este;2022;_validos;5413;;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Este;2022;_delegados_total;39;;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Este;2022;_censo;9175;;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Oeste;2022;ANPE;963;11;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Oeste;2022;CCOO;846;10;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Oeste;2022;CGT;124;0;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Oeste;2022;CSIF;722;8;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Oeste;2022;CSIT;112;0;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Oeste;2022;STEM;136;0;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Oeste;2022;UGT;177;2;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Oeste;2022;BLANCO;149;;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Oeste;2022;_validos;3229;;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Oeste;2022;_delegados_total;31;;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Madrid;DAT Oeste;2022;_censo;5498;;;comunidad.madrid rh13_20221202_informe_reparto_junta_def.pdf;definitivo
+Cantabria;Cantabria;2026;STEC;2368;18;;STEC, resultados provisionales 3/12/2026 (cantabriastec.org);provisional
+Cantabria;Cantabria;2026;ANPE;2080;15;;STEC, resultados provisionales 3/12/2026 (cantabriastec.org);provisional
+Cantabria;Cantabria;2026;CCOO;764;6;;STEC, resultados provisionales 3/12/2026 (cantabriastec.org);provisional
+Cantabria;Cantabria;2026;UGT;294;0;;STEC, resultados provisionales 3/12/2026 (cantabriastec.org);provisional
+Cantabria;Cantabria;2026;CSIF;241;0;;STEC, resultados provisionales 3/12/2026 (cantabriastec.org);provisional
+Cantabria;Cantabria;2026;TÚ;220;0;;STEC, resultados provisionales 3/12/2026 (cantabriastec.org);provisional
+Cantabria;Cantabria;2026;BLANCO;102;;;STEC, resultados provisionales 3/12/2026 (cantabriastec.org);provisional
+Cantabria;Cantabria;2026;_nulos;41;;;STEC, resultados provisionales 3/12/2026 (cantabriastec.org);provisional
+Cantabria;Cantabria;2026;_emitidos;6106;;;STEC, resultados provisionales 3/12/2026 (cantabriastec.org);provisional
+Cantabria;Cantabria;2026;_censo;9528;;;STEC, resultados provisionales 3/12/2026 (cantabriastec.org);provisional
+Cantabria;Cantabria;2026;_delegados_total;39;;;STEC, resultados provisionales 3/12/2026 (cantabriastec.org);provisional
+Cantabria;Cantabria;2022;STEC;1919;15;;STEC, resultados oficiales 1/12/2022 (cantabriastec.org);definitivo
+Cantabria;Cantabria;2022;ANPE;1507;12;;STEC, resultados oficiales 1/12/2022 (cantabriastec.org);definitivo
+Cantabria;Cantabria;2022;CCOO;540;4;;STEC, resultados oficiales 1/12/2022 (cantabriastec.org);definitivo
+Cantabria;Cantabria;2022;TÚ;424;3;;STEC, resultados oficiales 1/12/2022 (cantabriastec.org);definitivo
+Cantabria;Cantabria;2022;UGT;302;3;;STEC, resultados oficiales 1/12/2022 (cantabriastec.org);definitivo
+Cantabria;Cantabria;2022;CSIF;251;0;;STEC, resultados oficiales 1/12/2022 (cantabriastec.org);definitivo
+Cantabria;Cantabria;2022;BLANCO;149;;;STEC, resultados oficiales 1/12/2022 (cantabriastec.org);definitivo
+Cantabria;Cantabria;2022;_nulos;83;;;STEC, resultados oficiales 1/12/2022 (cantabriastec.org);definitivo
+Cantabria;Cantabria;2022;_emitidos;5175;;;STEC, resultados oficiales 1/12/2022 (cantabriastec.org);definitivo
+Cantabria;Cantabria;2022;_censo;8856;;;STEC, resultados oficiales 1/12/2022 (cantabriastec.org);definitivo
+Cantabria;Cantabria;2022;_delegados_total;37;;;STEC, resultados oficiales 1/12/2022 (cantabriastec.org);definitivo
+Illes Balears;Mallorca;2026;UGT;773;5;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears";provisional
+Illes Balears;Mallorca;2026;STEI;2264;15;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears";provisional
+Illes Balears;Mallorca;2026;ANPE;1618;10;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears";provisional
+Illes Balears;Mallorca;2026;SIAU;880;6;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears";provisional
+Illes Balears;Mallorca;2026;UOB;675;4;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears";provisional
+Illes Balears;Mallorca;2026;Alternativa;367;2;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears";provisional
+Illes Balears;Mallorca;2026;CCOO;472;3;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears";provisional
+Illes Balears;Mallorca;2026;_censo;12564;;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears";provisional
+Illes Balears;Mallorca;2026;_emitidos;7122;;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears";provisional
+Illes Balears;Mallorca;2026;_delegados_total;45;;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears";provisional
+Illes Balears;Mallorca;2022;UGT;377;;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears (2022 sense delegats per illa)";definitivo
+Illes Balears;Mallorca;2022;STEI;1430;;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears (2022 sense delegats per illa)";definitivo
+Illes Balears;Mallorca;2022;ANPE;1020;;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears (2022 sense delegats per illa)";definitivo
+Illes Balears;Mallorca;2022;SIAU;603;;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears (2022 sense delegats per illa)";definitivo
+Illes Balears;Mallorca;2022;UOB;551;;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears (2022 sense delegats per illa)";definitivo
+Illes Balears;Mallorca;2022;Alternativa;370;;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears (2022 sense delegats per illa)";definitivo
+Illes Balears;Mallorca;2022;CCOO;332;;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears (2022 sense delegats per illa)";definitivo
+Illes Balears;Mallorca;2022;_delegados_total;41;;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears (2022 sense delegats per illa)";definitivo
+Illes Balears;Menorca;2026;UGT;199;4;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears";provisional
+Illes Balears;Menorca;2026;STEI;296;6;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears";provisional
+Illes Balears;Menorca;2026;ANPE;318;7;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears";provisional
+Illes Balears;Menorca;2026;SIAU;74;2;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears";provisional
+Illes Balears;Menorca;2026;UOB;128;3;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears";provisional
+Illes Balears;Menorca;2026;CCOO;70;1;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears";provisional
+Illes Balears;Menorca;2026;_censo;1631;;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears";provisional
+Illes Balears;Menorca;2026;_emitidos;1103;;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears";provisional
+Illes Balears;Menorca;2026;_delegados_total;23;;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears";provisional
+Illes Balears;Menorca;2022;UGT;111;;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears (2022 sense delegats per illa)";definitivo
+Illes Balears;Menorca;2022;STEI;227;;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears (2022 sense delegats per illa)";definitivo
+Illes Balears;Menorca;2022;ANPE;101;;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears (2022 sense delegats per illa)";definitivo
+Illes Balears;Menorca;2022;SIAU;39;;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears (2022 sense delegats per illa)";definitivo
+Illes Balears;Menorca;2022;UOB;100;;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears (2022 sense delegats per illa)";definitivo
+Illes Balears;Menorca;2022;Alternativa;22;;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears (2022 sense delegats per illa)";definitivo
+Illes Balears;Menorca;2022;CCOO;64;;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears (2022 sense delegats per illa)";definitivo
+Illes Balears;Menorca;2022;_delegados_total;23;;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears (2022 sense delegats per illa)";definitivo
+Illes Balears;Eivissa i Formentera;2026;UGT;108;2;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears";provisional
+Illes Balears;Eivissa i Formentera;2026;STEI;320;5;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears";provisional
+Illes Balears;Eivissa i Formentera;2026;ANPE;379;6;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears";provisional
+Illes Balears;Eivissa i Formentera;2026;CSIF;186;3;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears";provisional
+Illes Balears;Eivissa i Formentera;2026;SIAU;157;3;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears";provisional
+Illes Balears;Eivissa i Formentera;2026;UOB;108;2;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears";provisional
+Illes Balears;Eivissa i Formentera;2026;Alternativa;109;2;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears";provisional
+Illes Balears;Eivissa i Formentera;2026;CCOO;114;2;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears";provisional
+Illes Balears;Eivissa i Formentera;2026;_censo;2621;;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears";provisional
+Illes Balears;Eivissa i Formentera;2026;_emitidos;1502;;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears";provisional
+Illes Balears;Eivissa i Formentera;2026;_delegados_total;25;;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears";provisional
+Illes Balears;Eivissa i Formentera;2022;UGT;84;;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears (2022 sense delegats per illa)";definitivo
+Illes Balears;Eivissa i Formentera;2022;STEI;298;;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears (2022 sense delegats per illa)";definitivo
+Illes Balears;Eivissa i Formentera;2022;ANPE;224;;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears (2022 sense delegats per illa)";definitivo
+Illes Balears;Eivissa i Formentera;2022;CSIF;59;;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears (2022 sense delegats per illa)";definitivo
+Illes Balears;Eivissa i Formentera;2022;SIAU;81;;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears (2022 sense delegats per illa)";definitivo
+Illes Balears;Eivissa i Formentera;2022;UOB;63;;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears (2022 sense delegats per illa)";definitivo
+Illes Balears;Eivissa i Formentera;2022;Alternativa;87;;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears (2022 sense delegats per illa)";definitivo
+Illes Balears;Eivissa i Formentera;2022;CCOO;59;;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears (2022 sense delegats per illa)";definitivo
+Illes Balears;Eivissa i Formentera;2022;_delegados_total;23;;;"UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears (2022 sense delegats per illa)";definitivo
+Galicia;Galicia;2026;CIG;;80;53.3;"Nós Diario 3-4/12/2026 con datos de la CIG (delegados por sindicato; % de voto válido)";provisional (sindical)
+Galicia;Galicia;2026;CCOO;;25;15;"Nós Diario 3-4/12/2026 con datos de la CIG (delegados por sindicato; % de voto válido)";provisional (sindical)
+Galicia;Galicia;2026;ANPE;;15;9.6;"Nós Diario 3-4/12/2026 con datos de la CIG (delegados por sindicato; % de voto válido)";provisional (sindical)
+Galicia;Galicia;2026;CSIF;;12;7.5;"Nós Diario 3-4/12/2026 con datos de la CIG (delegados por sindicato; % de voto válido)";provisional (sindical)
+Galicia;Galicia;2026;STEG;;12;7.1;"Nós Diario 3-4/12/2026 con datos de la CIG (delegados por sindicato; % de voto válido)";provisional (sindical)
+Galicia;Galicia;2026;UXT;;6;4.6;"Nós Diario 3-4/12/2026 con datos de la CIG (delegados por sindicato; % de voto válido)";provisional (sindical)
+Galicia;Galicia;2026;_emitidos;34589;;;"Nós Diario 3-4/12/2026 con datos de la CIG (delegados por sindicato; % de voto válido)";provisional (sindical)
+Galicia;Galicia;2026;_delegados_total;150;;;"Nós Diario 3-4/12/2026 con datos de la CIG (delegados por sindicato; % de voto válido)";provisional (sindical)
+Galicia;Galicia;2022;CIG;;67;;Nós Diario 3/12/2026 (resumen 2022);definitivo
+Galicia;Galicia;2022;CCOO;;34;;Nós Diario 3/12/2026 (resumen 2022);definitivo
+Galicia;Galicia;2022;ANPE;;18;;Nós Diario 3/12/2026 (resumen 2022);definitivo
+Galicia;Galicia;2022;STEG;;10;;Nós Diario 3/12/2026 (resumen 2022);definitivo
+Galicia;Galicia;2022;CSIF;;9;;Nós Diario 3/12/2026 (resumen 2022);definitivo
+Galicia;Galicia;2022;UXT;;8;;Nós Diario 3/12/2026 (resumen 2022);definitivo
+Galicia;Galicia;2022;_delegados_total;146;;;Nós Diario 3/12/2026 (resumen 2022);definitivo
+Galicia;A Coruña;2026;_delegados_total;49;;;CIG-Ensino 4/12/2026;provisional (sindical)
+Galicia;Pontevedra;2026;_delegados_total;45;;;CIG-Ensino 4/12/2026;provisional (sindical)
+Galicia;Lugo;2026;_delegados_total;29;;;CIG-Ensino 4/12/2026;provisional (sindical)
+Galicia;Ourense;2026;_delegados_total;27;;;CIG-Ensino 4/12/2026;provisional (sindical)
+Aragón;Zaragoza;2026;CGT;;14;28.5;Arainfo 4/12/2026, citando el escrutinio oficial del Gobierno de Aragón (PDF oficial no localizado);oficial (vía prensa)
+Aragón;Zaragoza;2026;CSIF;;12;;Arainfo 4/12/2026, citando el escrutinio oficial del Gobierno de Aragón (PDF oficial no localizado);oficial (vía prensa)
+Aragón;Zaragoza;2026;CCOO;;8;;Arainfo 4/12/2026, citando el escrutinio oficial del Gobierno de Aragón (PDF oficial no localizado);oficial (vía prensa)
+Aragón;Zaragoza;2026;STEA-i;;6;;Arainfo 4/12/2026, citando el escrutinio oficial del Gobierno de Aragón (PDF oficial no localizado);oficial (vía prensa)
+Aragón;Zaragoza;2026;ANPE;;4;;Arainfo 4/12/2026, citando el escrutinio oficial del Gobierno de Aragón (PDF oficial no localizado);oficial (vía prensa)
+Aragón;Zaragoza;2026;UGT;;3;;Arainfo 4/12/2026, citando el escrutinio oficial del Gobierno de Aragón (PDF oficial no localizado);oficial (vía prensa)
+Aragón;Zaragoza;2026;_delegados_total;47;;;Arainfo 4/12/2026, citando el escrutinio oficial del Gobierno de Aragón (PDF oficial no localizado);oficial (vía prensa)
+Aragón;Huesca;2026;CGT;529;8;28.7;"Arainfo 4/12/2026, citando el escrutinio oficial del Gobierno de Aragón (PDF oficial no localizado); votos CGT y válidos: El Diario de Huesca";oficial (vía prensa)
+Aragón;Huesca;2026;CSIF;;6;;"Arainfo 4/12/2026, citando el escrutinio oficial del Gobierno de Aragón (PDF oficial no localizado); votos CGT y válidos: El Diario de Huesca";oficial (vía prensa)
+Aragón;Huesca;2026;ANPE;;4;;"Arainfo 4/12/2026, citando el escrutinio oficial del Gobierno de Aragón (PDF oficial no localizado); votos CGT y válidos: El Diario de Huesca";oficial (vía prensa)
+Aragón;Huesca;2026;UGT;;4;;"Arainfo 4/12/2026, citando el escrutinio oficial del Gobierno de Aragón (PDF oficial no localizado); votos CGT y válidos: El Diario de Huesca";oficial (vía prensa)
+Aragón;Huesca;2026;STEA-i;;4;;"Arainfo 4/12/2026, citando el escrutinio oficial del Gobierno de Aragón (PDF oficial no localizado); votos CGT y válidos: El Diario de Huesca";oficial (vía prensa)
+Aragón;Huesca;2026;CCOO;;3;;"Arainfo 4/12/2026, citando el escrutinio oficial del Gobierno de Aragón (PDF oficial no localizado); votos CGT y válidos: El Diario de Huesca";oficial (vía prensa)
+Aragón;Huesca;2026;_validos;1836;;;"Arainfo 4/12/2026, citando el escrutinio oficial del Gobierno de Aragón (PDF oficial no localizado); votos CGT y válidos: El Diario de Huesca";oficial (vía prensa)
+Aragón;Huesca;2026;_delegados_total;29;;;"Arainfo 4/12/2026, citando el escrutinio oficial del Gobierno de Aragón (PDF oficial no localizado); votos CGT y válidos: El Diario de Huesca";oficial (vía prensa)
+Aragón;Teruel;2026;CSIF;;6;25.4;Arainfo 4/12/2026, citando el escrutinio oficial del Gobierno de Aragón (PDF oficial no localizado);oficial (vía prensa)
+Aragón;Teruel;2026;CGT;;5;20.9;Arainfo 4/12/2026, citando el escrutinio oficial del Gobierno de Aragón (PDF oficial no localizado);oficial (vía prensa)
+Aragón;Teruel;2026;UGT;;5;;Arainfo 4/12/2026, citando el escrutinio oficial del Gobierno de Aragón (PDF oficial no localizado);oficial (vía prensa)
+Aragón;Teruel;2026;CCOO;;4;;Arainfo 4/12/2026, citando el escrutinio oficial del Gobierno de Aragón (PDF oficial no localizado);oficial (vía prensa)
+Aragón;Teruel;2026;ANPE;;3;;Arainfo 4/12/2026, citando el escrutinio oficial del Gobierno de Aragón (PDF oficial no localizado);oficial (vía prensa)
+Aragón;Teruel;2026;STEA-i;;2;;Arainfo 4/12/2026, citando el escrutinio oficial del Gobierno de Aragón (PDF oficial no localizado);oficial (vía prensa)
+Aragón;Teruel;2026;_delegados_total;25;;;Arainfo 4/12/2026, citando el escrutinio oficial del Gobierno de Aragón (PDF oficial no localizado);oficial (vía prensa)
+Aragón;Aragón;2026;_censo;20199;;;Arainfo 4/12/2026, citando el escrutinio oficial del Gobierno de Aragón (PDF oficial no localizado);oficial (vía prensa)
+Aragón;Aragón;2026;_participacion;42.8;;;Arainfo 4/12/2026, citando el escrutinio oficial del Gobierno de Aragón (PDF oficial no localizado);oficial (vía prensa)
+Aragón;Aragón;2026;_delegados_total;101;;;Arainfo 4/12/2026, citando el escrutinio oficial del Gobierno de Aragón (PDF oficial no localizado);oficial (vía prensa)
+Aragón;Aragón;2022;_participacion;36.5;;;Arainfo 4/12/2026, citando el escrutinio oficial del Gobierno de Aragón (PDF oficial no localizado);definitivo
+Aragón;Aragón;2022;_delegados_total;95;;;Arainfo 4/12/2026, citando el escrutinio oficial del Gobierno de Aragón (PDF oficial no localizado);definitivo
+Región de Murcia;Murcia;2026;SIDI;4632;24;;SIDI vía Cartagena Actualidad 3/12/2026;provisional (sindical)
+Región de Murcia;Murcia;2026;ANPE;3939;21;;SIDI vía Cartagena Actualidad 3/12/2026;provisional (sindical)
+Región de Murcia;Murcia;2026;STERM;2938;15;;SIDI vía Cartagena Actualidad 3/12/2026;provisional (sindical)
+Región de Murcia;Murcia;2026;CCOO;2084;11;;SIDI vía Cartagena Actualidad 3/12/2026;provisional (sindical)
+Región de Murcia;Murcia;2026;UGT;657;0;;SIDI vía Cartagena Actualidad 3/12/2026;provisional (sindical)
+Región de Murcia;Murcia;2026;CSIF;488;0;;SIDI vía Cartagena Actualidad 3/12/2026;provisional (sindical)
+Región de Murcia;Murcia;2026;_votos_candidaturas;14738;;;SIDI vía Cartagena Actualidad 3/12/2026;provisional (sindical)
+Región de Murcia;Murcia;2026;_delegados_total;71;;;SIDI vía Cartagena Actualidad 3/12/2026;provisional (sindical)
+Región de Murcia;Murcia;2022;SIDI;4373;23;;SIDI vía Cartagena Actualidad 3/12/2026 (variaciones respecto a 2022);definitivo
+Región de Murcia;Murcia;2022;ANPE;3114;16;;SIDI vía Cartagena Actualidad 3/12/2026 (variaciones respecto a 2022);definitivo
+Región de Murcia;Murcia;2022;STERM;2224;12;;SIDI vía Cartagena Actualidad 3/12/2026 (variaciones respecto a 2022);definitivo
+Región de Murcia;Murcia;2022;CCOO;2311;12;;SIDI vía Cartagena Actualidad 3/12/2026 (variaciones respecto a 2022);definitivo
+Región de Murcia;Murcia;2022;UGT;;0;;SIDI vía Cartagena Actualidad 3/12/2026 (variaciones respecto a 2022);definitivo
+Región de Murcia;Murcia;2022;CSIF;;0;;SIDI vía Cartagena Actualidad 3/12/2026 (variaciones respecto a 2022);definitivo
+Región de Murcia;Murcia;2022;_votos_candidaturas;13271;;;SIDI vía Cartagena Actualidad 3/12/2026 (variaciones respecto a 2022);definitivo
+Región de Murcia;Murcia;2022;_delegados_total;63;;;SIDI vía Cartagena Actualidad 3/12/2026 (variaciones respecto a 2022);definitivo
+Extremadura;Extremadura;2026;CSIF;;28;;"PIDE (sindicatopide.org/elecciones2026) para delegados; COPE 4/12/2026 para válidos y censo";provisional (sindical)
+Extremadura;Extremadura;2026;PIDE;;25;;"PIDE (sindicatopide.org/elecciones2026) para delegados; COPE 4/12/2026 para válidos y censo";provisional (sindical)
+Extremadura;Extremadura;2026;ANPE;;12;;"PIDE (sindicatopide.org/elecciones2026) para delegados; COPE 4/12/2026 para válidos y censo";provisional (sindical)
+Extremadura;Extremadura;2026;CCOO;;8;;"PIDE (sindicatopide.org/elecciones2026) para delegados; COPE 4/12/2026 para válidos y censo";provisional (sindical)
+Extremadura;Extremadura;2026;UGT;;5;;"PIDE (sindicatopide.org/elecciones2026) para delegados; COPE 4/12/2026 para válidos y censo";provisional (sindical)
+Extremadura;Extremadura;2026;_validos;12362;;;"PIDE (sindicatopide.org/elecciones2026) para delegados; COPE 4/12/2026 para válidos y censo";provisional (sindical)
+Extremadura;Extremadura;2026;_censo;18370;;;"PIDE (sindicatopide.org/elecciones2026) para delegados; COPE 4/12/2026 para válidos y censo";provisional (sindical)
+Extremadura;Extremadura;2026;_delegados_total;78;;;"PIDE (sindicatopide.org/elecciones2026) para delegados; COPE 4/12/2026 para válidos y censo";provisional (sindical)
+Extremadura;Badajoz;2026;_delegados_total;45;;;PIDE;provisional (sindical)
+Extremadura;Cáceres;2026;_delegados_total;33;;;PIDE;provisional (sindical)
+Extremadura;Extremadura;2022;CSIF;;24;;elDiario.es Extremadura 4/12/2026 (variaciones respecto a 2022);definitivo
+Extremadura;Extremadura;2022;PIDE;;24;;elDiario.es Extremadura 4/12/2026 (variaciones respecto a 2022);definitivo
+Extremadura;Extremadura;2022;ANPE;;13;;elDiario.es Extremadura 4/12/2026 (variaciones respecto a 2022);definitivo
+Extremadura;Extremadura;2022;CCOO;;7;;elDiario.es Extremadura 4/12/2026 (variaciones respecto a 2022);definitivo
+Extremadura;Extremadura;2022;UGT;;6;;elDiario.es Extremadura 4/12/2026 (variaciones respecto a 2022);definitivo
+Extremadura;Extremadura;2022;_delegados_total;74;;;elDiario.es Extremadura 4/12/2026 (variaciones respecto a 2022);definitivo
+Castilla-La Mancha;Toledo;2026;UGT;223;0;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";provisional (sindical)
+Castilla-La Mancha;Toledo;2026;CSIF;962;7;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";provisional (sindical)
+Castilla-La Mancha;Toledo;2026;CCOO;637;5;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";provisional (sindical)
+Castilla-La Mancha;Toledo;2026;ANPE;1864;14;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";provisional (sindical)
+Castilla-La Mancha;Toledo;2026;STE-CLM;2276;17;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";provisional (sindical)
+Castilla-La Mancha;Toledo;2026;_delegados_total;43;;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";provisional (sindical)
+Castilla-La Mancha;Toledo;2022;UGT;294;3;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";definitivo (según STE-CLM)
+Castilla-La Mancha;Toledo;2022;CSIF;922;8;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";definitivo (según STE-CLM)
+Castilla-La Mancha;Toledo;2022;CCOO;572;5;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";definitivo (según STE-CLM)
+Castilla-La Mancha;Toledo;2022;ANPE;1457;12;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";definitivo (según STE-CLM)
+Castilla-La Mancha;Toledo;2022;STE-CLM;1582;13;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";definitivo (según STE-CLM)
+Castilla-La Mancha;Toledo;2022;_delegados_total;41;;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";definitivo (según STE-CLM)
+Castilla-La Mancha;Albacete;2026;UGT;180;0;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";provisional (sindical)
+Castilla-La Mancha;Albacete;2026;CSIF;311;3;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";provisional (sindical)
+Castilla-La Mancha;Albacete;2026;CCOO;562;5;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";provisional (sindical)
+Castilla-La Mancha;Albacete;2026;ANPE;1883;17;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";provisional (sindical)
+Castilla-La Mancha;Albacete;2026;STE-CLM;944;8;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";provisional (sindical)
+Castilla-La Mancha;Albacete;2026;_delegados_total;33;;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";provisional (sindical)
+Castilla-La Mancha;Albacete;2022;UGT;188;2;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";definitivo (según STE-CLM)
+Castilla-La Mancha;Albacete;2022;CSIF;261;2;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";definitivo (según STE-CLM)
+Castilla-La Mancha;Albacete;2022;CCOO;638;6;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";definitivo (según STE-CLM)
+Castilla-La Mancha;Albacete;2022;ANPE;1533;14;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";definitivo (según STE-CLM)
+Castilla-La Mancha;Albacete;2022;STE-CLM;718;7;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";definitivo (según STE-CLM)
+Castilla-La Mancha;Albacete;2022;_delegados_total;31;;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";definitivo (según STE-CLM)
+Castilla-La Mancha;Ciudad Real;2026;UGT;149;0;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";provisional (sindical)
+Castilla-La Mancha;Ciudad Real;2026;CSIF;675;5;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";provisional (sindical)
+Castilla-La Mancha;Ciudad Real;2026;CCOO;600;5;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";provisional (sindical)
+Castilla-La Mancha;Ciudad Real;2026;ANPE;1674;13;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";provisional (sindical)
+Castilla-La Mancha;Ciudad Real;2026;STE-CLM;1464;12;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";provisional (sindical)
+Castilla-La Mancha;Ciudad Real;2026;_delegados_total;35;;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";provisional (sindical)
+Castilla-La Mancha;Ciudad Real;2022;UGT;576;0;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";definitivo (según STE-CLM)
+Castilla-La Mancha;Ciudad Real;2022;CSIF;687;6;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";definitivo (según STE-CLM)
+Castilla-La Mancha;Ciudad Real;2022;CCOO;611;6;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";definitivo (según STE-CLM)
+Castilla-La Mancha;Ciudad Real;2022;ANPE;1361;13;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";definitivo (según STE-CLM)
+Castilla-La Mancha;Ciudad Real;2022;STE-CLM;1111;10;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";definitivo (según STE-CLM)
+Castilla-La Mancha;Ciudad Real;2022;_delegados_total;35;;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";definitivo (según STE-CLM)
+Castilla-La Mancha;Guadalajara;2026;UGT;148;2;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";provisional (sindical)
+Castilla-La Mancha;Guadalajara;2026;CSIF;457;6;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";provisional (sindical)
+Castilla-La Mancha;Guadalajara;2026;CCOO;402;5;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";provisional (sindical)
+Castilla-La Mancha;Guadalajara;2026;ANPE;780;9;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";provisional (sindical)
+Castilla-La Mancha;Guadalajara;2026;STE-CLM;588;7;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";provisional (sindical)
+Castilla-La Mancha;Guadalajara;2026;_delegados_total;29;;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";provisional (sindical)
+Castilla-La Mancha;Guadalajara;2022;UGT;126;2;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";definitivo (según STE-CLM)
+Castilla-La Mancha;Guadalajara;2022;CSIF;442;6;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";definitivo (según STE-CLM)
+Castilla-La Mancha;Guadalajara;2022;CCOO;316;4;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";definitivo (según STE-CLM)
+Castilla-La Mancha;Guadalajara;2022;ANPE;580;8;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";definitivo (según STE-CLM)
+Castilla-La Mancha;Guadalajara;2022;STE-CLM;508;7;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";definitivo (según STE-CLM)
+Castilla-La Mancha;Guadalajara;2022;_delegados_total;27;;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";definitivo (según STE-CLM)
+Castilla-La Mancha;Cuenca;2026;UGT;126;2;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";provisional (sindical)
+Castilla-La Mancha;Cuenca;2026;CSIF;305;4;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";provisional (sindical)
+Castilla-La Mancha;Cuenca;2026;CCOO;393;5;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";provisional (sindical)
+Castilla-La Mancha;Cuenca;2026;ANPE;730;9;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";provisional (sindical)
+Castilla-La Mancha;Cuenca;2026;STE-CLM;532;7;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";provisional (sindical)
+Castilla-La Mancha;Cuenca;2026;_delegados_total;27;;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";provisional (sindical)
+Castilla-La Mancha;Cuenca;2022;UGT;142;2;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";definitivo (según STE-CLM)
+Castilla-La Mancha;Cuenca;2022;CSIF;257;4;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";definitivo (según STE-CLM)
+Castilla-La Mancha;Cuenca;2022;CCOO;393;6;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";definitivo (según STE-CLM)
+Castilla-La Mancha;Cuenca;2022;ANPE;561;9;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";definitivo (según STE-CLM)
+Castilla-La Mancha;Cuenca;2022;STE-CLM;399;6;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";definitivo (según STE-CLM)
+Castilla-La Mancha;Cuenca;2022;_delegados_total;27;;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";definitivo (según STE-CLM)
+Castilla-La Mancha;Castilla-La Mancha;2026;UGT;819;4;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";provisional (sindical) · el gráfico regional no cuadra con la suma provincial
+Castilla-La Mancha;Castilla-La Mancha;2026;CSIF;2697;25;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";provisional (sindical) · el gráfico regional no cuadra con la suma provincial
+Castilla-La Mancha;Castilla-La Mancha;2026;CCOO;2566;25;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";provisional (sindical) · el gráfico regional no cuadra con la suma provincial
+Castilla-La Mancha;Castilla-La Mancha;2026;ANPE;6843;62;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";provisional (sindical) · el gráfico regional no cuadra con la suma provincial
+Castilla-La Mancha;Castilla-La Mancha;2026;STE-CLM;5765;51;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";provisional (sindical) · el gráfico regional no cuadra con la suma provincial
+Castilla-La Mancha;Castilla-La Mancha;2026;_delegados_total;167;;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";provisional (sindical) · el gráfico regional no cuadra con la suma provincial
+Castilla-La Mancha;Castilla-La Mancha;2022;UGT;926;9;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";definitivo (según STE-CLM)
+Castilla-La Mancha;Castilla-La Mancha;2022;CSIF;2569;26;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";definitivo (según STE-CLM)
+Castilla-La Mancha;Castilla-La Mancha;2022;CCOO;2530;27;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";definitivo (según STE-CLM)
+Castilla-La Mancha;Castilla-La Mancha;2022;ANPE;5492;56;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";definitivo (según STE-CLM)
+Castilla-La Mancha;Castilla-La Mancha;2022;STE-CLM;4318;43;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";definitivo (según STE-CLM)
+Castilla-La Mancha;Castilla-La Mancha;2022;_delegados_total;161;;;"STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos";definitivo (según STE-CLM)
+Castilla y León;Castilla y León;2026;CSIF;4565;63;;Heraldo de León / desdesoria 4/12/2026 (datos de CSIF, provisionales);provisional (sindical)
+Castilla y León;Castilla y León;2026;ANPE;;53;;Heraldo de León / desdesoria 4/12/2026 (datos de CSIF, provisionales);provisional (sindical)
+Castilla y León;Castilla y León;2026;STECyL-i;;37;15.23;Heraldo de León / desdesoria 4/12/2026 (datos de CSIF, provisionales);provisional (sindical)
+Castilla y León;Castilla y León;2026;CCOO;;31;;Heraldo de León / desdesoria 4/12/2026 (datos de CSIF, provisionales);provisional (sindical)
+Castilla y León;Castilla y León;2026;UGT;;26;;Heraldo de León / desdesoria 4/12/2026 (datos de CSIF, provisionales);provisional (sindical)
+Castilla y León;Castilla y León;2026;ASPES-TISCYL-CESM;;24;;Heraldo de León / desdesoria 4/12/2026 (datos de CSIF, provisionales);provisional (sindical)
+Castilla y León;Castilla y León;2026;CGT;;9;;Heraldo de León / desdesoria 4/12/2026 (datos de CSIF, provisionales);provisional (sindical)
+Castilla y León;Castilla y León;2026;_censo;32598;;;Heraldo de León / desdesoria 4/12/2026 (datos de CSIF, provisionales);provisional (sindical)
+Castilla y León;Castilla y León;2026;_participacion;54.35;;;Heraldo de León / desdesoria 4/12/2026 (datos de CSIF, provisionales);provisional (sindical)
+Castilla y León;Castilla y León;2026;_delegados_total;243;;;Heraldo de León / desdesoria 4/12/2026 (datos de CSIF, provisionales);provisional (sindical)
+Castilla y León;Ávila;2026;CSIF;417;7;;Heraldo de León / desdesoria 4/12/2026 (datos de CSIF, provisionales);provisional (sindical)
+Castilla y León;Burgos;2026;CSIF;523;7;;Heraldo de León / desdesoria 4/12/2026 (datos de CSIF, provisionales);provisional (sindical)
+Castilla y León;León;2026;CSIF;1027;10;;Heraldo de León / desdesoria 4/12/2026 (datos de CSIF, provisionales);provisional (sindical)
+Castilla y León;Palencia;2026;CSIF;316;6;;Heraldo de León / desdesoria 4/12/2026 (datos de CSIF, provisionales);provisional (sindical)
+Castilla y León;Salamanca;2026;CSIF;707;9;;Heraldo de León / desdesoria 4/12/2026 (datos de CSIF, provisionales);provisional (sindical)
+Castilla y León;Segovia;2026;CSIF;236;4;;Heraldo de León / desdesoria 4/12/2026 (datos de CSIF, provisionales);provisional (sindical)
+Castilla y León;Soria;2026;CSIF;234;6;;Heraldo de León / desdesoria 4/12/2026 (datos de CSIF, provisionales);provisional (sindical)
+Castilla y León;Valladolid;2026;CSIF;774;8;;Heraldo de León / desdesoria 4/12/2026 (datos de CSIF, provisionales);provisional (sindical)
+Castilla y León;Zamora;2026;CSIF;331;6;;Heraldo de León / desdesoria 4/12/2026 (datos de CSIF, provisionales);provisional (sindical)
+Castilla y León;Salamanca;2026;ANPE;678;8;;La Gaceta de Salamanca 4/12/2026;provisional
+Castilla y León;Salamanca;2026;CCOO;332;4;;La Gaceta de Salamanca 4/12/2026;provisional
+Castilla y León;Salamanca;2026;_participacion;58.38;;;La Gaceta de Salamanca 4/12/2026;provisional
+Castilla y León;Ávila;2026;ANPE;332;6;22.62;Ávilared 4/12/2026;provisional
+Castilla y León;Ávila;2026;_delegados_total;25;;;Ávilared 4/12/2026;provisional
+Castilla y León;Palencia;2026;ANPE;573;10;;Palencia en la Red 4/12/2026;provisional
+Castilla y León;Soria;2026;STECyL-i;190;4;;desdesoria 4/12/2026;provisional
+Castilla y León;Soria;2026;_delegados_total;23;;;desdesoria 4/12/2026;provisional
+Canarias;Canarias;2026;ANPE;;42;;Canarias7 4/12/2026 (datos provisionales);provisional
+Canarias;Canarias;2026;STEC-IC;;36;;Canarias7 4/12/2026 (datos provisionales);provisional
+Canarias;Canarias;2026;INSUCAN;;9;;Canarias7 4/12/2026 (datos provisionales);provisional
+Canarias;Canarias;2026;CCOO;;8;;Canarias7 4/12/2026 (datos provisionales);provisional
+Canarias;Canarias;2026;CSIF;;7;;Canarias7 4/12/2026 (datos provisionales);provisional
+Canarias;Canarias;2026;UGT;;4;;Canarias7 4/12/2026 (datos provisionales);provisional
+Canarias;Canarias;2026;_delegados_total;106;;;Canarias7 4/12/2026 (datos provisionales);provisional
+Canarias;Las Palmas;2026;STEC-IC;;21;;Canarias7 4/12/2026 (datos provisionales);provisional
+Canarias;Las Palmas;2026;ANPE;;18;;Canarias7 4/12/2026 (datos provisionales);provisional
+Canarias;Las Palmas;2026;UGT;;4;;Canarias7 4/12/2026 (datos provisionales);provisional
+Canarias;Santa Cruz de Tenerife;2026;ANPE;;24;;Canarias7 4/12/2026 (datos provisionales);provisional
+Canarias;Santa Cruz de Tenerife;2026;UGT;;0;;Canarias7 4/12/2026 (datos provisionales);provisional
+Canarias;Canarias;2022;ANPE;;38;;Canarias7 4/12/2026 (datos provisionales) (variaciones);definitivo
+Canarias;Canarias;2022;STEC-IC;;31;;Canarias7 4/12/2026 (datos provisionales) (variaciones);definitivo
+Canarias;Canarias;2022;INSUCAN;;13;;Canarias7 4/12/2026 (datos provisionales) (variaciones);definitivo
+Canarias;Canarias;2022;CCOO;;9;;Canarias7 4/12/2026 (datos provisionales) (variaciones);definitivo
+Canarias;Canarias;2022;UGT;;0;;Canarias7 4/12/2026 (datos provisionales) (variaciones);definitivo
+Estatal;Estado (sin Cataluña, Euskadi, Navarra, Ceuta, Melilla, La Rioja);2026;STEs-i;;675;;EFE vía Canarias7 4/12/2026 (comunicado de STEs-i);provisional (sindical)
+Estatal;Estado (sin Cataluña, Euskadi, Navarra, Ceuta, Melilla, La Rioja);2026;ANPE;;457;;EFE vía Canarias7 4/12/2026 (comunicado de STEs-i);provisional (sindical)
+Estatal;Estado (sin Cataluña, Euskadi, Navarra, Ceuta, Melilla, La Rioja);2026;CSIF;;356;;EFE vía Canarias7 4/12/2026 (comunicado de STEs-i);provisional (sindical)
+Estatal;Estado (sin Cataluña, Euskadi, Navarra, Ceuta, Melilla, La Rioja);2026;CCOO;;347;;EFE vía Canarias7 4/12/2026 (comunicado de STEs-i);provisional (sindical)
+Estatal;Estado (sin Cataluña, Euskadi, Navarra, Ceuta, Melilla, La Rioja);2026;UGT;;160;;EFE vía Canarias7 4/12/2026 (comunicado de STEs-i);provisional (sindical)
+Asturias;Junta Infantil y Primaria;2026;CCOO;679;8;;miGijón 3/12/2026 (resultados provisionales);provisional
+Asturias;Junta Infantil y Primaria;2026;SUATEA;566;7;;miGijón 3/12/2026 (resultados provisionales);provisional
+Asturias;Junta Infantil y Primaria;2026;CSIF;489;6;;miGijón 3/12/2026 (resultados provisionales);provisional
+Asturias;Junta Infantil y Primaria;2026;ANPE;433;5;;miGijón 3/12/2026 (resultados provisionales);provisional
+Asturias;Junta Infantil y Primaria;2026;UGT;280;4;;miGijón 3/12/2026 (resultados provisionales);provisional
+Asturias;Junta Infantil y Primaria;2026;USIPA;269;3;;miGijón 3/12/2026 (resultados provisionales);provisional
+Asturias;Junta Infantil y Primaria;2026;_participacion;41.71;;;miGijón 3/12/2026 (resultados provisionales);provisional
+Asturias;Junta Infantil y Primaria;2026;_delegados_total;33;;;miGijón 3/12/2026 (resultados provisionales);provisional
+Asturias;Junta Secundaria y otros cuerpos;2026;CCOO;965;10;;miGijón 3/12/2026 (resultados provisionales);provisional
+Asturias;Junta Secundaria y otros cuerpos;2026;SUATEA;786;9;;miGijón 3/12/2026 (resultados provisionales);provisional
+Asturias;Junta Secundaria y otros cuerpos;2026;ANPE;766;8;;miGijón 3/12/2026 (resultados provisionales);provisional
+Asturias;Junta Secundaria y otros cuerpos;2026;CSIF;426;5;;miGijón 3/12/2026 (resultados provisionales);provisional
+Asturias;Junta Secundaria y otros cuerpos;2026;UGT;295;3;;miGijón 3/12/2026 (resultados provisionales);provisional
+Asturias;Junta Secundaria y otros cuerpos;2026;_participacion;44.61;;;miGijón 3/12/2026 (resultados provisionales);provisional
+Asturias;Junta Secundaria y otros cuerpos;2026;_delegados_total;35;;;miGijón 3/12/2026 (resultados provisionales);provisional
+Asturias;Asturias;2022;ANPE;;13;;miGijón 3/12/2026 (resultados provisionales) (comparativa);definitivo
+Asturias;Asturias;2022;CCOO;;12;;miGijón 3/12/2026 (resultados provisionales) (comparativa);definitivo
+Asturias;Asturias;2022;SUATEA;;8;;miGijón 3/12/2026 (resultados provisionales) (comparativa);definitivo
+Asturias;Asturias;2022;UGT;;7;;miGijón 3/12/2026 (resultados provisionales) (comparativa);definitivo
+Asturias;Asturias;2022;CSIF;;5;;miGijón 3/12/2026 (resultados provisionales) (comparativa);definitivo
+Asturias;Asturias;2022;_delegados_total;45;;;miGijón 3/12/2026 (resultados provisionales) (comparativa);definitivo
+Andalucía;Almería;2026;ANPE;;9;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Almería;2026;ASADIAN;;3;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Almería;2026;CCOO;;3;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Almería;2026;CSIF;;12;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Almería;2026;DxP;;9;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Almería;2026;UGT;;3;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Almería;2026;USTEA;;6;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Almería;2026;_delegados_total;45;;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Córdoba;2026;ANPE;;8;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Córdoba;2026;DxP;;4;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Córdoba;2026;CCOO;;3;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Córdoba;2026;CSIF;;19;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Córdoba;2026;USTEA;;7;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Córdoba;2026;_delegados_total;41;;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Granada;2026;ANPE;;10;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Granada;2026;ASADIAN;;4;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Granada;2026;CCOO;;4;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Granada;2026;CSIF;;22;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Granada;2026;USTEA;;7;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Granada;2026;_delegados_total;47;;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Huelva;2026;ANPE;;7;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Huelva;2026;ASADIAN;;4;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Huelva;2026;CCOO;;3;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Huelva;2026;CGT;;2;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Huelva;2026;CSIF;;8;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Huelva;2026;SADIA;;4;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Huelva;2026;UGT;;3;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Huelva;2026;USTEA;;6;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Huelva;2026;_delegados_total;37;;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Málaga;2026;ANPE;;11;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Málaga;2026;ASADIAN;;6;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Málaga;2026;CCOO;;8;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Málaga;2026;CSIF;;18;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Málaga;2026;SADIA;;4;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Málaga;2026;UGT;;4;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Málaga;2026;USTEA;;10;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Málaga;2026;_delegados_total;61;;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Sevilla;2026;ANPE;;23;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Sevilla;2026;ASADIAN;;5;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Sevilla;2026;CCOO;;8;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Sevilla;2026;CSIF;;20;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Sevilla;2026;USTEA;;15;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Sevilla;2026;_delegados_total;71;;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Jaén;2026;ANPE;;16;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Jaén;2026;CCOO;;3;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Jaén;2026;CSIF;;16;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Jaén;2026;USTEA;;4;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Jaén;2026;_delegados_total;39;;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Cádiz;2026;ANPE;;14;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Cádiz;2026;ASADIAN;;3;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Cádiz;2026;CCOO;;6;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Cádiz;2026;CSIF;;12;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Cádiz;2026;SADIA;;6;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Cádiz;2026;USTEA;;12;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Cádiz;2026;_delegados_total;53;;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Andalucía;2026;ANPE;;98;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Andalucía;2026;ASADIAN;;25;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Andalucía;2026;CCOO;;38;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Andalucía;2026;CSIF;;127;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Andalucía;2026;DxP;;13;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Andalucía;2026;UGT;;10;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Andalucía;2026;USTEA;;67;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Andalucía;2026;CGT;;2;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Andalucía;2026;SADIA;;14;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Andalucía;Andalucía;2026;_delegados_total;394;;;"CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos";provisional (sindical)
+Comunitat Valenciana;Alicante;2026;ANPE;3044;12;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Alicante;2026;CCOOPV;1506;6;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Alicante;2026;CSIF;2124;8;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Alicante;2026;CSO;794;0;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Alicante;2026;STEPV-Iv;11393;44;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Alicante;2026;UGT;1278;5;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Alicante;2026;BLANCS;518;0;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Alicante;2026;NULS;151;0;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Alicante;2026;BLANCO;518;;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Alicante;2026;_nulos;151;;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Alicante;2026;_emitidos;20808;;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Alicante;2026;_validos;20657;;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Alicante;2026;_participacion;70.34;;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Alicante;2026;_delegados_total;75;;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Alicante;2022;ANPE;3153;15;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19) (comparativa con 2022);definitivo
+Comunitat Valenciana;Alicante;2022;CCOOPV;1327;6;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19) (comparativa con 2022);definitivo
+Comunitat Valenciana;Alicante;2022;CSIF;2583;12;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19) (comparativa con 2022);definitivo
+Comunitat Valenciana;Alicante;2022;CSO;369;0;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19) (comparativa con 2022);definitivo
+Comunitat Valenciana;Alicante;2022;SIE-APIMAE-CV;299;0;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19) (comparativa con 2022);definitivo
+Comunitat Valenciana;Alicante;2022;STEPV-Iv;8286;38;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19) (comparativa con 2022);definitivo
+Comunitat Valenciana;Alicante;2022;UGT;794;0;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19) (comparativa con 2022);definitivo
+Comunitat Valenciana;Alicante;2022;BLANCS;650;0;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19) (comparativa con 2022);definitivo
+Comunitat Valenciana;Alicante;2022;NULS;144;0;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19) (comparativa con 2022);definitivo
+Comunitat Valenciana;Alicante;2022;_delegados_total;71;;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19) (comparativa con 2022);definitivo
+Comunitat Valenciana;Castellón;2026;ANPE;1150;7;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Castellón;2026;CCOOPV;502;3;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Castellón;2026;CGT;217;0;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Castellón;2026;CSIF;539;3;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Castellón;2026;CSO-COS;195;0;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Castellón;2026;STEPV-Iv;4094;23;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Castellón;2026;UGT;833;5;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Castellón;2026;USOCV;121;0;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Castellón;2026;BLANCS;199;0;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Castellón;2026;NULS;48;0;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Castellón;2026;BLANCO;199;;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Castellón;2026;_nulos;48;;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Castellón;2026;_emitidos;7898;;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Castellón;2026;_validos;7850;;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Castellón;2026;_participacion;74.46;;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Castellón;2026;_delegados_total;41;;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Castellón;2022;ANPE;1347;8;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19) (comparativa con 2022);definitivo
+Comunitat Valenciana;Castellón;2022;CCOOPV;491;3;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19) (comparativa con 2022);definitivo
+Comunitat Valenciana;Castellón;2022;CSIF;400;3;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19) (comparativa con 2022);definitivo
+Comunitat Valenciana;Castellón;2022;STEPV-Iv;3338;21;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19) (comparativa con 2022);definitivo
+Comunitat Valenciana;Castellón;2022;UGT;598;4;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19) (comparativa con 2022);definitivo
+Comunitat Valenciana;Castellón;2022;USOCV;227;0;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19) (comparativa con 2022);definitivo
+Comunitat Valenciana;Castellón;2022;BLANCS;342;0;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19) (comparativa con 2022);definitivo
+Comunitat Valenciana;Castellón;2022;NULS;65;0;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19) (comparativa con 2022);definitivo
+Comunitat Valenciana;Castellón;2022;_delegados_total;39;;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19) (comparativa con 2022);definitivo
+Comunitat Valenciana;Valencia;2026;ANPE;3431;11;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Valencia;2026;CCOOPV;2200;7;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Valencia;2026;CGT;918;0;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Valencia;2026;CSIF;1887;6;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Valencia;2026;CSO-COS;458;0;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Valencia;2026;STEPV-Iv;13481;44;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Valencia;2026;UGT;2277;7;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Valencia;2026;BLANCS;658;0;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Valencia;2026;NULS;154;0;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Valencia;2026;BLANCO;658;;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Valencia;2026;_nulos;154;;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Valencia;2026;_emitidos;25464;;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Valencia;2026;_validos;25310;;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Valencia;2026;_participacion;72.49;;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Valencia;2026;_delegados_total;75;;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19);provisional (oficial, 100 % escrutado)
+Comunitat Valenciana;Valencia;2022;ANPE;4409;17;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19) (comparativa con 2022);definitivo
+Comunitat Valenciana;Valencia;2022;CCOOPV;2238;8;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19) (comparativa con 2022);definitivo
+Comunitat Valenciana;Valencia;2022;CGT;460;0;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19) (comparativa con 2022);definitivo
+Comunitat Valenciana;Valencia;2022;CSIF;1730;7;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19) (comparativa con 2022);definitivo
+Comunitat Valenciana;Valencia;2022;STEPV-Iv;10437;39;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19) (comparativa con 2022);definitivo
+Comunitat Valenciana;Valencia;2022;UGT;1157;4;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19) (comparativa con 2022);definitivo
+Comunitat Valenciana;Valencia;2022;BLANCS;975;0;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19) (comparativa con 2022);definitivo
+Comunitat Valenciana;Valencia;2022;NULS;262;0;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19) (comparativa con 2022);definitivo
+Comunitat Valenciana;Valencia;2022;_delegados_total;75;;;Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19) (comparativa con 2022);definitivo
+Andalucía;Andalucía;2022;STEs-i (familia);;56;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Andalucía;Andalucía;2022;ANPE;;78;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Andalucía;Andalucía;2022;CCOO;;45;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Andalucía;Andalucía;2022;CSIF;;116;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Andalucía;Andalucía;2022;UGT;;26;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Aragón;Aragón;2022;STEs-i (familia);;15;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Aragón;Aragón;2022;ANPE;;9;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Aragón;Aragón;2022;CCOO;;17;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Aragón;Aragón;2022;CSIF;;24;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Aragón;Aragón;2022;UGT;;11;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Asturias;Asturias;2022;STEs-i (familia);;8;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Asturias;Asturias;2022;ANPE;;13;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Asturias;Asturias;2022;CCOO;;12;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Asturias;Asturias;2022;CSIF;;5;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Asturias;Asturias;2022;UGT;;7;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Canarias;Canarias;2022;STEs-i (familia);;31;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Canarias;Canarias;2022;ANPE;;38;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Canarias;Canarias;2022;CCOO;;9;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Canarias;Canarias;2022;CSIF;;7;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Canarias;Canarias;2022;UGT;;0;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Cantabria;Cantabria;2022;STEs-i (familia);;15;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Cantabria;Cantabria;2022;ANPE;;12;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Cantabria;Cantabria;2022;CCOO;;4;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Cantabria;Cantabria;2022;CSIF;;0;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Cantabria;Cantabria;2022;UGT;;3;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Castilla y León;Castilla y León;2022;STEs-i (familia);;44;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Castilla y León;Castilla y León;2022;ANPE;;54;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Castilla y León;Castilla y León;2022;CCOO;;28;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Castilla y León;Castilla y León;2022;CSIF;;59;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Castilla y León;Castilla y León;2022;UGT;;30;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Castilla-La Mancha;Castilla-La Mancha;2022;STEs-i (familia);;43;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Castilla-La Mancha;Castilla-La Mancha;2022;ANPE;;56;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Castilla-La Mancha;Castilla-La Mancha;2022;CCOO;;27;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Castilla-La Mancha;Castilla-La Mancha;2022;CSIF;;26;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Castilla-La Mancha;Castilla-La Mancha;2022;UGT;;9;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Extremadura;Extremadura;2022;STEs-i (familia);;0;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Extremadura;Extremadura;2022;ANPE;;13;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Extremadura;Extremadura;2022;CCOO;;7;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Extremadura;Extremadura;2022;CSIF;;24;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Extremadura;Extremadura;2022;UGT;;6;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Galicia;Galicia;2022;STEs-i (familia);;10;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Galicia;Galicia;2022;ANPE;;18;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Galicia;Galicia;2022;CCOO;;34;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Galicia;Galicia;2022;CSIF;;5;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Galicia;Galicia;2022;UGT;;9;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Illes Balears;Illes Balears;2022;STEs-i (familia);;29;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Illes Balears;Illes Balears;2022;ANPE;;19;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Illes Balears;Illes Balears;2022;CCOO;;6;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Illes Balears;Illes Balears;2022;CSIF;;2;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Illes Balears;Illes Balears;2022;UGT;;9;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Madrid;Madrid;2022;STEs-i (familia);;0;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Madrid;Madrid;2022;ANPE;;67;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Madrid;Madrid;2022;CCOO;;69;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Madrid;Madrid;2022;CSIF;;45;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Madrid;Madrid;2022;UGT;;21;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Región de Murcia;Región de Murcia;2022;STEs-i (familia);;12;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Región de Murcia;Región de Murcia;2022;ANPE;;16;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Región de Murcia;Región de Murcia;2022;CCOO;;12;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Región de Murcia;Región de Murcia;2022;CSIF;;0;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Región de Murcia;Región de Murcia;2022;UGT;;0;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Comunitat Valenciana;Comunitat Valenciana;2022;STEs-i (familia);;98;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Comunitat Valenciana;Comunitat Valenciana;2022;ANPE;;40;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Comunitat Valenciana;Comunitat Valenciana;2022;CCOO;;17;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Comunitat Valenciana;Comunitat Valenciana;2022;CSIF;;22;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Comunitat Valenciana;Comunitat Valenciana;2022;UGT;;8;;STEs-i, Power BI «Elecciones Sindicales en la Enseñanza Pública 2022» (stes.es), delegados por CA;definitivo (según STEs-i)
+Illes Balears;Illes Balears;2022;UGT;572;9;;UGT Balears, comparativa 2022-2026;definitivo
+Illes Balears;Illes Balears;2022;STEI;1955;29;;UGT Balears, comparativa 2022-2026;definitivo
+Illes Balears;Illes Balears;2022;ANPE;1345;19;;UGT Balears, comparativa 2022-2026;definitivo
+Illes Balears;Illes Balears;2022;CSIF;59;2;;UGT Balears, comparativa 2022-2026;definitivo
+Illes Balears;Illes Balears;2022;SIAU;723;8;;UGT Balears, comparativa 2022-2026;definitivo
+Illes Balears;Illes Balears;2022;UOB;714;11;;UGT Balears, comparativa 2022-2026;definitivo
+Illes Balears;Illes Balears;2022;Alternativa;479;5;;UGT Balears, comparativa 2022-2026;definitivo
+Illes Balears;Illes Balears;2022;CCOO;455;6;;UGT Balears, comparativa 2022-2026;definitivo
+Illes Balears;Illes Balears;2022;_delegados_total;89;;;UGT Balears, comparativa 2022-2026;definitivo
+Illes Balears;Illes Balears;2026;UGT;1080;11;;UGT Balears, comparativa 2022-2026;provisional
+Illes Balears;Illes Balears;2026;STEI;2880;26;;UGT Balears, comparativa 2022-2026;provisional
+Illes Balears;Illes Balears;2026;ANPE;2315;23;;UGT Balears, comparativa 2022-2026;provisional
+Illes Balears;Illes Balears;2026;CSIF;186;3;;UGT Balears, comparativa 2022-2026;provisional
+Illes Balears;Illes Balears;2026;SIAU;1111;11;;UGT Balears, comparativa 2022-2026;provisional
+Illes Balears;Illes Balears;2026;UOB;911;9;;UGT Balears, comparativa 2022-2026;provisional
+Illes Balears;Illes Balears;2026;Alternativa;476;4;;UGT Balears, comparativa 2022-2026;provisional
+Illes Balears;Illes Balears;2026;CCOO;656;6;;UGT Balears, comparativa 2022-2026;provisional
+Illes Balears;Illes Balears;2026;_delegados_total;93;;;UGT Balears, comparativa 2022-2026;provisional
+Illes Balears;Illes Balears;2026;_censo;16816;;;UGT Balears, comparativa 2022-2026;provisional
+Illes Balears;Illes Balears;2026;_emitidos;9727;;;UGT Balears, comparativa 2022-2026;provisional
+Castilla y León;Castilla y León;2022;_participacion;50.91;;;Heraldo de León 4/12/2026;definitivo
+Castilla-La Mancha;Castilla-La Mancha;2026;_participacion;64;;;STE-CLM 3/12/2026;provisional (sindical)
+Aragón;Aragón;2022;CGT;;19;;CSIF Aragón, Elecciones sindicales educación Aragón 2022 (csif.es/contenido/aragon/educacion/260974);provisional (sindical)

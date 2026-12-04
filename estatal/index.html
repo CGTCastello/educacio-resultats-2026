@@ -1,0 +1,2041 @@
+<!DOCTYPE html>
+<html lang="ca-valencia">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eleccions docents 2026 a l'Estat · Anàlisi</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Open+Sans:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+/* Mateix sistema que la web de la Comunitat Valenciana: Anton + Open Sans, sense cantons arrodonits ni ombres, només tema clar. */
+:root{color-scheme:light;--fons:#fff;--fons-2:#edebe7;--text:#1b1a18;--text-2:#5f5e59;--linia:#e4e2dd;--verd:#009a44;--roig:#e42127;--negre:#111;--groc:#e9e84c;--d:Anton,Impact,"Arial Narrow",sans-serif}
+*{box-sizing:border-box;min-width:0;border-radius:0!important}
+html{scroll-behavior:smooth;scroll-padding-top:64px}
+body{margin:0;background:var(--fons);color:var(--text);font:17px/1.6 "Open Sans",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
+nav.index{position:sticky;top:0;z-index:1000;background:var(--fons);border-bottom:4px solid var(--negre);padding:8px 16px;font-size:13px;font-weight:700;display:flex;flex-wrap:wrap;gap:4px 14px;line-height:1.5}
+nav.index a{color:var(--text-2);text-decoration:none;white-space:nowrap}nav.index a:hover{color:var(--verd)}
+main{max-width:860px;margin:0 auto;padding:24px 20px 40px}
+.capcal{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:18px 0 10px}
+.capcal img{height:64px;width:auto}
+.etiqueta{display:inline-block;background:var(--groc);color:var(--negre);font:28px/1 var(--d);text-transform:uppercase;letter-spacing:.03em;padding:8px 14px 7px}
+h1{font:clamp(40px,7vw,72px)/1.0 var(--d);text-transform:uppercase;margin:6px 0 18px;letter-spacing:.005em;text-wrap:balance}
+h1 em{font-style:normal;color:var(--verd)}
+h2{font:clamp(28px,4vw,38px)/1.05 var(--d);text-transform:uppercase;margin:0 0 8px;letter-spacing:.005em}h2 .num{color:var(--verd);margin-right:8px}
+section{padding-top:36px;margin-top:40px;border-top:4px solid var(--negre)}
+.entradeta{color:var(--text-2);margin:0 0 14px}p{margin:0 0 12px}
+ul.claus{padding-left:20px}ul.claus li{margin-bottom:8px}ul.claus b{color:var(--negre)}
+a{color:var(--verd);font-weight:700}
+.titol-graf{font:20px/1.1 var(--d);text-transform:uppercase;margin:24px 0 8px;letter-spacing:.01em}
+.nota{font-size:13px;color:var(--text-2);margin:6px 0 14px}
+.nota-metode{font-size:14px;color:var(--text-2);background:var(--fons-2);border-left:6px solid var(--verd);padding:12px 16px;margin:16px 0}.nota-metode b{color:var(--text)}
+.llegenda{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;color:var(--text-2);margin:6px 0}
+.llegenda i{display:inline-block;width:14px;height:14px;margin-right:6px;vertical-align:-2px;border:1px solid rgba(0,0,0,.15)}
+.botons{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0;align-items:center}
+.botons .etq{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--text-2);margin-right:4px}
+.botons button{font:700 13px "Open Sans",sans-serif;padding:5px 12px;cursor:pointer;border:2px solid var(--negre);background:var(--fons);color:var(--negre);min-height:36px}
+.botons button[aria-pressed=true]{background:var(--verd);color:#fff;border-color:var(--verd)}
+.botons button i{display:inline-block;width:10px;height:10px;margin-right:6px}
+button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--groc);outline-offset:2px}
+.xifres{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:14px 0}
+.xifra{background:var(--negre);color:#fff;padding:14px 16px}.xifra b{display:block;font:40px/1 var(--d);font-weight:400}.xifra span{font-size:13px;color:#bdbdbd;font-weight:700}
+.xifra.v b{color:var(--groc)}
+table.dades{width:100%;border-collapse:collapse;font-size:14px;margin:10px 0}
+table.dades th,table.dades td{text-align:right;padding:6px 8px;border-bottom:1px solid var(--linia);font-variant-numeric:tabular-nums;white-space:nowrap}
+table.dades th:first-child,table.dades td:first-child{text-align:left;white-space:normal}
+table.dades th{font-weight:800;color:var(--text-2);font-size:12px;letter-spacing:.06em;text-transform:uppercase;border-bottom:2px solid var(--negre)}
+table.dades tr.cgt td{background:#fdeaea;font-weight:700}
+table.dades td.e{text-align:left;white-space:normal;font-size:13px;color:var(--text-2)}
+.scroll{overflow-x:auto}
+details.taula{margin:8px 0 4px;font-size:14px}details.taula summary{cursor:pointer;font-weight:700;color:var(--verd)}
+/* mapa de rajoles */
+.mapa-wrap{position:relative;margin-top:8px}
+#mapa svg{display:block;width:100%;height:auto}
+#mapa .t rect{stroke:#fff;stroke-width:2}
+#mapa .t text{font:700 12px "Open Sans",sans-serif;text-anchor:middle;pointer-events:none}
+#mapa .t rect.pend{stroke:#8a8883;stroke-width:1.5;stroke-dasharray:4 3}
+#mapa .t:hover rect,#mapa .t:focus rect{stroke:var(--negre);stroke-width:3}
+#mapa .t{cursor:default;outline:none}
+#tip{position:fixed;z-index:2000;pointer-events:none;background:#fff;border:2px solid var(--negre);padding:8px 10px;font:13px/1.45 "Open Sans",sans-serif;max-width:300px;display:none}
+#tip h4{margin:0;font:18px/1.05 var(--d);text-transform:uppercase}#tip .m{color:var(--text-2);font-weight:700;font-size:12px;margin:2px 0 6px}
+#tip table{border-collapse:collapse;width:100%}#tip td{padding:0 3px;font-variant-numeric:tabular-nums}#tip td+td{text-align:right}
+#tip i{display:inline-block;width:9px;height:9px;margin-right:5px}
+/* files i barres */
+.com{display:grid;grid-template-columns:150px minmax(0,1fr) 90px;gap:10px;align-items:center;font-size:14px;font-weight:700;padding:3px 0}
+.com .n{text-align:right;font-weight:400;color:var(--text-2);font-size:13px;white-space:nowrap}
+.apilada{display:flex;height:26px;gap:2px}
+.apilada span{display:flex;align-items:center;justify-content:center;font:13px var(--d);letter-spacing:.02em;white-space:nowrap;overflow:hidden}
+.grup{font:16px/1.1 var(--d);text-transform:uppercase;letter-spacing:.02em;margin:18px 0 4px;color:var(--text-2)}
+.parell{display:grid;grid-template-columns:150px minmax(0,1fr) 120px;gap:10px;align-items:center;font-size:14px;font-weight:700;padding:3px 0}
+.parell .linia{position:relative;height:22px}
+.parell .linia:before{content:"";position:absolute;left:0;right:0;top:10px;border-top:1px solid var(--linia)}
+.parell .linia b,.parell .linia s{position:absolute;top:4px;width:14px;height:14px;margin-left:-7px;border:2px solid #fff}
+.parell .linia b{border-radius:50%!important}
+.parell .linia em{position:absolute;top:9px;height:4px}
+.parell .n{font-size:13px;color:var(--text-2);text-align:right;white-space:nowrap;font-weight:400}
+.parell .n b{color:var(--text)}
+.eix{display:grid;grid-template-columns:150px minmax(0,1fr) 120px;gap:10px;font-size:11px;color:var(--text-2)}
+.eix div{position:relative;height:16px}.eix span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.cgt-b{color:var(--roig)}
+#mapa .t text.s{font-size:11px;font-weight:700}
+#mapa text.et{font:12px var(--d);letter-spacing:.04em;text-transform:uppercase;fill:#5f5e59}
+.llegenda.gran{font-size:14px;color:var(--text);gap:6px 18px;margin:10px 0}
+i.q{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px}
+.estat{display:grid;grid-template-columns:110px minmax(0,1fr) 150px;gap:10px;align-items:center;font-size:15px;font-weight:800;padding:5px 0}
+.estat .n{text-align:right;font-weight:400;line-height:1.25;white-space:nowrap}.estat .n b{font:24px var(--d);font-weight:400}.estat small{font-size:12px;color:var(--text-2)}
+.pista{position:relative;height:24px;background:var(--fons-2)}.pista b{position:absolute;inset:0 auto 0 0}
+.pista u{position:absolute;top:-5px;bottom:-5px;border-left:3px solid var(--negre)}
+.puja{color:#0a7a3a;font-weight:700}.baixa{color:#b3141a;font-weight:700}
+#dispersio svg{display:block;width:100%;height:auto;margin:8px 0}
+#dispersio .ax{font:12px "Open Sans",sans-serif;fill:#5f5e59}#dispersio .lb{font:700 12px "Open Sans",sans-serif;fill:#1b1a18;pointer-events:none}
+#dispersio .pt{outline:none}#dispersio .pt:hover circle+circle,#dispersio .pt:focus circle+circle{stroke:#111}
+.div,.div-eix{display:grid;grid-template-columns:170px minmax(0,1fr) 140px;gap:10px;align-items:center;font-size:14px;font-weight:700;padding:3px 0}
+.div .dv{position:relative;height:22px;background:linear-gradient(#111,#111) 50%/1.5px 100% no-repeat}.div .dv b{position:absolute;top:3px;bottom:3px}
+.div .n{text-align:right;font-weight:400;white-space:nowrap}.div .n small{color:var(--text-2);font-size:12px}
+.div-eix{font-size:11px;color:var(--text-2);font-weight:400}.div-eix div{position:relative;height:14px}.div-eix div span{position:absolute;transform:translateX(-50%)}
+small.vg{font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:var(--groc);padding:0 4px}
+@media(max-width:680px){.estat{grid-template-columns:70px minmax(0,1fr) 110px}.div,.div-eix{grid-template-columns:100px minmax(0,1fr) 96px}.div .n small{display:none}}
+footer{max-width:1100px;margin:40px auto 0;padding:18px 20px 48px;border-top:4px solid var(--negre);display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+footer .web{font:34px/1 var(--d);color:var(--negre);text-decoration:none;letter-spacing:.02em}
+footer img{height:92px;width:auto}
+footer p{flex-basis:100%;font-size:13px;color:var(--text-2);margin:0}
+@media(max-width:680px){body{font-size:16px}.com,.parell,.eix{grid-template-columns:96px minmax(0,1fr) 78px}.com{font-size:13px}.parell .n{font-size:12px}.capcal img{height:48px}.etiqueta{font-size:22px}footer img{height:64px}footer .web{font-size:26px}}
+</style>
+</head>
+<body>
+<nav class="index" aria-label="Seccions">
+<a href="#mapa-s">1. Mapa</a><a href="#comunitats">2. Sindicats</a><a href="#vaga">3. Vaga i vot</a><a href="#models">4. Model sindical</a><a href="#cgt">5. CGT</a><a href="#participacio">6. Participació</a><a href="#fonts">Fonts</a>
+</nav>
+<main>
+<div class="capcal"><span class="etiqueta">Anàlisi estatal</span><img src="assets/cgt-castello-verd.svg" alt="CGT Castelló, Federació d'Ensenyament"></div>
+<h1>Eleccions docents 2026: <em>què ha passat a l'Estat</em></h1>
+<p class="entradeta">Juntes de personal docent de l'ensenyament públic no universitari, votades el 2 i el 3 de desembre de 2026 a 13 comunitats. Catalunya, el País Basc, Navarra, la Rioja, Ceuta i Melilla voten el 2027.</p>
+<div class="xifres" id="xifres"></div>
+<ul class="claus" id="claus"></ul>
+<div class="nota-metode"><b>Abans de llegir.</b> Només Madrid i la Comunitat Valenciana tenen resultats oficials complets. La resta ve de sindicats i premsa i és provisional. Comparem <b>delegats</b>, no vots, perquè és l'única dada que tenim de totes les comunitats. Els noms dels sindicats s'agrupen en famílies: <b>STEs-i</b> inclou STEPV, STEM, STEI, STEC, SUATEA, STERM, STE-CLM, STECyL, STEA, USTEA i STEG.</div>
+
+<section id="mapa-s">
+<h2><span class="num">1</span>Qui guanya a cada província</h2>
+<p class="entradeta">Cada quadre és una província, col·locada més o menys on és al mapa. El <b>color</b> diu quin sindicat ha tret més delegats. Les <b>línies negres gruixudes</b> separen les comunitats autònomes. Passa el ratolí per damunt d'una província per veure'n el repartiment.</p>
+<div class="botons" role="group" aria-label="Què mostra el mapa"><span class="etq">Mostra</span><button type="button" data-mapa="guanya" aria-pressed="true">Qui guanya</button><button type="button" data-mapa="cgt" aria-pressed="false">On té delegats CGT</button></div>
+<div class="llegenda gran" id="llegenda-mapa"></div>
+<div class="mapa-wrap"><div id="mapa"></div></div>
+<p class="nota" id="nota-mapa"></p>
+<h3 class="titol-graf" id="resum-mapa-t"></h3>
+<ul class="claus" id="resum-mapa"></ul>
+<details class="taula"><summary>Veure les dades en taula</summary><div class="scroll" id="taula-mapa"></div></details>
+</section>
+
+<section id="comunitats">
+<h2><span class="num">2</span>Com queden els sindicats</h2>
+<h3 class="titol-graf">Recompte de delegades i delegats a l'Estat</h3>
+<p class="entradeta">Suma de les 13 comunitats que han votat. La marca negra és el resultat de 2022 a les mateixes comunitats.</p>
+<div id="estat-fam"></div>
+<p class="nota" id="nota-estat"></p>
+<h3 class="titol-graf">Per comunitat</h3>
+<p class="entradeta">Percentatge de delegats de cada família sindical el 2026.</p>
+<div class="llegenda" id="llegenda-fam"></div>
+<div id="barres-com"></div>
+<details class="taula"><summary>Veure les dades en taula</summary><div class="scroll" id="taula-com"></div></details>
+</section>
+
+<section id="vaga">
+<h2><span class="num">3</span>Hi ha relació entre vaga i vot?</h2>
+<p class="entradeta">Cada punt és una comunitat. En horitzontal, quantes setmanes de vaga indefinida en educació hi ha hagut entre 2022 i 2026. En vertical, quants punts ha guanyat o perdut el sindicat triat (percentatge de delegats de 2026 menys el de 2022).</p>
+<div class="botons" role="group" aria-label="Què es compara" id="botons-vaga"></div>
+<div id="dispersio"></div>
+<div class="nota-metode" id="conclusio-vaga"></div>
+<p class="nota" id="nota-vaga"></p>
+<details class="taula"><summary>Veure les dades en taula</summary><div class="scroll" id="taula-vaga"></div></details>
+</section>
+
+<section id="models">
+<h2><span class="num">4</span>Ha canviat el model sindical?</h2>
+<p class="entradeta">Repartim els delegats en tres models de sindicalisme. És una classificació nostra i orientativa.</p>
+<ul class="claus">
+<li><b>De classe i assembleari:</b> STEs-i, CGT, CIG, CSO-COS i UOB.</li>
+<li><b>Confederacions de concertació:</b> CCOO, UGT i USO.</li>
+<li><b>Professionals i corporatius:</b> ANPE, CSIF, SIDI, PIDE, ASPES, ASADIAN, SADIA, Docentes por la Pública, USIPA, SIAU, INSUCAN i semblants.</li>
+</ul>
+<h3 class="titol-graf">A l'Estat</h3>
+<div class="llegenda" id="llegenda-mod"></div>
+<div id="estat-mod"></div>
+<p class="nota" id="nota-mod"></p>
+<h3 class="titol-graf">On ha canviat</h3>
+<p class="entradeta">Punts que guanya o perd cada model a cada comunitat, de 2022 a 2026.</p>
+<div class="botons" role="group" aria-label="Model" id="botons-mod"></div>
+<div id="canvi-mod"></div>
+<div class="nota-metode" id="conclusio-mod"></div>
+<details class="taula"><summary>Veure les dades en taula</summary><div class="scroll" id="taula-mod"></div></details>
+</section>
+
+<section id="cgt">
+<h2><span class="num">5</span>CGT a l'Estat</h2>
+<p class="entradeta">On entra, on no i quant ens ha faltat.</p>
+<div class="xifres" id="xifres-cgt"></div>
+<div class="scroll" id="taula-cgt"></div>
+<h3 class="titol-graf">Madrid: de 7 a 53 delegats</h3>
+<p class="nota">Vots i delegats de CGT per DAT. Madrid és l'única comunitat on podem comparar CGT amb dades oficials dels dos anys.</p>
+<div class="scroll" id="taula-madrid"></div>
+<h3 class="titol-graf">Comunitat Valenciana: a prop</h3>
+<p>CGT es va presentar a Castelló i València i no va entrar a cap de les dues. A Castelló va traure 217 vots i en calien uns 400: en van faltar <b>185</b>. A València en va traure 918 i en van faltar <b>366</b>.</p>
+</section>
+
+<section id="participacio">
+<h2><span class="num">6</span>Participació</h2>
+<p class="entradeta">Percentatge del cens que vota, el 2022 (punt buit) i el 2026 (punt ple).</p>
+<div class="eix" id="eix-part"></div>
+<div id="parells-part"></div>
+<p class="nota" id="nota-part"></p>
+</section>
+
+<section id="fonts">
+<h2>Fonts i qualitat de les dades</h2>
+<p class="entradeta">Dades recollides el 4 de desembre de 2026. Quan hi haja resultats oficials, s'han de revisar.</p>
+<div class="scroll" id="taula-fonts"></div>
+<div class="nota-metode"><b>Avisos.</b> A Castella-la Manxa la suma de les províncies no quadra del tot amb el gràfic regional de STE-CLM. A Extremadura els percentatges que dona la premsa són de delegats, no de vots. A Astúries el 2026 hi ha dues juntes (68 delegats) i la xifra de 2022 que tenim és de 45, així que la comparació és orientativa. Les dades de 2022 de la majoria de comunitats venen del recull de STEs-i i només inclouen STEs-i, ANPE, CCOO, CSIF i UGT.</div>
+</section>
+</main>
+<footer><a class="web" href="https://cgtcastello.org">cgtcastello.org</a><img src="assets/cgt-castello-verd.svg" alt="CGT Castelló"><p>Anàlisi elaborada per CGT Castelló, Federació d'Ensenyament, a partir de resultats oficials, de sindicats i de premsa.</p></footer>
+<div id="tip" role="tooltip"></div>
+<script>
+const D={
+ "com": [
+  {
+   "nom": "Madrid",
+   "vaga": "Sí",
+   "vaga_nota": "Desde el 14/10/2026 y sigue en marcha (8.ª semana durante las elecciones): elEconomista · Última Hora",
+   "j26": {
+    "fam": {
+     "ANPE": 37,
+     "CCOO": 48,
+     "CGT": 53,
+     "CSIF": 28,
+     "STEs-i": 46,
+     "UGT": 15,
+     "Altres": 0
+    },
+    "total": 227,
+    "suma": 227,
+    "complet": true,
+    "models": {
+     "prof": 65,
+     "confed": 63,
+     "classe": 99
+    },
+    "sind": {
+     "ANPE": 37,
+     "CCOO": 48,
+     "CGT": 53,
+     "CSIF": 28,
+     "STEM": 46,
+     "UGT": 15,
+     "DM": 0
+    }
+   },
+   "j22": {
+    "fam": {
+     "ANPE": 68,
+     "CCOO": 70,
+     "CGT": 7,
+     "CSIF": 44,
+     "Altres": 0,
+     "STEs-i": 0,
+     "UGT": 20
+    },
+    "total": 209,
+    "suma": 209,
+    "complet": true,
+    "models": {
+     "prof": 112,
+     "confed": 90,
+     "classe": 7,
+     "altres": 0
+    },
+    "sind": {
+     "ANPE": 68,
+     "CCOO": 70,
+     "CGT": 7,
+     "CSIF": 44,
+     "CSIT": 0,
+     "STEM": 0,
+     "UGT": 20,
+     "ASI": 0,
+     "USO": 0
+    }
+   },
+   "m26": {
+    "classe": 99,
+    "confed": 63,
+    "prof": 65,
+    "altres": 0,
+    "nc": 0
+   },
+   "m22": {
+    "classe": 7,
+    "confed": 90,
+    "prof": 112,
+    "altres": 0,
+    "nc": 0
+   },
+   "p26": {
+    "v": 69.26,
+    "nota": "vots vàlids / cens"
+   },
+   "p22": {
+    "v": 58.29,
+    "nota": "vots vàlids / cens"
+   },
+   "oficial": true,
+   "fonts": [
+    "comunidad.madrid informe_reparto_juntas_definitivo_envio.pdf (4/12/2026)"
+   ],
+   "estats": [
+    "definitivo"
+   ]
+  },
+  {
+   "nom": "Cantabria",
+   "vaga": "Parcial",
+   "vaga_nota": "Jornadas en 2025. Desde el 1/9/2026 hay una huelga de actividades extraescolares sin fecha de fin, no de toda la jornada: El Diario Cantabria",
+   "j26": {
+    "fam": {
+     "STEs-i": 18,
+     "ANPE": 15,
+     "CCOO": 6,
+     "UGT": 0,
+     "CSIF": 0,
+     "Altres": 0
+    },
+    "total": 39,
+    "suma": 39,
+    "complet": true,
+    "models": {
+     "classe": 18,
+     "prof": 15,
+     "confed": 6
+    },
+    "sind": {
+     "STEC": 18,
+     "ANPE": 15,
+     "CCOO": 6,
+     "UGT": 0,
+     "CSIF": 0,
+     "TÚ": 0
+    }
+   },
+   "j22": {
+    "fam": {
+     "STEs-i": 15,
+     "Altres": 3,
+     "ANPE": 12,
+     "CCOO": 4,
+     "UGT": 3,
+     "CSIF": 0
+    },
+    "total": 37,
+    "suma": 37,
+    "complet": true,
+    "models": null,
+    "sind": {
+     "STEC": 15,
+     "TÚ": 3
+    }
+   },
+   "m26": {
+    "classe": 18,
+    "confed": 6,
+    "prof": 15,
+    "altres": 0,
+    "nc": 0
+   },
+   "m22": {
+    "classe": 15,
+    "confed": 7,
+    "prof": 15,
+    "altres": 0,
+    "nc": 0
+   },
+   "p26": 64.08,
+   "p22": 58.43,
+   "oficial": false,
+   "fonts": [
+    "STEC, resultados provisionales 3/12/2026 (cantabriastec.org)"
+   ],
+   "estats": [
+    "provisional"
+   ]
+  },
+  {
+   "nom": "Illes Balears",
+   "vaga": "No",
+   "vaga_nota": "Solo una consulta de SIAU (junio de 2026), con un 80,8 % a favor; no llegó a convocarse. La última indefinida fue en 2013: dBalears",
+   "j26": {
+    "fam": {
+     "UGT": 11,
+     "STEs-i": 26,
+     "ANPE": 23,
+     "CSIF": 3,
+     "Altres": 24,
+     "CCOO": 6
+    },
+    "total": 93,
+    "suma": 93,
+    "complet": true,
+    "models": {
+     "confed": 17,
+     "classe": 35,
+     "prof": 37,
+     "altres": 4
+    },
+    "sind": {
+     "UGT": 11,
+     "STEI": 26,
+     "ANPE": 23,
+     "CSIF": 3,
+     "SIAU": 11,
+     "UOB": 9,
+     "Alternativa": 4,
+     "CCOO": 6
+    }
+   },
+   "j22": {
+    "fam": {
+     "ANPE": 19,
+     "CCOO": 6,
+     "CSIF": 2,
+     "UGT": 9,
+     "STEs-i": 29,
+     "Altres": 24
+    },
+    "total": 89,
+    "suma": 89,
+    "complet": true,
+    "models": {
+     "prof": 29,
+     "confed": 15,
+     "classe": 40,
+     "altres": 5
+    },
+    "sind": {
+     "ANPE": 19,
+     "CCOO": 6,
+     "CSIF": 2,
+     "UGT": 9,
+     "STEI": 29,
+     "SIAU": 8,
+     "UOB": 11,
+     "Alternativa": 5
+    }
+   },
+   "m26": {
+    "classe": 35,
+    "confed": 17,
+    "prof": 37,
+    "altres": 4,
+    "nc": 0
+   },
+   "m22": {
+    "classe": 40,
+    "confed": 15,
+    "prof": 29,
+    "altres": 5,
+    "nc": 0
+   },
+   "p26": 57.84,
+   "p22": null,
+   "oficial": false,
+   "fonts": [
+    "UGT Balears, comparativa 2022-2026",
+    "UGT Balears, comparativa 2022-2026 per illa (balears.ugt-sp.es); delegats coincideixen amb dBalears"
+   ],
+   "estats": [
+    "provisional"
+   ]
+  },
+  {
+   "nom": "Galicia",
+   "vaga": "No",
+   "vaga_nota": "Jornadas sueltas (abril de 2026). La indefinida está en consulta desde noviembre de 2026: Galiciapress",
+   "j26": {
+    "fam": {
+     "CIG": 80,
+     "CCOO": 25,
+     "ANPE": 15,
+     "CSIF": 12,
+     "STEs-i": 12,
+     "UGT": 6
+    },
+    "total": 150,
+    "suma": 150,
+    "complet": true,
+    "models": {
+     "classe": 92,
+     "confed": 31,
+     "prof": 27
+    },
+    "sind": {
+     "CIG": 80,
+     "CCOO": 25,
+     "ANPE": 15,
+     "CSIF": 12,
+     "STEG": 12,
+     "UXT": 6
+    }
+   },
+   "j22": {
+    "fam": {
+     "CIG": 67,
+     "STEs-i": 10,
+     "UGT": 8,
+     "CCOO": 34,
+     "ANPE": 18,
+     "CSIF": 5
+    },
+    "total": 146,
+    "suma": 142,
+    "complet": false,
+    "models": null,
+    "sind": {
+     "CIG": 67,
+     "STEG": 10,
+     "UXT": 8
+    }
+   },
+   "m26": {
+    "classe": 92,
+    "confed": 31,
+    "prof": 27,
+    "altres": 0,
+    "nc": 0
+   },
+   "m22": {
+    "classe": 77,
+    "confed": 42,
+    "prof": 23,
+    "altres": 0,
+    "nc": 4
+   },
+   "p26": null,
+   "p22": null,
+   "oficial": false,
+   "fonts": [
+    "Nós Diario 3-4/12/2026 con datos de la CIG (delegados por sindicato; % de voto válido)"
+   ],
+   "estats": [
+    "provisional (sindical)"
+   ]
+  },
+  {
+   "nom": "Aragón",
+   "vaga": "No",
+   "vaga_nota": "Jornadas sueltas (20–22/1/2026 y 19–20/5/2026). STEA ha planteado una indefinida, sin convocar: Arainfo · ANPE Aragón",
+   "j26": {
+    "fam": {
+     "CGT": 27,
+     "CSIF": 24,
+     "CCOO": 15,
+     "STEs-i": 12,
+     "ANPE": 11,
+     "UGT": 12
+    },
+    "total": 101,
+    "suma": 101,
+    "complet": true,
+    "models": {
+     "classe": 39,
+     "prof": 35,
+     "confed": 27
+    },
+    "sind": {
+     "CGT": 27,
+     "CSIF": 24,
+     "CCOO": 15,
+     "STEA-i": 12,
+     "ANPE": 11,
+     "UGT": 12
+    }
+   },
+   "j22": {
+    "fam": {
+     "CGT": 19,
+     "STEs-i": 15,
+     "ANPE": 9,
+     "CCOO": 17,
+     "CSIF": 24,
+     "UGT": 11
+    },
+    "total": 95,
+    "suma": 95,
+    "complet": true,
+    "models": null,
+    "sind": {
+     "CGT": 19
+    }
+   },
+   "m26": {
+    "classe": 39,
+    "confed": 27,
+    "prof": 35,
+    "altres": 0,
+    "nc": 0
+   },
+   "m22": {
+    "classe": 34,
+    "confed": 28,
+    "prof": 33,
+    "altres": 0,
+    "nc": 0
+   },
+   "p26": 42.8,
+   "p22": 36.5,
+   "oficial": false,
+   "fonts": [
+    "Arainfo 4/12/2026, citando el escrutinio oficial del Gobierno de Aragón (PDF oficial no localizado)",
+    "Arainfo 4/12/2026, citando el escrutinio oficial del Gobierno de Aragón (PDF oficial no localizado); votos CGT y válidos: El Diario de Huesca"
+   ],
+   "estats": [
+    "oficial (vía prensa)"
+   ]
+  },
+  {
+   "nom": "Región de Murcia",
+   "vaga": "No",
+   "vaga_nota": "Jornadas sueltas (24–25/9/2026): BORM · Demócrata",
+   "j26": {
+    "fam": {
+     "Altres": 24,
+     "ANPE": 21,
+     "STEs-i": 15,
+     "CCOO": 11,
+     "UGT": 0,
+     "CSIF": 0
+    },
+    "total": 71,
+    "suma": 71,
+    "complet": true,
+    "models": {
+     "prof": 45,
+     "classe": 15,
+     "confed": 11
+    },
+    "sind": {
+     "SIDI": 24,
+     "ANPE": 21,
+     "STERM": 15,
+     "CCOO": 11,
+     "UGT": 0,
+     "CSIF": 0
+    }
+   },
+   "j22": {
+    "fam": {
+     "Altres": 23,
+     "ANPE": 16,
+     "STEs-i": 12,
+     "CCOO": 12,
+     "UGT": 0,
+     "CSIF": 0
+    },
+    "total": 63,
+    "suma": 63,
+    "complet": true,
+    "models": {
+     "prof": 39,
+     "classe": 12,
+     "confed": 12
+    },
+    "sind": {
+     "SIDI": 23,
+     "ANPE": 16,
+     "STERM": 12,
+     "CCOO": 12,
+     "UGT": 0,
+     "CSIF": 0
+    }
+   },
+   "m26": {
+    "classe": 15,
+    "confed": 11,
+    "prof": 45,
+    "altres": 0,
+    "nc": 0
+   },
+   "m22": {
+    "classe": 12,
+    "confed": 12,
+    "prof": 39,
+    "altres": 0,
+    "nc": 0
+   },
+   "p26": null,
+   "p22": null,
+   "oficial": false,
+   "fonts": [
+    "SIDI vía Cartagena Actualidad 3/12/2026"
+   ],
+   "estats": [
+    "provisional (sindical)"
+   ]
+  },
+  {
+   "nom": "Extremadura",
+   "vaga": "No",
+   "vaga_nota": "PIDE la reclamó en enero de 2026; en septiembre de 2026 se firmó el acuerdo Horizonte +: PIDE · Magisnet",
+   "j26": {
+    "fam": {
+     "CSIF": 28,
+     "Altres": 25,
+     "ANPE": 12,
+     "CCOO": 8,
+     "UGT": 5
+    },
+    "total": 78,
+    "suma": 78,
+    "complet": true,
+    "models": {
+     "prof": 65,
+     "confed": 13
+    },
+    "sind": {
+     "CSIF": 28,
+     "PIDE": 25,
+     "ANPE": 12,
+     "CCOO": 8,
+     "UGT": 5
+    }
+   },
+   "j22": {
+    "fam": {
+     "Altres": 24,
+     "CSIF": 24,
+     "ANPE": 13,
+     "CCOO": 7,
+     "UGT": 6,
+     "STEs-i": 0
+    },
+    "total": 74,
+    "suma": 74,
+    "complet": true,
+    "models": null,
+    "sind": {
+     "PIDE": 24
+    }
+   },
+   "m26": {
+    "classe": 0,
+    "confed": 13,
+    "prof": 65,
+    "altres": 0,
+    "nc": 0
+   },
+   "m22": {
+    "classe": 0,
+    "confed": 13,
+    "prof": 61,
+    "altres": 0,
+    "nc": 0
+   },
+   "p26": {
+    "v": 67.29,
+    "nota": "vots vàlids / cens"
+   },
+   "p22": null,
+   "oficial": false,
+   "fonts": [
+    "PIDE (sindicatopide.org/elecciones2026) para delegados; COPE 4/12/2026 para válidos y censo"
+   ],
+   "estats": [
+    "provisional (sindical)"
+   ]
+  },
+  {
+   "nom": "Castilla-La Mancha",
+   "vaga": "No localizada",
+   "vaga_nota": "Solo jornadas de protesta en otoño de 2026: Magisnet",
+   "j26": {
+    "fam": {
+     "UGT": 4,
+     "CSIF": 25,
+     "CCOO": 25,
+     "ANPE": 62,
+     "STEs-i": 51
+    },
+    "total": 167,
+    "suma": 167,
+    "complet": true,
+    "models": {
+     "confed": 29,
+     "prof": 87,
+     "classe": 51
+    },
+    "sind": {
+     "UGT": 4,
+     "CSIF": 25,
+     "CCOO": 25,
+     "ANPE": 62,
+     "STE-CLM": 51
+    }
+   },
+   "j22": {
+    "fam": {
+     "STEs-i": 43,
+     "UGT": 9,
+     "CSIF": 26,
+     "CCOO": 27,
+     "ANPE": 56
+    },
+    "total": 161,
+    "suma": 161,
+    "complet": true,
+    "models": null,
+    "sind": {
+     "STE-CLM": 43
+    }
+   },
+   "m26": {
+    "classe": 51,
+    "confed": 29,
+    "prof": 87,
+    "altres": 0,
+    "nc": 0
+   },
+   "m22": {
+    "classe": 43,
+    "confed": 36,
+    "prof": 82,
+    "altres": 0,
+    "nc": 0
+   },
+   "p26": 64.0,
+   "p22": null,
+   "oficial": false,
+   "fonts": [
+    "STE-CLM, gráficos por provincia 3/12/2026 (ste-clm.com); solo los 5 sindicatos con delegados, sin blancos"
+   ],
+   "estats": [
+    "provisional (sindical)",
+    "provisional (sindical) · el gráfico regional no cuadra con la suma provincial"
+   ]
+  },
+  {
+   "nom": "Castilla y León",
+   "vaga": "No",
+   "vaga_nota": "Jornada suelta del 4/11/2026: Mundiario",
+   "j26": {
+    "fam": {
+     "CSIF": 63,
+     "ANPE": 53,
+     "STEs-i": 37,
+     "CCOO": 31,
+     "UGT": 26,
+     "Altres": 24,
+     "CGT": 9
+    },
+    "total": 243,
+    "suma": 243,
+    "complet": true,
+    "models": {
+     "prof": 140,
+     "classe": 46,
+     "confed": 57
+    },
+    "sind": {
+     "CSIF": 63,
+     "ANPE": 53,
+     "STECyL-i": 37,
+     "CCOO": 31,
+     "UGT": 26,
+     "ASPES-TISCYL-CESM": 24,
+     "CGT": 9
+    }
+   },
+   "j22": {
+    "fam": {
+     "STEs-i": 44,
+     "ANPE": 54,
+     "CCOO": 28,
+     "CSIF": 59,
+     "UGT": 30
+    },
+    "total": null,
+    "suma": 215,
+    "complet": false,
+    "models": null,
+    "sind": {}
+   },
+   "m26": {
+    "classe": 46,
+    "confed": 57,
+    "prof": 140,
+    "altres": 0,
+    "nc": 0
+   },
+   "m22": {
+    "classe": 44,
+    "confed": 58,
+    "prof": 113,
+    "altres": 0
+   },
+   "p26": 54.35,
+   "p22": 50.91,
+   "oficial": false,
+   "fonts": [
+    "Heraldo de León / desdesoria 4/12/2026 (datos de CSIF, provisionales)",
+    "La Gaceta de Salamanca 4/12/2026",
+    "Palencia en la Red 4/12/2026",
+    "desdesoria 4/12/2026",
+    "Ávilared 4/12/2026"
+   ],
+   "estats": [
+    "provisional",
+    "provisional (sindical)"
+   ]
+  },
+  {
+   "nom": "Canarias",
+   "vaga": "No",
+   "vaga_nota": "Jornadas sueltas (24–25/9/2026): Canarias en Pleno · Cita News",
+   "j26": {
+    "fam": {
+     "ANPE": 42,
+     "STEs-i": 36,
+     "Altres": 9,
+     "CCOO": 8,
+     "CSIF": 7,
+     "UGT": 4
+    },
+    "total": 106,
+    "suma": 106,
+    "complet": true,
+    "models": {
+     "prof": 58,
+     "classe": 36,
+     "confed": 12
+    },
+    "sind": {
+     "ANPE": 42,
+     "STEC-IC": 36,
+     "INSUCAN": 9,
+     "CCOO": 8,
+     "CSIF": 7,
+     "UGT": 4
+    }
+   },
+   "j22": {
+    "fam": {
+     "STEs-i": 31,
+     "Altres": 13,
+     "ANPE": 38,
+     "CCOO": 9,
+     "UGT": 0,
+     "CSIF": 7
+    },
+    "total": null,
+    "suma": 98,
+    "complet": false,
+    "models": null,
+    "sind": {
+     "STEC-IC": 31,
+     "INSUCAN": 13
+    }
+   },
+   "m26": {
+    "classe": 36,
+    "confed": 12,
+    "prof": 58,
+    "altres": 0,
+    "nc": 0
+   },
+   "m22": {
+    "classe": 31,
+    "confed": 9,
+    "prof": 58,
+    "altres": 0
+   },
+   "p26": null,
+   "p22": null,
+   "oficial": false,
+   "fonts": [
+    "Canarias7 4/12/2026 (datos provisionales)"
+   ],
+   "estats": [
+    "provisional"
+   ]
+  },
+  {
+   "nom": "Asturias",
+   "vaga": "Sí",
+   "vaga_nota": "Mayo–junio de 2025: CSIF desde el 27/5 y el resto de sindicatos desde el 2/6. Telecinco · El Salto",
+   "j26": {
+    "fam": {
+     "CCOO": 18,
+     "STEs-i": 16,
+     "CSIF": 11,
+     "ANPE": 13,
+     "UGT": 7,
+     "Altres": 3
+    },
+    "total": 68,
+    "suma": 68,
+    "complet": true,
+    "models": {
+     "confed": 25,
+     "classe": 16,
+     "prof": 27
+    },
+    "sind": {
+     "CCOO": 18,
+     "SUATEA": 16,
+     "CSIF": 11,
+     "ANPE": 13,
+     "UGT": 7,
+     "USIPA": 3
+    }
+   },
+   "j22": {
+    "fam": {
+     "STEs-i": 8,
+     "ANPE": 13,
+     "CCOO": 12,
+     "UGT": 7,
+     "CSIF": 5
+    },
+    "total": 45,
+    "suma": 45,
+    "complet": true,
+    "models": null,
+    "sind": {
+     "SUATEA": 8
+    }
+   },
+   "m26": {
+    "classe": 16,
+    "confed": 25,
+    "prof": 27,
+    "altres": 0,
+    "nc": 0
+   },
+   "m22": {
+    "classe": 8,
+    "confed": 19,
+    "prof": 18,
+    "altres": 0,
+    "nc": 0
+   },
+   "p26": {
+    "v": null,
+    "rang": [
+     41.71,
+     44.61
+    ],
+    "nota": "Junta Infantil y Primaria: 41.71 % · Junta Secundaria y otros cuerpos: 44.61 %"
+   },
+   "p22": null,
+   "oficial": false,
+   "fonts": [
+    "miGijón 3/12/2026 (resultados provisionales)"
+   ],
+   "estats": [
+    "provisional"
+   ]
+  },
+  {
+   "nom": "Andalucía",
+   "vaga": "No",
+   "vaga_nota": "Solo jornadas sueltas, p. ej. el 11/11/2026: Magisnet",
+   "j26": {
+    "fam": {
+     "ANPE": 98,
+     "Altres": 52,
+     "CCOO": 38,
+     "CSIF": 127,
+     "UGT": 10,
+     "STEs-i": 67,
+     "CGT": 2
+    },
+    "total": 394,
+    "suma": 394,
+    "complet": true,
+    "models": {
+     "prof": 277,
+     "confed": 48,
+     "classe": 69
+    },
+    "sind": {
+     "ANPE": 98,
+     "ASADIAN": 25,
+     "CCOO": 38,
+     "CSIF": 127,
+     "DxP": 13,
+     "UGT": 10,
+     "USTEA": 67,
+     "CGT": 2,
+     "SADIA": 14
+    }
+   },
+   "j22": {
+    "fam": {
+     "STEs-i": 56,
+     "ANPE": 78,
+     "CCOO": 45,
+     "CSIF": 116,
+     "UGT": 26
+    },
+    "total": null,
+    "suma": 321,
+    "complet": false,
+    "models": null,
+    "sind": {}
+   },
+   "m26": {
+    "classe": 69,
+    "confed": 48,
+    "prof": 277,
+    "altres": 0,
+    "nc": 0
+   },
+   "m22": {
+    "classe": 56,
+    "confed": 71,
+    "prof": 194,
+    "altres": 0
+   },
+   "p26": null,
+   "p22": null,
+   "oficial": false,
+   "fonts": [
+    "CSIF Andalucía, gráficos por provincia 3/12/2026 (csif.es art. 101316); delegados, sin votos"
+   ],
+   "estats": [
+    "provisional (sindical)"
+   ]
+  },
+  {
+   "nom": "Comunitat Valenciana",
+   "vaga": "Sí",
+   "vaga_nota": "Desde el 11/5/2026 hasta mediados de junio, cuando se suspendió: STEPV · infoLibre",
+   "j26": {
+    "fam": {
+     "ANPE": 30,
+     "CCOO": 16,
+     "CSIF": 17,
+     "Altres": 0,
+     "STEs-i": 111,
+     "UGT": 17,
+     "CGT": 0
+    },
+    "total": 191,
+    "suma": 191,
+    "complet": true,
+    "models": {
+     "prof": 47,
+     "confed": 33,
+     "classe": 111
+    },
+    "sind": {
+     "ANPE": 30,
+     "CCOOPV": 16,
+     "CSIF": 17,
+     "CSO": 0,
+     "STEPV-Iv": 111,
+     "UGT": 17,
+     "CGT": 0,
+     "CSO-COS": 0,
+     "USOCV": 0
+    }
+   },
+   "j22": {
+    "fam": {
+     "ANPE": 40,
+     "CCOO": 17,
+     "CSIF": 22,
+     "Altres": 0,
+     "STEs-i": 98,
+     "UGT": 8,
+     "CGT": 0
+    },
+    "total": 185,
+    "suma": 185,
+    "complet": true,
+    "models": {
+     "prof": 62,
+     "confed": 25,
+     "classe": 98,
+     "altres": 0
+    },
+    "sind": {
+     "ANPE": 40,
+     "CCOOPV": 17,
+     "CSIF": 22,
+     "CSO": 0,
+     "SIE-APIMAE-CV": 0,
+     "STEPV-Iv": 98,
+     "UGT": 8,
+     "USOCV": 0,
+     "CGT": 0
+    }
+   },
+   "m26": {
+    "classe": 111,
+    "confed": 33,
+    "prof": 47,
+    "altres": 0,
+    "nc": 0
+   },
+   "m22": {
+    "classe": 98,
+    "confed": 25,
+    "prof": 62,
+    "altres": 0,
+    "nc": 0
+   },
+   "p26": 71.92,
+   "p22": null,
+   "oficial": true,
+   "fonts": [
+    "Conselleria d'Educació, aplicación de resultados (descarga 3/12/2026 21:19)"
+   ],
+   "estats": [
+    "provisional (oficial, 100 % escrutado)"
+   ]
+  }
+ ],
+ "prov": {
+  "Madrid": {
+   "com": "Madrid",
+   "sind": {
+    "ANPE": 37,
+    "CCOO": 48,
+    "CGT": 53,
+    "CSIF": 28,
+    "STEM": 46,
+    "UGT": 15,
+    "DM": 0
+   },
+   "nivell": "5 DAT"
+  },
+  "Illes Balears": {
+   "com": "Illes Balears",
+   "sind": {
+    "UGT": 11,
+    "STEI": 26,
+    "ANPE": 23,
+    "CSIF": 3,
+    "SIAU": 11,
+    "UOB": 9,
+    "Alternativa": 4,
+    "CCOO": 6
+   },
+   "nivell": "autonòmic"
+  },
+  "Zaragoza": {
+   "com": "Aragón",
+   "sind": {
+    "CGT": 14,
+    "CSIF": 12,
+    "CCOO": 8,
+    "STEA-i": 6,
+    "ANPE": 4,
+    "UGT": 3
+   },
+   "nivell": "provincial"
+  },
+  "Huesca": {
+   "com": "Aragón",
+   "sind": {
+    "CGT": 8,
+    "CSIF": 6,
+    "ANPE": 4,
+    "UGT": 4,
+    "STEA-i": 4,
+    "CCOO": 3
+   },
+   "nivell": "provincial"
+  },
+  "Teruel": {
+   "com": "Aragón",
+   "sind": {
+    "CSIF": 6,
+    "CGT": 5,
+    "UGT": 5,
+    "CCOO": 4,
+    "ANPE": 3,
+    "STEA-i": 2
+   },
+   "nivell": "provincial"
+  },
+  "Murcia": {
+   "com": "Región de Murcia",
+   "sind": {
+    "SIDI": 24,
+    "ANPE": 21,
+    "STERM": 15,
+    "CCOO": 11,
+    "UGT": 0,
+    "CSIF": 0
+   },
+   "nivell": "provincial"
+  },
+  "Toledo": {
+   "com": "Castilla-La Mancha",
+   "sind": {
+    "UGT": 0,
+    "CSIF": 7,
+    "CCOO": 5,
+    "ANPE": 14,
+    "STE-CLM": 17
+   },
+   "nivell": "provincial"
+  },
+  "Albacete": {
+   "com": "Castilla-La Mancha",
+   "sind": {
+    "UGT": 0,
+    "CSIF": 3,
+    "CCOO": 5,
+    "ANPE": 17,
+    "STE-CLM": 8
+   },
+   "nivell": "provincial"
+  },
+  "Ciudad Real": {
+   "com": "Castilla-La Mancha",
+   "sind": {
+    "UGT": 0,
+    "CSIF": 5,
+    "CCOO": 5,
+    "ANPE": 13,
+    "STE-CLM": 12
+   },
+   "nivell": "provincial"
+  },
+  "Guadalajara": {
+   "com": "Castilla-La Mancha",
+   "sind": {
+    "UGT": 2,
+    "CSIF": 6,
+    "CCOO": 5,
+    "ANPE": 9,
+    "STE-CLM": 7
+   },
+   "nivell": "provincial"
+  },
+  "Cuenca": {
+   "com": "Castilla-La Mancha",
+   "sind": {
+    "UGT": 2,
+    "CSIF": 4,
+    "CCOO": 5,
+    "ANPE": 9,
+    "STE-CLM": 7
+   },
+   "nivell": "provincial"
+  },
+  "Ávila": {
+   "com": "Castilla y León",
+   "sind": {
+    "CSIF": 7,
+    "ANPE": 6
+   },
+   "nivell": "parcial",
+   "guanya_premsa": "CSIF",
+   "font_guanya": "Ávilared"
+  },
+  "Burgos": {
+   "com": "Castilla y León",
+   "sind": {
+    "CSIF": 7
+   },
+   "nivell": "parcial"
+  },
+  "León": {
+   "com": "Castilla y León",
+   "sind": {
+    "CSIF": 10
+   },
+   "nivell": "parcial",
+   "guanya_premsa": "CSIF",
+   "font_guanya": "prensa"
+  },
+  "Palencia": {
+   "com": "Castilla y León",
+   "sind": {
+    "CSIF": 6,
+    "ANPE": 10
+   },
+   "nivell": "parcial",
+   "guanya_premsa": "ANPE",
+   "font_guanya": "Palencia en la Red"
+  },
+  "Salamanca": {
+   "com": "Castilla y León",
+   "sind": {
+    "CSIF": 9,
+    "ANPE": 8,
+    "CCOO": 4
+   },
+   "nivell": "parcial",
+   "guanya_premsa": "CSIF",
+   "font_guanya": "La Gaceta"
+  },
+  "Segovia": {
+   "com": "Castilla y León",
+   "sind": {
+    "CSIF": 4
+   },
+   "nivell": "parcial"
+  },
+  "Soria": {
+   "com": "Castilla y León",
+   "sind": {
+    "CSIF": 6,
+    "STECyL-i": 4
+   },
+   "nivell": "parcial",
+   "guanya_premsa": "CSIF",
+   "font_guanya": "desdesoria"
+  },
+  "Valladolid": {
+   "com": "Castilla y León",
+   "sind": {
+    "CSIF": 8
+   },
+   "nivell": "parcial"
+  },
+  "Zamora": {
+   "com": "Castilla y León",
+   "sind": {
+    "CSIF": 6
+   },
+   "nivell": "parcial"
+  },
+  "Las Palmas": {
+   "com": "Canarias",
+   "sind": {
+    "STEC-IC": 21,
+    "ANPE": 18,
+    "UGT": 4
+   },
+   "nivell": "parcial",
+   "guanya_premsa": "STEC-IC",
+   "font_guanya": "Canarias7"
+  },
+  "Santa Cruz de Tenerife": {
+   "com": "Canarias",
+   "sind": {
+    "ANPE": 24,
+    "UGT": 0
+   },
+   "nivell": "parcial",
+   "guanya_premsa": "ANPE",
+   "font_guanya": "Canarias7"
+  },
+  "Asturias": {
+   "com": "Asturias",
+   "sind": {
+    "CCOO": 18,
+    "SUATEA": 16,
+    "CSIF": 11,
+    "ANPE": 13,
+    "UGT": 7,
+    "USIPA": 3
+   },
+   "nivell": "autonòmic"
+  },
+  "Almería": {
+   "com": "Andalucía",
+   "sind": {
+    "ANPE": 9,
+    "ASADIAN": 3,
+    "CCOO": 3,
+    "CSIF": 12,
+    "DxP": 9,
+    "UGT": 3,
+    "USTEA": 6
+   },
+   "nivell": "provincial"
+  },
+  "Córdoba": {
+   "com": "Andalucía",
+   "sind": {
+    "ANPE": 8,
+    "DxP": 4,
+    "CCOO": 3,
+    "CSIF": 19,
+    "USTEA": 7
+   },
+   "nivell": "provincial"
+  },
+  "Granada": {
+   "com": "Andalucía",
+   "sind": {
+    "ANPE": 10,
+    "ASADIAN": 4,
+    "CCOO": 4,
+    "CSIF": 22,
+    "USTEA": 7
+   },
+   "nivell": "provincial"
+  },
+  "Huelva": {
+   "com": "Andalucía",
+   "sind": {
+    "ANPE": 7,
+    "ASADIAN": 4,
+    "CCOO": 3,
+    "CGT": 2,
+    "CSIF": 8,
+    "SADIA": 4,
+    "UGT": 3,
+    "USTEA": 6
+   },
+   "nivell": "provincial"
+  },
+  "Málaga": {
+   "com": "Andalucía",
+   "sind": {
+    "ANPE": 11,
+    "ASADIAN": 6,
+    "CCOO": 8,
+    "CSIF": 18,
+    "SADIA": 4,
+    "UGT": 4,
+    "USTEA": 10
+   },
+   "nivell": "provincial"
+  },
+  "Sevilla": {
+   "com": "Andalucía",
+   "sind": {
+    "ANPE": 23,
+    "ASADIAN": 5,
+    "CCOO": 8,
+    "CSIF": 20,
+    "USTEA": 15
+   },
+   "nivell": "provincial"
+  },
+  "Jaén": {
+   "com": "Andalucía",
+   "sind": {
+    "ANPE": 16,
+    "CCOO": 3,
+    "CSIF": 16,
+    "USTEA": 4
+   },
+   "nivell": "provincial"
+  },
+  "Cádiz": {
+   "com": "Andalucía",
+   "sind": {
+    "ANPE": 14,
+    "ASADIAN": 3,
+    "CCOO": 6,
+    "CSIF": 12,
+    "SADIA": 6,
+    "USTEA": 12
+   },
+   "nivell": "provincial"
+  },
+  "Alicante": {
+   "com": "Comunitat Valenciana",
+   "sind": {
+    "ANPE": 12,
+    "CCOOPV": 6,
+    "CSIF": 8,
+    "CSO": 0,
+    "STEPV-Iv": 44,
+    "UGT": 5
+   },
+   "nivell": "provincial"
+  },
+  "Castellón": {
+   "com": "Comunitat Valenciana",
+   "sind": {
+    "ANPE": 7,
+    "CCOOPV": 3,
+    "CGT": 0,
+    "CSIF": 3,
+    "CSO-COS": 0,
+    "STEPV-Iv": 23,
+    "UGT": 5,
+    "USOCV": 0
+   },
+   "nivell": "provincial"
+  },
+  "Valencia": {
+   "com": "Comunitat Valenciana",
+   "sind": {
+    "ANPE": 11,
+    "CCOOPV": 7,
+    "CGT": 0,
+    "CSIF": 6,
+    "CSO-COS": 0,
+    "STEPV-Iv": 44,
+    "UGT": 7
+   },
+   "nivell": "provincial"
+  },
+  "Cantabria": {
+   "com": "Cantabria",
+   "sind": {
+    "STEC": 18,
+    "ANPE": 15,
+    "CCOO": 6,
+    "UGT": 0,
+    "CSIF": 0,
+    "TÚ": 0
+   },
+   "nivell": "provincial"
+  },
+  "A Coruña": {
+   "com": "Galicia",
+   "sind": {},
+   "nivell": "parcial",
+   "guanya_premsa": "CIG",
+   "font_guanya": "CIG"
+  },
+  "Pontevedra": {
+   "com": "Galicia",
+   "sind": {},
+   "nivell": "parcial",
+   "guanya_premsa": "CIG",
+   "font_guanya": "CIG"
+  },
+  "Lugo": {
+   "com": "Galicia",
+   "sind": {},
+   "nivell": "parcial",
+   "guanya_premsa": "CIG",
+   "font_guanya": "CIG"
+  },
+  "Ourense": {
+   "com": "Galicia",
+   "sind": {},
+   "nivell": "parcial",
+   "guanya_premsa": "CIG",
+   "font_guanya": "CIG"
+  },
+  "Badajoz": {
+   "com": "Extremadura",
+   "sind": {},
+   "nivell": "parcial",
+   "guanya_premsa": "PIDE",
+   "font_guanya": "elDiario.es"
+  },
+  "Cáceres": {
+   "com": "Extremadura",
+   "sind": {},
+   "nivell": "parcial"
+  }
+ },
+ "cgt": [
+  {
+   "com": "Madrid",
+   "amb": "DAT Capital",
+   "any": "2026",
+   "v": 4297,
+   "d": 19,
+   "p": null,
+   "val": 14672.0,
+   "dt": 63.0
+  },
+  {
+   "com": "Madrid",
+   "amb": "DAT Norte",
+   "any": "2026",
+   "v": 875,
+   "d": 7,
+   "p": null,
+   "val": 3892.0,
+   "dt": 31.0
+  },
+  {
+   "com": "Madrid",
+   "amb": "DAT Sur",
+   "any": "2026",
+   "v": 2874,
+   "d": 13,
+   "p": null,
+   "val": 13433.0,
+   "dt": 59.0
+  },
+  {
+   "com": "Madrid",
+   "amb": "DAT Este",
+   "any": "2026",
+   "v": 1174,
+   "d": 7,
+   "p": null,
+   "val": 7384.0,
+   "dt": 41.0
+  },
+  {
+   "com": "Madrid",
+   "amb": "DAT Oeste",
+   "any": "2026",
+   "v": 840,
+   "d": 7,
+   "p": null,
+   "val": 4164.0,
+   "dt": 33.0
+  },
+  {
+   "com": "Madrid",
+   "amb": "DAT Capital",
+   "any": "2022",
+   "v": 685,
+   "d": 4,
+   "p": null,
+   "val": 10458.0,
+   "dt": 57.0
+  },
+  {
+   "com": "Madrid",
+   "amb": "DAT Norte",
+   "any": "2022",
+   "v": 222,
+   "d": 3,
+   "p": null,
+   "val": 2702.0,
+   "dt": 29.0
+  },
+  {
+   "com": "Madrid",
+   "amb": "DAT Sur",
+   "any": "2022",
+   "v": 474,
+   "d": 0,
+   "p": null,
+   "val": 10121.0,
+   "dt": 53.0
+  },
+  {
+   "com": "Madrid",
+   "amb": "DAT Este",
+   "any": "2022",
+   "v": 218,
+   "d": 0,
+   "p": null,
+   "val": 5413.0,
+   "dt": 39.0
+  },
+  {
+   "com": "Madrid",
+   "amb": "DAT Oeste",
+   "any": "2022",
+   "v": 124,
+   "d": 0,
+   "p": null,
+   "val": 3229.0,
+   "dt": 31.0
+  },
+  {
+   "com": "Aragón",
+   "amb": "Zaragoza",
+   "any": "2026",
+   "v": null,
+   "d": 14,
+   "p": 28.5,
+   "val": null,
+   "dt": 47.0
+  },
+  {
+   "com": "Aragón",
+   "amb": "Huesca",
+   "any": "2026",
+   "v": 529,
+   "d": 8,
+   "p": 28.7,
+   "val": 1836.0,
+   "dt": 29.0
+  },
+  {
+   "com": "Aragón",
+   "amb": "Teruel",
+   "any": "2026",
+   "v": null,
+   "d": 5,
+   "p": 20.9,
+   "val": null,
+   "dt": 25.0
+  },
+  {
+   "com": "Castilla y León",
+   "amb": "Castilla y León",
+   "any": "2026",
+   "v": null,
+   "d": 9,
+   "p": null,
+   "val": null,
+   "dt": 243.0
+  },
+  {
+   "com": "Andalucía",
+   "amb": "Huelva",
+   "any": "2026",
+   "v": null,
+   "d": 2,
+   "p": null,
+   "val": null,
+   "dt": 37.0
+  },
+  {
+   "com": "Andalucía",
+   "amb": "Andalucía",
+   "any": "2026",
+   "v": null,
+   "d": 2,
+   "p": null,
+   "val": null,
+   "dt": 394.0
+  },
+  {
+   "com": "Comunitat Valenciana",
+   "amb": "Castellón",
+   "any": "2026",
+   "v": 217,
+   "d": 0,
+   "p": null,
+   "val": 7850.0,
+   "dt": 41.0
+  },
+  {
+   "com": "Comunitat Valenciana",
+   "amb": "Valencia",
+   "any": "2026",
+   "v": 918,
+   "d": 0,
+   "p": null,
+   "val": 25310.0,
+   "dt": 75.0
+  },
+  {
+   "com": "Comunitat Valenciana",
+   "amb": "Valencia",
+   "any": "2022",
+   "v": 460,
+   "d": 0,
+   "p": null,
+   "val": null,
+   "dt": 75.0
+  },
+  {
+   "com": "Aragón",
+   "amb": "Aragón",
+   "any": "2022",
+   "v": null,
+   "d": 19,
+   "p": null,
+   "val": null,
+   "dt": 95.0
+  }
+ ],
+ "estatal": {
+  "STEs-i": 675,
+  "ANPE": 457,
+  "CSIF": 356,
+  "CCOO": 347,
+  "UGT": 160
+ },
+ "pendents": [
+  "Catalunya",
+  "La Rioja",
+  "Navarra",
+  "País Basc",
+  "Ceuta",
+  "Melilla"
+ ]
+};
+const FAM=["CGT","STEs-i","CIG","CCOO","UGT","ANPE","CSIF","Altres"];
+const COL={"STEs-i":"#2a78d6","UGT":"#eb6834","CCOO":"#1baf7a","ANPE":"#eda100","CSIF":"#e87ba4","CIG":"#008300","Altres":"#6250d6","CGT":"#e42127"};
+const MOD=["classe","confed","prof","altres"],MCOL={classe:"#e42127",confed:"#1baf7a",prof:"#eda100",altres:"#8a8883"},MNOM={classe:"De classe",confed:"Concertació",prof:"Professionals",altres:"Altres"};
+const NOM={"Madrid":"Madrid","Cantabria":"Cantàbria","Illes Balears":"Illes Balears","Galicia":"Galícia","Aragón":"Aragó","Región de Murcia":"Múrcia","Extremadura":"Extremadura","Castilla-La Mancha":"Castella-la Manxa","Castilla y León":"Castella i Lleó","Canarias":"Canàries","Asturias":"Astúries","Andalucía":"Andalusia","Comunitat Valenciana":"Comunitat Valenciana"};
+const STES=new Set(["STEPV-Iv","STEC","STEC-IC","STEI","STEM","STE-CLM","STECyL-i","STEA-i","USTEA","SUATEA","STERM","STEG","STEs-i (familia)"]);
+const fam=s=>STES.has(s)?"STEs-i":(s=="CCOO"||s=="CCOOPV")?"CCOO":(s=="UGT"||s=="UXT")?"UGT":["CGT","CIG","ANPE","CSIF"].includes(s)?s:"Altres";
+const $=s=>document.querySelector(s);
+const pc=(a,b)=>b?a/b*100:null, f1=x=>x==null?"–":x.toLocaleString("ca",{maximumFractionDigits:1,minimumFractionDigits:1}), fi=x=>x==null?"–":x.toLocaleString("ca");
+function ink(hex){const n=parseInt(hex.slice(1),16),r=n>>16,g=n>>8&255,b=n&255;const l=c=>{c/=255;return c<=.03928?c/12.92:((c+.055)/1.055)**2.4};return (.2126*l(r)+.7152*l(g)+.0722*l(b))>.36?"#111":"#fff"}
+const tip=$("#tip");
+function showTip(e,html){tip.innerHTML=html;tip.style.display="block";moveTip(e)}
+function moveTip(e){const r=tip.getBoundingClientRect();let x=(e.clientX??0)+14,y=(e.clientY??0)+14;if(x+r.width>innerWidth-8)x=e.clientX-r.width-14;if(y+r.height>innerHeight-8)y=e.clientY-r.height-14;tip.style.left=Math.max(8,x)+"px";tip.style.top=Math.max(8,y)+"px"}
+function hideTip(){tip.style.display="none"}
+function hoverable(el,html){el.addEventListener("mouseenter",e=>showTip(e,html()));el.addEventListener("mousemove",moveTip);el.addEventListener("mouseleave",hideTip);el.addEventListener("focus",()=>{const r=el.getBoundingClientRect();showTip({clientX:r.right,clientY:r.top},html())});el.addEventListener("blur",hideTip)}
+const C=Object.fromEntries(D.com.map(c=>[c.nom,c]));
+const share=(j,f)=>j&&j.total&&j.fam[f]!=null?pc(j.fam[f],j.total):null;
+
+/* ---------- xifres d'entrada ---------- */
+const cgtCom=D.com.map(c=>[c.nom,c.j26.fam.CGT||0]).filter(x=>x[1]>0);
+const cgtTot=cgtCom.reduce((a,x)=>a+x[1],0);
+$("#xifres").innerHTML=[["13","comunitats han votat"],[fi(D.com.reduce((a,c)=>a+(c.j26.total||0),0)),"delegats en joc"],[fi(cgtTot),"delegats de CGT",1],["2","comunitats on CGT és primera força",1]].map(([b,s,v])=>`<div class="xifra${v?" v":""}"><b>${b}</b><span>${s}</span></div>`).join("");
+const mad=C["Madrid"],cv=C["Comunitat Valenciana"],ast=C["Asturias"];
+$("#claus").innerHTML=[
+`<b>CGT guanya a Madrid i a l'Aragó.</b> A Madrid passa de 7 a 53 delegats i supera CCOO (48). A l'Aragó trau 27 de 101 i guanya a Saragossa i Osca.`,
+`<b>On hi ha hagut vaga indefinida, el sindicalisme de classe creix.</b> A Madrid, Astúries i la Comunitat Valenciana pugen els STEs-i (i CGT a Madrid) i ANPE perd pes a les tres.`,
+`<b>Fora d'aquestes comunitats manen els professionals.</b> CSIF guanya a Andalusia, Castella i Lleó i Extremadura; ANPE a Castella-la Manxa i Canàries.`,
+`<b>La participació puja a tot arreu on la podem comparar</b>, sobretot a Madrid: d'un 58 % a un 69 % de vots vàlids sobre el cens.`].map(x=>`<li>${x}</li>`).join("");
+
+/* ---------- 1. mapa de rajoles ---------- */
+// [clau de dades, nom curt, columna, fila, comunitat]
+const T=[["A Coruña","A Corunya",0,0,"Galicia"],["Lugo","Lugo",1,0,"Galicia"],["Asturias","Astúries",2,0,"Asturias"],["Cantabria","Cantàbria",3,0,"Cantabria"],["Bizkaia","Biscaia",4,0,"PB"],["Gipuzkoa","Guipúscoa",5,0,"PB"],["Navarra","Navarra",6,0,"Navarra"],["Huesca","Osca",7,0,"Aragón"],["Lleida","Lleida",8,0,"Cat"],["Girona","Girona",9,0,"Cat"],
+["Pontevedra","Pontevedra",0,1,"Galicia"],["Ourense","Ourense",1,1,"Galicia"],["León","Lleó",2,1,"Castilla y León"],["Palencia","Palència",3,1,"Castilla y León"],["Burgos","Burgos",4,1,"Castilla y León"],["Araba","Àlaba",5,1,"PB"],["La Rioja","La Rioja",6,1,"Rioja"],["Zaragoza","Saragossa",7,1,"Aragón"],["Tarragona","Tarragona",8,1,"Cat"],["Barcelona","Barcelona",9,1,"Cat"],
+["Zamora","Zamora",1,2,"Castilla y León"],["Valladolid","Valladolid",2,2,"Castilla y León"],["Segovia","Segòvia",3,2,"Castilla y León"],["Soria","Sòria",4,2,"Castilla y León"],["Guadalajara","Guadalajara",5,2,"Castilla-La Mancha"],["Teruel","Terol",6,2,"Aragón"],["Castellón","Castelló",7,2,"Comunitat Valenciana"],
+["Salamanca","Salamanca",1,3,"Castilla y León"],["Ávila","Àvila",2,3,"Castilla y León"],["Madrid","Madrid",3,3,"Madrid"],["Toledo","Toledo",4,3,"Castilla-La Mancha"],["Cuenca","Conca",5,3,"Castilla-La Mancha"],["Valencia","València",6,3,"Comunitat Valenciana"],["Illes Balears","Balears",8,3,"Illes Balears"],
+["Cáceres","Càceres",1,4,"Extremadura"],["Badajoz","Badajoz",2,4,"Extremadura"],["Ciudad Real","Ciudad Real",3,4,"Castilla-La Mancha"],["Albacete","Albacete",4,4,"Castilla-La Mancha"],["Murcia","Múrcia",5,4,"Región de Murcia"],["Alicante","Alacant",6,4,"Comunitat Valenciana"],
+["Huelva","Huelva",1,5,"Andalucía"],["Sevilla","Sevilla",2,5,"Andalucía"],["Córdoba","Còrdova",3,5,"Andalucía"],["Jaén","Jaén",4,5,"Andalucía"],["Granada","Granada",5,5,"Andalucía"],["Almería","Almeria",6,5,"Andalucía"],
+["Cádiz","Cadis",2,6,"Andalucía"],["Málaga","Màlaga",3,6,"Andalucía"],["Ceuta","Ceuta",4,6,"Ceuta"],["Melilla","Melilla",5,6,"Melilla"],
+["Santa Cruz de Tenerife","Tenerife",7,6,"Canarias"],["Las Palmas","Gran Canària",8,6,"Canarias"]];
+const NP=Object.fromEntries(T.map(t=>[t[0],t[1]]));NP["Santa Cruz de Tenerife"]="Santa Cruz de Tenerife";NP["Las Palmas"]="Las Palmas";
+const PEND=new Set(["Bizkaia","Gipuzkoa","Araba","Navarra","La Rioja","Lleida","Girona","Tarragona","Barcelona","Ceuta","Melilla"]);
+const CGTRAMP=[[0,"#fbe3e2"],[10,"#f4a3a0"],[20,"#ec5f5b"],[30,"#b8141a"]];
+function infoProv(k){const p=D.prov[k];if(!p)return{st:PEND.has(k)?"pend":"nd"};const s=p.sind||{},tot=Object.values(s).reduce((a,b)=>a+b,0);
+ let g=null;const ent=Object.entries(s).sort((a,b)=>b[1]-a[1]);
+ if(p.nivell!="parcial"&&ent.length&&ent[0][1]>0)g={s:ent[0][0],d:ent[0][1],empat:ent[1]&&ent[1][1]==ent[0][1]};
+ else if(p.guanya_premsa)g={s:p.guanya_premsa,premsa:p.font_guanya};
+ const cgt=s.CGT,cgtP=p.nivell!="parcial"&&tot?pc(cgt||0,tot):null;return{st:p.nivell=="parcial"?"parc":"ok",p,s,tot,ent,g,cgt,cgtP}}
+function tint(hex,a){const n=parseInt(hex.slice(1),16),r=n>>16,g=n>>8&255,b=n&255,m=x=>Math.round(x*a+255*(1-a));return`rgb(${m(r)},${m(g)},${m(b)})`}
+let modeMapa="guanya";
+function dibuixaMapa(){const W=82,H=60,G=3,ox=3,oy=3,pos={};T.forEach(t=>pos[t[2]+","+t[3]]=t);
+ let h=`<svg viewBox="0 0 ${10*(W+G)+ox+3} ${7*(H+G)+oy+3}" role="img" aria-label="Mapa de províncies: ${modeMapa=="guanya"?"sindicat guanyador":"pes de CGT"}">`,vores="";
+ for(const[k,nom,c,r,com]of T){const x=ox+c*(W+G),y=oy+r*(H+G),I=infoProv(k);let fill="#edebe7",txt="#5f5e59",sub="";
+  if(I.st=="pend"){fill="#fff";sub="vota el 2027"}
+  else if(modeMapa=="guanya"){if(I.g&&I.g.empat){sub=I.ent[0][0]+" = "+I.ent[1][0]}else if(I.g){const col=COL[fam(I.g.s)];fill=I.g.premsa?tint(col,.45):col;txt=ink(I.g.premsa?"#ffffff":col);if(I.g.premsa)txt="#111";sub=I.g.s.replace("STEs-i (familia)","STEs-i")+(I.g.premsa?" *":"")}else sub="sense dades"}
+  else{if(I.cgtP!=null&&I.cgt>0){let col=CGTRAMP[0][1];for(const[t,cc]of CGTRAMP)if(I.cgtP>t)col=cc;fill=col;txt=ink(col);sub=`CGT ${I.cgt} · ${Math.round(I.cgtP)} %`}
+   else if(k=="Castellón"||k=="Valencia"){fill="#fff";txt="#111";sub="CGT no entra"}else if(com=="Castilla y León"){sub="?"}else sub=""}
+  h+=`<g class="t" tabindex="0" data-k="${k}"><rect x="${x}" y="${y}" width="${W}" height="${H}" fill="${fill}" ${I.st=="pend"?'class="pend"':""}/><text x="${x+W/2}" y="${y+25}" fill="${I.st=="pend"?"#8a8883":txt}">${nom}</text><text class="s" x="${x+W/2}" y="${y+43}" fill="${I.st=="pend"?"#8a8883":txt}">${sub}</text></g>`;
+  // vores entre comunitats
+  const costat=(dc,dr)=>{const v=pos[(c+dc)+","+(r+dr)];return!v||v[4]!=com};
+  const x2=x+W,y2=y+H,e=G/2;
+  if(costat(0,-1))vores+=`M${x-e},${y-e}H${x2+e}`;if(costat(0,1))vores+=`M${x-e},${y2+e}H${x2+e}`;
+  if(costat(-1,0))vores+=`M${x-e},${y-e}V${y2+e}`;if(costat(1,0))vores+=`M${x2+e},${y-e}V${y2+e}`}
+ h+=`<path d="${vores}" fill="none" stroke="#111" stroke-width="3" stroke-linecap="square" pointer-events="none"/>`;
+ h+=`<text x="${ox+7*(W+G)+4}" y="${oy+6*(H+G)-8}" class="et">Canàries</text></svg>`;$("#mapa").innerHTML=h;
+ document.querySelectorAll("#mapa .t").forEach(el=>hoverable(el,()=>tipProv(el.dataset.k)));
+ $("#llegenda-mapa").innerHTML=modeMapa=="guanya"?FAM.filter(f=>f!="UGT").map(f=>`<span><i style="background:${COL[f]}"></i>${f=="Altres"?"Altres (PIDE, SIDI…)":f}</span>`).join("")+`<span><i style="background:${tint("#e87ba4",.45)}"></i>color clar: guanyador segons la premsa</span><span><i style="background:#fff;border:1px dashed #8a8883"></i>vota el 2027</span>`
+  :CGTRAMP.map((x,i)=>`<span><i style="background:${x[1]}"></i>${i<3?`CGT té ${i==0?"menys del 10":`entre el ${x[0]} i el ${CGTRAMP[i+1][0]}`} % dels delegats`:`més del ${x[0]} %`}</span>`).join("")+`<span><i style="background:#fff"></i>es presenta i no entra</span><span><i style="background:#edebe7"></i>sense CGT o sense dades</span>`;
+ $("#nota-mapa").textContent=modeMapa=="guanya"?"* Sabem qui guanya per la premsa, però no el repartiment complet. Madrid, les Balears, Astúries, Cantàbria i Múrcia tenen una sola junta. Les juntes es voten per província, excepte on hi ha una sola junta per a tota la comunitat.":"A Castella i Lleó CGT té 9 delegats, però no sabem en quines províncies (?).";
+ const gc={};D.com.forEach(c=>{const e=Object.entries(c.j26.fam).sort((a,b)=>b[1]-a[1])[0];(gc[e[0]]=gc[e[0]]||[]).push(NOM[c.nom])});
+ $("#resum-mapa-t").textContent="Qui guanya a cada comunitat";
+ $("#resum-mapa").innerHTML=Object.entries(gc).sort((a,b)=>b[1].length-a[1].length).map(([f,l])=>`<li><b><i class="q" style="background:${COL[f]}"></i>${f}</b> (${l.length}): ${l.join(", ")}</li>`).join("")}
+function tipProv(k){const I=infoProv(k),n=NP[k]||k;if(I.st=="pend")return`<h4>${n}</h4><div class="m">Vota el 2027</div>`;if(I.st=="nd")return`<h4>${n}</h4><div class="m">Sense dades</div>`;
+ const rows=I.ent.filter(x=>x[1]>0).map(([s,d])=>`<tr><td><i style="background:${COL[fam(s)]}"></i>${s}</td><td>${d}</td></tr>`).join("");
+ return`<h4>${n}</h4><div class="m">${NOM[I.p.com]||I.p.com} · ${I.st=="parc"?"dades parcials":(I.p.nivell=="provincial"?`${I.tot} delegats`:`${I.tot} delegats (${I.p.nivell})`)}</div>${rows?`<table>${rows}</table>`:""}${I.g&&I.g.premsa?`<div class="m" style="margin-top:6px">Guanya ${I.g.s}, segons ${I.g.premsa}</div>`:""}`}
+document.querySelectorAll("[data-mapa]").forEach(b=>b.onclick=()=>{modeMapa=b.dataset.mapa;document.querySelectorAll("[data-mapa]").forEach(x=>x.setAttribute("aria-pressed",x==b));dibuixaMapa()});
+dibuixaMapa();
+$("#taula-mapa").innerHTML=`<table class="dades"><tr><th>Província</th><th>Comunitat</th><th>Delegats</th><th>Primer</th><th>CGT</th><th>Repartiment</th></tr>${T.filter(t=>D.prov[t[0]]).map(([k])=>{const I=infoProv(k);return`<tr${I.cgt>0?' class="cgt"':""}><td>${NP[k]}</td><td class="e">${NOM[I.p.com]||""}</td><td>${I.st=="parc"?"–":I.tot}</td><td>${I.g?(I.g.empat?I.ent[0][0]+" = "+I.ent[1][0]:I.g.s+(I.g.premsa?" *":"")):"–"}</td><td>${I.cgt!=null?I.cgt:"–"}</td><td class="e">${I.ent.filter(x=>x[1]>0).map(x=>x[0]+" "+x[1]).join(", ")}</td></tr>`}).join("")}</table><p class="nota">* Segons la premsa, sense repartiment complet.</p>`;
+
+/* ---------- 2. recompte estatal i comunitats ---------- */
+const tot26={},tot22={},inc22=new Set();
+D.com.forEach(c=>{FAM.forEach(f=>{tot26[f]=(tot26[f]||0)+(c.j26.fam[f]||0);tot22[f]=(tot22[f]||0)+(c.j22.fam[f]||0)})});
+// 2022: CGT i Altres no consten a totes les comunitats (Castella i Lleó, Canàries i Andalusia només tenen les 5 grans)
+["CGT","Altres"].forEach(f=>inc22.add(f));
+const T26=Object.values(tot26).reduce((a,b)=>a+b,0);
+const ordEstat=FAM.filter(f=>tot26[f]).sort((a,b)=>tot26[b]-tot26[a]);
+const maxE=Math.max(...ordEstat.map(f=>Math.max(tot26[f],tot22[f]||0)));
+$("#estat-fam").innerHTML=ordEstat.map(f=>{const a=tot22[f],b=tot26[f],d=b-a,inc=inc22.has(f);
+ return`<div class="estat" tabindex="0" data-f="${f}"><span>${f=="Altres"?"Altres":f}</span><div class="pista"><b style="width:${b/maxE*100}%;background:${COL[f]}"></b>${a?`<u style="left:${a/maxE*100}%"></u>`:""}</div><span class="n"><b>${fi(b)}</b> <small>${f1(pc(b,T26))} %</small><br><small>${inc?`2022: almenys ${fi(a)}`:`2022: ${fi(a)} · <span class="${d>=0?"puja":"baixa"}">${d>=0?"+":""}${d}</span>`}</small></span></div>`}).join("");
+document.querySelectorAll("#estat-fam .estat").forEach(el=>hoverable(el,()=>{const f=el.dataset.f;return`<h4>${f}</h4><div class="m">Delegats a les 13 comunitats</div>2026: <b>${fi(tot26[f])}</b> (${f1(pc(tot26[f],T26))} %)<br>2022: ${inc22.has(f)?"almenys ":""}${fi(tot22[f])}`}));
+$("#nota-estat").innerHTML=`Total 2026: ${fi(T26)} delegats. STEs-i agrupa els sindicats de la Confederació (STEPV, STEM, STEI…). El 2022 de CGT i Altres és incomplet: a Castella i Lleó, Canàries i Andalusia només tenim les dades de STEs-i, ANPE, CCOO, CSIF i UGT. El comunicat estatal de STEs-i del 4/12 dona xifres més altes (STEs-i 675, ANPE 457, CSIF 356, CCOO 347, UGT 160) que no hem pogut quadrar amb les juntes; ací només sumem els delegats de les juntes docents de les 13 comunitats.`;
+$("#llegenda-fam").innerHTML=FAM.map(f=>`<span><i style="background:${COL[f]}"></i>${f}</span>`).join("");
+const ordCom=[...D.com].sort((a,b)=>(b.j26.total||0)-(a.j26.total||0));
+function barra(fams,total,cols,noms,etq){return`<div class="apilada">${Object.entries(fams).filter(x=>x[1]>0).map(([f,d])=>{const p=pc(d,total);return`<span tabindex="0" data-t="${etq}|${noms(f)}|${d}|${f1(p)}" style="width:${p}%;background:${cols[f]};color:${ink(cols[f])}">${p>=9?Math.round(p)+"%":""}</span>`}).join("")}</div>`}
+function ordena(o,keys){const r={};for(const k of keys)if(o[k])r[k]=o[k];return r}
+$("#barres-com").innerHTML=ordCom.map(c=>{const j=c.j26,ent=Object.entries(j.fam).sort((a,b)=>b[1]-a[1]);return`<div class="com"><span>${NOM[c.nom]}</span>${barra(ordena(j.fam,FAM),j.total,COL,f=>f,NOM[c.nom])}<span class="n">${j.total} · <b>${ent[0][0]}</b></span></div>`}).join("");
+function tipsBarres(sel){document.querySelectorAll(sel+" .apilada span").forEach(el=>hoverable(el,()=>{const[a,b,d,p]=el.dataset.t.split("|");return`<h4>${a}</h4><div class="m">${b}</div>${d} delegats · ${p} %`}))}
+tipsBarres("#barres-com");
+$("#taula-com").innerHTML=`<table class="dades"><tr><th>Comunitat</th><th>Total</th>${FAM.map(f=>`<th>${f}</th>`).join("")}<th>Vaga</th></tr>${ordCom.map(c=>`<tr><td>${NOM[c.nom]}</td><td>${c.j26.total}</td>${FAM.map(f=>`<td>${c.j26.fam[f]||"–"}</td>`).join("")}<td>${c.vaga}</td></tr>`).join("")}<tr class="cgt"><td>Total</td><td>${fi(T26)}</td>${FAM.map(f=>`<td>${fi(tot26[f])}</td>`).join("")}<td></td></tr></table>`;
+
+/* ---------- 3. dispersió vaga–vot ---------- */
+// Setmanes de vaga indefinida en educació (dic 2022 – dic 2026), aproximades a partir de les dates de les fonts.
+const VAGA={"Madrid":[7,"des del 14/10/2026; continua"],"Comunitat Valenciana":[4.5,"de l'11/5/2026 a mitjan juny"],"Asturias":[1.5,"del 27/5 (CSIF) i el 2/6/2025 (la resta) al 9/6/2025"],"Cantabria":[0,"vaga parcial d'activitats extraescolars des de l'1/9/2026"]};
+const setm=c=>VAGA[c.nom]?VAGA[c.nom][0]:0;
+const OPC=[["STEs-i","STEs-i","f"],["CCOO","CCOO","f"],["UGT","UGT","f"],["ANPE","ANPE","f"],["CSIF","CSIF","f"],["classe","Sindicalisme de classe","m"],["prof","Professionals","m"]];
+let opVaga="classe";
+$("#botons-vaga").innerHTML=`<span class="etq">Compara</span>`+OPC.map(([k,n,t])=>`<button type="button" data-o="${k}" aria-pressed="${k==opVaga}"><i style="background:${t=="m"?MCOL[k]:COL[k]}"></i>${n}</button>`).join("");
+document.querySelectorAll("#botons-vaga button").forEach(b=>b.onclick=()=>{opVaga=b.dataset.o;document.querySelectorAll("#botons-vaga button").forEach(x=>x.setAttribute("aria-pressed",x==b));dibuixaVaga()});
+function quota(c,y,k,t){if(t=="m"){const m=y=="2026"?c.m26:c.m22,j=y=="2026"?c.j26:c.j22;if(!j.total)return null;return pc(m[k]||0,j.total)}return share(y=="2026"?c.j26:c.j22,k)}
+function pearson(p){const n=p.length,mx=p.reduce((a,q)=>a+q.x,0)/n,my=p.reduce((a,q)=>a+q.y,0)/n;let sxy=0,sxx=0,syy=0;p.forEach(q=>{sxy+=(q.x-mx)*(q.y-my);sxx+=(q.x-mx)**2;syy+=(q.y-my)**2});return{r:sxy/Math.sqrt(sxx*syy),b:sxy/sxx,a:my-sxy/sxx*mx}}
+function dibuixaVaga(){const[k,nom,t]=OPC.find(o=>o[0]==opVaga),col=t=="m"?MCOL[k]:COL[k];
+ const pts=[],fora=[];D.com.forEach(c=>{const a=quota(c,"2022",k,t),b=quota(c,"2026",k,t);if(a==null||b==null){fora.push(NOM[c.nom]);return}pts.push({c,x:setm(c),y:b-a,a,b})});
+ const W=820,H=460,ml=56,mr=150,mt=20,mb=50,X0=0,X1=8;let ymin=Math.min(-5,...pts.map(p=>p.y)),ymax=Math.max(5,...pts.map(p=>p.y));ymin=Math.floor(ymin/5)*5;ymax=Math.ceil(ymax/5)*5;
+ const sx=x=>ml+(x-X0)/(X1-X0)*(W-ml-mr),sy=y=>mt+(ymax-y)/(ymax-ymin)*(H-mt-mb);
+ let h=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Dispersió: setmanes de vaga i canvi de ${nom}">`;
+ for(let y=ymin;y<=ymax;y+=5)h+=`<line x1="${ml}" x2="${W-mr}" y1="${sy(y)}" y2="${sy(y)}" stroke="${y==0?"#111":"#e4e2dd"}" stroke-width="${y==0?1.5:1}"/><text x="${ml-8}" y="${sy(y)+4}" class="ax" text-anchor="end">${y>0?"+":""}${y}</text>`;
+ for(let x=0;x<=8;x+=2)h+=`<text x="${sx(x)}" y="${H-mb+20}" class="ax" text-anchor="middle">${x}</text>`;
+ h+=`<text x="${(ml+W-mr)/2}" y="${H-8}" class="ax" text-anchor="middle">setmanes de vaga indefinida →</text><text x="14" y="${(mt+H-mb)/2}" class="ax" text-anchor="middle" transform="rotate(-90 14 ${(mt+H-mb)/2})">punts guanyats o perduts</text>`;
+ const R=pearson(pts);
+ h+=`<line x1="${sx(0)}" x2="${sx(7.5)}" y1="${sy(R.a)}" y2="${sy(R.a+R.b*7.5)}" stroke="${col}" stroke-width="2" stroke-dasharray="6 4" opacity=".8"/>`;
+ // etiquetes sense solapar (agrupades per x)
+ const lab=pts.map(p=>({p,ly:sy(p.y)})).sort((a,b)=>a.p.x-b.p.x||a.ly-b.ly);const grups={};lab.forEach(l=>(grups[l.p.x]=grups[l.p.x]||[]).push(l));
+ Object.values(grups).forEach(g=>{for(let i=1;i<g.length;i++)if(g[i].ly-g[i-1].ly<16)g[i].ly=g[i-1].ly+16;
+  const off=g.reduce((a,l)=>a+(l.ly-sy(l.p.y)),0)/g.length;g.forEach(l=>l.ly-=off);g.forEach(l=>l.dx=g.length>2?38:11)});
+ lab.forEach(({p,ly,dx})=>{const cx=sx(p.x),cy=sy(p.y),parc=p.c.vaga=="Parcial";
+  h+=`<g class="pt" tabindex="0" data-n="${p.c.nom}"><circle cx="${cx}" cy="${cy}" r="12" fill="transparent"/><circle cx="${cx}" cy="${cy}" r="6.5" fill="${parc?"#fff":col}" stroke="${parc?col:"#fff"}" stroke-width="${parc?2.5:2}"/></g>${dx>11?`<line x1="${cx+7}" y1="${cy}" x2="${cx+dx-3}" y2="${ly}" stroke="#8a8883" stroke-width="1"/>`:""}<text x="${cx+dx}" y="${ly+4}" class="lb">${NOM[p.c.nom]}</text>`});
+ h+="</svg>";$("#dispersio").innerHTML=h;
+ document.querySelectorAll("#dispersio .pt").forEach(el=>hoverable(el,()=>{const p=pts.find(q=>q.c.nom==el.dataset.n);return`<h4>${NOM[p.c.nom]}</h4><div class="m">${nom}</div>2022: ${f1(p.a)} % · 2026: <b>${f1(p.b)} %</b><br>Canvi: <b>${p.y>=0?"+":""}${f1(p.y)} punts</b><br>Vaga: ${p.x?String(p.x).replace(".",",")+" setmanes":"cap indefinida"}${VAGA[p.c.nom]?` (${VAGA[p.c.nom][1]})`:""}`}));
+ const amb=pts.filter(p=>p.x>0),sense=pts.filter(p=>p.x==0),m=a=>a.length?a.reduce((s,p)=>s+p.y,0)/a.length:null,s=x=>x==null?"–":(x>=0?"+":"")+f1(x);
+ const sM=pts.filter(p=>p.c.nom!="Madrid"),rM=sM.length>2?pearson(sM).r:null;
+ const r=R.r,força=Math.abs(r)>=.7?"forta":Math.abs(r)>=.4?"moderada":"feble o nul·la";
+ $("#conclusio-vaga").innerHTML=`<b>${nom}: correlació ${força} (r = ${f1(r).replace(",",",")}, ${pts.length} comunitats).</b> ${r>0?"Com més setmanes de vaga, més puja.":"Com més setmanes de vaga, més baixa."} De mitjana, ${s(m(amb))} punts on hi ha hagut vaga indefinida i ${s(m(sense))} on no. Madrid pesa molt${rM!=null?`: sense Madrid, r = ${f1(rM)}`:""}. Són poques comunitats i només tres amb vaga, així que és un indici, no una prova.`;
+ $("#nota-vaga").innerHTML=`Línia discontínua: tendència (regressió lineal). Punt buit: Cantàbria, amb vaga parcial d'extraescolars. Setmanes aproximades a partir de les dates de les fonts. ${fora.length?`No es poden comparar per falta de dades de 2022: ${fora.join(", ")}.`:""}`;
+ $("#taula-vaga").innerHTML=`<table class="dades"><tr><th>Comunitat</th><th>Setmanes de vaga</th><th>2022</th><th>2026</th><th>Canvi</th></tr>${[...pts].sort((a,b)=>b.x-a.x||b.y-a.y).map(p=>`<tr><td>${NOM[p.c.nom]}</td><td>${String(p.x).replace(".",",")}</td><td>${f1(p.a)}</td><td>${f1(p.b)}</td><td>${s(p.y)}</td></tr>`).join("")}</table>`}
+dibuixaVaga();
+
+/* ---------- 4. model sindical ---------- */
+const MODNC=[...MOD,"nc"];MCOL.nc="#d9d7d2";MNOM.nc="No consta";
+$("#llegenda-mod").innerHTML=MODNC.map(m=>`<span><i style="background:${MCOL[m]}"></i>${MNOM[m]}</span>`).join("");
+const COMP=D.com.filter(c=>c.j22.total&&c.j26.total),noComp=D.com.filter(c=>!c.j22.total).map(c=>NOM[c.nom]);
+const sumM=(cs,y)=>{const o={};cs.forEach(c=>{const m=y=="2026"?c.m26:c.m22;MODNC.forEach(k=>o[k]=(o[k]||0)+(m[k]||0))});o.total=Object.values(o).reduce((a,b)=>a+b,0);return o};
+const E22=sumM(COMP,"2022"),E26=sumM(COMP,"2026"),E26t=sumM(D.com,"2026");
+const filaE=(et,o,sub)=>`<div class="com"><span>${et}</span>${barra(ordena(o,MODNC),o.total,MCOL,m=>MNOM[m],et)}<span class="n">${fi(o.total)}${sub?"<br>"+sub:""}</span></div>`;
+$("#estat-mod").innerHTML=filaE(`2022`,E22,`${COMP.length} comunitats`)+filaE(`2026`,E26,`les mateixes`)+`<div style="height:8px"></div>`+filaE(`2026, totes`,E26t,`13 comunitats`);
+tipsBarres("#estat-mod");
+const dE=k=>pc(E26[k],E26.total)-pc(E22[k],E22.total);
+$("#nota-mod").innerHTML=`Comparem les ${COMP.length} comunitats amb dades dels dos anys. Queden fora ${noComp.join(", ")}, perquè de 2022 no en tenim el total. A les ${COMP.length} comparables, el sindicalisme de classe passa del ${f1(pc(E22.classe,E22.total))} % al ${f1(pc(E26.classe,E26.total))} % (${dE("classe")>=0?"+":""}${f1(dE("classe"))} punts), la concertació del ${f1(pc(E22.confed,E22.total))} % al ${f1(pc(E26.confed,E26.total))} % i els professionals del ${f1(pc(E22.prof,E22.total))} % al ${f1(pc(E26.prof,E26.total))} %.`;
+let opMod="classe";
+$("#botons-mod").innerHTML=`<span class="etq">Model</span>`+MOD.slice(0,3).map(m=>`<button type="button" data-m="${m}" aria-pressed="${m==opMod}"><i style="background:${MCOL[m]}"></i>${MNOM[m]}</button>`).join("");
+document.querySelectorAll("#botons-mod button").forEach(b=>b.onclick=()=>{opMod=b.dataset.m;document.querySelectorAll("#botons-mod button").forEach(x=>x.setAttribute("aria-pressed",x==b));dibuixaMod()});
+function dibuixaMod(){const k=opMod,col=MCOL[k];
+ const rows=COMP.map(c=>({c,a:pc(c.m22[k]||0,c.j22.total),b:pc(c.m26[k]||0,c.j26.total)})).map(r=>({...r,d:r.b-r.a})).sort((x,y)=>y.d-x.d);
+ const M=Math.max(5,Math.ceil(Math.max(...rows.map(r=>Math.abs(r.d)))/5)*5);
+ $("#canvi-mod").innerHTML=`<div class="div-eix"><span></span><div><span style="left:0">−${M}</span><span style="left:50%">0</span><span style="left:100%">+${M}</span></div><span></span></div>`+rows.map(r=>{const w=Math.abs(r.d)/M*50;return`<div class="div" tabindex="0" data-n="${r.c.nom}"><span>${NOM[r.c.nom]}${r.c.vaga=="Sí"?' <small class="vg">vaga</small>':""}</span><div class="dv"><b style="${r.d>=0?`left:50%`:`left:${50-w}%`};width:${w}%;background:${r.d>=0?col:tint(col,.4)}"></b></div><span class="n"><b>${r.d>=0?"+":""}${f1(r.d)}</b> <small>${f1(r.a)} → ${f1(r.b)} %</small></span></div>`}).join("");
+ document.querySelectorAll("#canvi-mod .div").forEach(el=>hoverable(el,()=>{const c=C[el.dataset.n];return`<h4>${NOM[c.nom]}</h4><div class="m">% de delegats, 2022 → 2026</div><table>${MOD.slice(0,3).map(m=>`<tr><td><i style="background:${MCOL[m]}"></i>${MNOM[m]}</td><td>${f1(pc(c.m22[m]||0,c.j22.total))} → <b>${f1(pc(c.m26[m]||0,c.j26.total))}</b></td></tr>`).join("")}</table>${c.m22.nc?`<div class="m" style="margin-top:6px">2022: ${c.m22.nc} delegats no consten</div>`:""}`}));
+ const puja=rows.filter(r=>r.d>1).map(r=>NOM[r.c.nom]),baixa=rows.filter(r=>r.d<-1).map(r=>NOM[r.c.nom]);
+ $("#conclusio-mod").innerHTML=`<b>${MNOM[k]}:</b> guanya pes a ${puja.length?puja.join(", "):"cap comunitat"}${baixa.length?`; en perd a ${baixa.join(", ")}`:""}. Les comunitats amb vaga indefinida van marcades amb «vaga».`}
+dibuixaMod();
+$("#taula-mod").innerHTML=`<table class="dades"><tr><th>Comunitat</th><th>Any</th><th>Total</th>${MODNC.map(m=>`<th>${MNOM[m]}</th>`).join("")}<th>% classe</th></tr>${D.com.flatMap(c=>[["2022",c.j22,c.m22],["2026",c.j26,c.m26]].filter(x=>x[1].total).map(([y,j,m])=>`<tr><td>${NOM[c.nom]}</td><td>${y}</td><td>${j.total}</td>${MODNC.map(k=>`<td>${m[k]||"–"}</td>`).join("")}<td>${f1(pc(m.classe||0,j.total))}</td></tr>`)).join("")}</table>`;
+
+/* ---------- 5. CGT ---------- */
+const A=x=>D.cgt.filter(r=>r.com==x);
+$("#xifres-cgt").innerHTML=[[fi(cgtTot),"delegats de CGT el 2026"],["53","a Madrid (de 7)"],["27","a l'Aragó, primera força"],["0","al País Valencià"]].map(([b,s],i)=>`<div class="xifra${i<3?" v":""}"><b>${b}</b><span>${s}</span></div>`).join("");
+const files=[["Madrid","Madrid","primera força"],["Aragón","Aragó","primera força"],["Castilla y León","Castella i Lleó","7a força"],["Andalucía","Andalusia","només a Huelva"],["Comunitat Valenciana","Comunitat Valenciana","no entra"]];
+$("#taula-cgt").innerHTML=`<table class="dades"><tr><th>Comunitat</th><th>Delegats 2026</th><th>% de la junta</th><th>Delegats 2022</th><th>Posició</th><th>On entra</th></tr>${files.map(([k,n,pos])=>{const c=C[k],d=c.j26.fam.CGT||0,d22=k=="Madrid"?7:(k=="Comunitat Valenciana"?0:null);
+ const on=A(k).filter(r=>r.any=="2026"&&r.amb!=k&&r.d>0).map(r=>(NP[r.amb]||r.amb)+" "+r.d).join(", ");return`<tr class="${d?"cgt":""}"><td>${n}</td><td>${d}</td><td>${f1(pc(d,c.j26.total))}</td><td>${d22==null?"–":d22}</td><td>${pos}</td><td class="e">${on||(k=="Castilla y León"?"sense detall per província":"–")}</td></tr>`}).join("")}</table>
+<p class="nota">A la resta de comunitats que han votat, CGT no es presenta o no en tenim dades. La CGT de 2022 fora de Madrid i la Comunitat Valenciana no surt al recull de STEs-i.</p>`;
+const dats=["DAT Capital","DAT Norte","DAT Sur","DAT Este","DAT Oeste"],mr=y=>Object.fromEntries(A("Madrid").filter(r=>r.any==y).map(r=>[r.amb,r]));const m22=mr("2022"),m26=mr("2026");
+const sum=(o,k)=>dats.reduce((a,d)=>a+(o[d]?o[d][k]||0:0),0);
+$("#taula-madrid").innerHTML=`<table class="dades"><tr><th>DAT</th><th>Vots 2022</th><th>% vàlids</th><th>Delegats</th><th>Vots 2026</th><th>% vàlids</th><th>Delegats</th></tr>${dats.map(d=>`<tr><td>${d.replace("DAT ","")}</td><td>${fi(m22[d].v)}</td><td>${f1(pc(m22[d].v,m22[d].val))}</td><td>${m22[d].d}</td><td>${fi(m26[d].v)}</td><td>${f1(pc(m26[d].v,m26[d].val))}</td><td>${m26[d].d}</td></tr>`).join("")}<tr class="cgt"><td>Total</td><td>${fi(sum(m22,"v"))}</td><td>${f1(pc(sum(m22,"v"),sum(m22,"val")))}</td><td>${sum(m22,"d")}</td><td>${fi(sum(m26,"v"))}</td><td>${f1(pc(sum(m26,"v"),sum(m26,"val")))}</td><td>${sum(m26,"d")}</td></tr></table>`;
+
+/* ---------- 6. participació ---------- */
+let PMAX=80;
+function eix(sel,max,pas){let h="<i></i><div>";for(let v=0;v<=max;v+=pas)h+=`<span style="left:${v/max*100}%">${v} %</span>`;$(sel).innerHTML=h+"</div><i></i>"}
+function parell(nom,a,b,col,etq,extra){const max=PMAX;const xa=a==null?null:Math.min(a,max)/max*100,xb=b==null?null:Math.min(b,max)/max*100;
+ let l="";if(xa!=null&&xb!=null)l+=`<em style="left:${Math.min(xa,xb)}%;width:${Math.abs(xb-xa)}%;background:${col};opacity:.45"></em>`;
+ if(xa!=null)l+=`<b style="left:${xa}%;background:#fff;border:3px solid ${col}"></b>`;if(xb!=null)l+=`<b style="left:${xb}%;background:${col}"></b>`;
+ const d=a!=null&&b!=null?b-a:null;
+ return`<div class="parell" tabindex="0" data-tt="${nom}|${etq}|${a==null?"–":f1(a)}|${b==null?"–":f1(b)}|${extra||""}"><span>${nom}</span><div class="linia">${l}</div><span class="n">${a==null?"–":f1(a)} → <b>${b==null?"–":f1(b)}</b>${d!=null?` (${d>=0?"+":""}${f1(d)})`:""}</span></div>`}
+const pv=p=>p==null?null:(typeof p=="number"?p:p.v);
+const parts=D.com.map(c=>({c,a:pv(c.p22),b:pv(c.p26),n:[c.p22,c.p26].find(p=>p&&p.nota)})).filter(x=>x.b!=null).sort((x,y)=>y.b-x.b);
+PMAX=80;eix("#eix-part",80,20);
+$("#parells-part").innerHTML=parts.map(x=>parell(NOM[x.c.nom]+(x.n?" *":""),x.a,x.b,"#2a78d6","Participació",x.n?x.n.nota:"")).join("");
+document.querySelectorAll("#parells-part .parell").forEach(el=>hoverable(el,()=>{const[n,ff,a,b,x]=el.dataset.tt.split("|");return`<h4>${n}</h4><div class="m">Participació</div>2022: ${a} %<br>2026: <b>${b} %</b>${x?`<div class="m" style="margin-top:6px">${x}</div>`:""}`}));
+const sense=D.com.filter(c=>pv(c.p26)==null).map(c=>NOM[c.nom]);
+$("#nota-part").innerHTML=`* Madrid i Extremadura: vots vàlids sobre el cens, una mica per davall de la participació real. Astúries: ${ast.p26&&ast.p26.rang?`entre el ${f1(ast.p26.rang[0])} % i el ${f1(ast.p26.rang[1])} % segons la junta`:"sense dada"}. Sense dada de participació: ${sense.filter(n=>n!="Astúries").join(", ")}.`;
+
+/* ---------- fonts ---------- */
+$("#taula-fonts").innerHTML=`<table class="dades"><tr><th>Comunitat</th><th>Vaga</th><th>Fonts 2026</th><th>Estat</th></tr>${ordCom.map(c=>`<tr><td>${NOM[c.nom]}</td><td>${c.vaga}</td><td class="e">${c.fonts.filter(f=>!f.includes("Power BI")).join(" · ")}</td><td class="e">${c.estats.join(" · ")}</td></tr>`).join("")}</table><p class="nota">2022: recull de STEs-i (Power BI «Elecciones Sindicales en la Enseñanza Pública 2022», stes.es) i, on n'hi ha, resultats oficials o sindicals de cada comunitat. Dades estatals de 2026: comunicat de STEs-i recollit per EFE.</p>`;
+</script>
+</body>
+</html>
