@@ -133,6 +133,11 @@ footer p{flex-basis:100%;font-size:13px;color:var(--text-2);margin:0}
 <p class="entradeta">Suma de les 13 comunitats que han votat. La marca negra és el resultat de 2022 a les mateixes comunitats.</p>
 <div id="estat-fam"></div>
 <p class="nota" id="nota-estat"></p>
+<h3 class="titol-graf">Cada sindicat, comunitat a comunitat</h3>
+<p class="entradeta">Tria un sindicat per veure quin percentatge de delegats té a cada comunitat. La marca negra és el 2022.</p>
+<div class="botons" role="group" aria-label="Sindicat" id="botons-sind"></div>
+<div id="per-sind"></div>
+<p class="nota" id="nota-sind"></p>
 <h3 class="titol-graf">Per comunitat</h3>
 <p class="entradeta">Percentatge de delegats de cada família sindical el 2026.</p>
 <div class="llegenda" id="llegenda-fam"></div>
@@ -2014,6 +2019,19 @@ $("#barres-com").innerHTML=ordCom.map(c=>{const j=c.j26,ent=Object.entries(j.fam
 function tipsBarres(sel){document.querySelectorAll(sel+" .apilada span").forEach(el=>hoverable(el,()=>{const[a,b,d,p]=el.dataset.t.split("|");return`<h4>${a}</h4><div class="m">${b}</div>${d} delegats · ${p} %`}))}
 tipsBarres("#barres-com");
 $("#taula-com").innerHTML=`<table class="dades"><tr><th>Comunitat</th><th>Total</th>${FAM.map(f=>`<th>${f}</th>`).join("")}<th>Vaga</th></tr>${ordCom.map(c=>`<tr><td>${NOM[c.nom]}</td><td>${c.j26.total}</td>${FAM.map(f=>`<td>${c.j26.fam[f]||"–"}</td>`).join("")}<td>${c.vaga}</td></tr>`).join("")}<tr class="cgt"><td>Total</td><td>${fi(T26)}</td>${FAM.map(f=>`<td>${fi(tot26[f])}</td>`).join("")}<td></td></tr></table>`;
+
+/* ---------- 2b. cada sindicat per comunitat ---------- */
+let sindSel="CGT";
+$("#botons-sind").innerHTML=`<span class="etq">Sindicat</span>`+FAM.map(f=>`<button type="button" data-s="${f}" aria-pressed="${f==sindSel}"><i style="background:${COL[f]}"></i>${f}</button>`).join("");
+document.querySelectorAll("#botons-sind button").forEach(b=>b.onclick=()=>{sindSel=b.dataset.s;document.querySelectorAll("#botons-sind button").forEach(x=>x.setAttribute("aria-pressed",x==b));dibuixaSind()});
+function dibuixaSind(){const f=sindSel,col=COL[f];
+ const rows=D.com.map(c=>({c,d26:c.j26.fam[f]||0,d22:c.j22.fam[f]||0,p26:pc(c.j26.fam[f]||0,c.j26.total),p22:c.j22.total?pc(c.j22.fam[f]||0,c.j22.total):null}));
+ const amb=rows.filter(r=>r.d26||r.d22).sort((a,b)=>b.p26-a.p26||b.p22-a.p22),sense=rows.filter(r=>!r.d26&&!r.d22).map(r=>NOM[r.c.nom]);
+ const M=Math.max(10,Math.ceil(Math.max(...amb.map(r=>Math.max(r.p26,r.p22||0)))/10)*10);
+ $("#per-sind").innerHTML=amb.map(r=>{const dp=r.p22==null?null:r.p26-r.p22;return`<div class="estat" tabindex="0" data-n="${r.c.nom}"><span>${NOM[r.c.nom]}</span><div class="pista"><b style="width:${r.p26/M*100}%;background:${col}"></b>${r.p22!=null&&r.d22?`<u style="left:${r.p22/M*100}%"></u>`:""}</div><span class="n"><b>${f1(r.p26)} %</b> <small>${r.d26} del.</small><br><small>2022: ${r.d22} del.${dp!=null?` · <span class="${dp>=0?"puja":"baixa"}">${dp>=0?"+":""}${f1(dp)} punts</span>`:""}</small></span></div>`}).join("")||`<p>Sense delegats.</p>`;
+ document.querySelectorAll("#per-sind .estat").forEach(el=>hoverable(el,()=>{const r=amb.find(x=>x.c.nom==el.dataset.n);return`<h4>${NOM[r.c.nom]}</h4><div class="m">${f}</div>2026: <b>${r.d26}</b> de ${r.c.j26.total} (${f1(r.p26)} %)<br>2022: ${r.d22} de ${r.c.j22.total||"–"}${r.p22!=null?` (${f1(r.p22)} %)`:""}`}));
+ $("#nota-sind").innerHTML=(sense.length?`Sense delegats de ${f} ni el 2022 ni el 2026: ${sense.join(", ")}. `:"")+(f=="Altres"?"Altres agrupa SIDI, PIDE, ASADIAN, SADIA, Docentes por la Pública, ASPES, INSUCAN, SIAU, UOB, USIPA i semblants. ":"")+(f=="STEs-i"?"STEs-i agrupa STEPV, STEM, STEI, STEC, SUATEA, STERM, STE-CLM, STECyL, STEA, USTEA i STEG. ":"")+"Escala de 0 al "+M+" %."}
+dibuixaSind();
 
 /* ---------- 4. model sindical ---------- */
 const MODNC=[...MOD,"nc"];MCOL.nc="#d9d7d2";MNOM.nc="No consta";
