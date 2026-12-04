@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Eleccions docents 2026 a l'Estat · Anàlisi</title>
 <meta name="robots" content="noindex">
+<link rel="alternate" hreflang="ca" href="https://cgtcastello.github.io/educacio-resultats-2026/estatal/"><link rel="alternate" hreflang="es" href="https://cgtcastello.github.io/educacio-resultats-2026/estatal/es/">
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Open+Sans:wght@400;700;800&display=swap" rel="stylesheet">
@@ -15,7 +16,7 @@
 html{scroll-behavior:smooth;scroll-padding-top:64px}
 body{margin:0;background:var(--fons);color:var(--text);font:17px/1.6 "Open Sans",Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
 nav.index{position:sticky;top:0;z-index:1000;background:var(--fons);border-bottom:4px solid var(--negre);padding:8px 16px;font-size:13px;font-weight:700;display:flex;flex-wrap:wrap;gap:4px 14px;line-height:1.5}
-nav.index a{color:var(--text-2);text-decoration:none;white-space:nowrap}nav.index a:hover{color:var(--verd)}
+nav.index a{color:var(--text-2);text-decoration:none;white-space:nowrap}nav.index a.idioma{margin-left:auto;color:var(--verd);border:2px solid var(--verd);padding:0 10px}nav.index a.idioma:hover{background:var(--verd);color:#fff}nav.index a:hover{color:var(--verd)}
 main{max-width:860px;margin:0 auto;padding:24px 20px 40px}
 .capcal{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:18px 0 10px}
 .capcal img{height:64px;width:auto}
@@ -105,7 +106,7 @@ footer p{flex-basis:100%;font-size:13px;color:var(--text-2);margin:0}
 </head>
 <body>
 <nav class="index" aria-label="Seccions">
-<a href="#mapa-s">1. Mapa</a><a href="#comunitats">2. Sindicats</a><a href="#models">3. Model sindical</a><a href="#cgt">4. CGT</a><a href="#participacio">5. Participació</a><a href="#fonts">Fonts</a>
+<a href="#mapa-s">1. Mapa</a><a href="#comunitats">2. Sindicats</a><a href="#models">3. Model sindical</a><a href="#cgt">4. CGT</a><a href="#participacio">5. Participació</a><a href="#fonts">Fonts</a><a class="idioma" href="es/" lang="es" hreflang="es">Castellano</a>
 </nav>
 <main>
 <div class="capcal"><span class="etiqueta">Anàlisi estatal</span><img src="assets/cgt-castello-verd.svg" alt="CGT Castelló, Federació d'Ensenyament"></div>
@@ -1923,6 +1924,7 @@ const D={
   "Melilla"
  ]
 };
+document.querySelector("a.idioma").addEventListener("click",e=>{e.currentTarget.href=e.currentTarget.getAttribute("href").split("#")[0]+location.hash});
 const FAM=["CGT","STEs-i","CIG","CCOO","UGT","ANPE","CSIF","Altres"];
 const COL={"STEs-i":"#2a78d6","UGT":"#eb6834","CCOO":"#1baf7a","ANPE":"#eda100","CSIF":"#e87ba4","CIG":"#008300","Altres":"#6250d6","CGT":"#e42127"};
 const MOD=["classe","confed","prof","altres"],MCOL={classe:"#e42127",confed:"#1baf7a",prof:"#eda100",altres:"#8a8883"},MNOM={classe:"De classe",confed:"Concertació",prof:"Professionals",altres:"Altres"};
